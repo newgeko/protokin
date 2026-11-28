@@ -188,19 +188,47 @@ Mais elle n'est pas productive par elle-même. Une difficulté ne fait apparaît
 
 Il faut également conserver la possibilité qu'une perturbation ne puisse pas être surmontée. Certaines difficultés demeurent indéterminées, faute de ressources, de matériaux ou de conditions permettant de poursuivre l'examen.
 
-### 3.5. Une analogie limitée avec la plasticité biologique
+### 3.5. Minimisation de l'écart, plasticité et mobilisation des capacités
 
-Les recherches de Michael Levin sur la morphogenèse et la cognition basale offrent un point de comparaison pour penser cette relation entre capacités disponibles, organisation collective et apparition de nouvelles possibilités.
+Les recherches de Michael Levin sur la morphogenèse offrent un point de comparaison pour examiner la manière dont un système mobilise ses capacités face à une perturbation.
 
-Ses travaux montrent notamment que des systèmes biologiques peuvent manifester des capacités morphogénétiques ou comportementales qui ne se réduisent pas à leurs manifestations habituelles. Des modifications des conditions et des signaux peuvent conduire à des organisations différentes, sans que chaque détail du résultat soit directement prescrit par une intervention extérieure.
+Dans ses travaux, Levin étudie notamment comment des collectifs cellulaires maintiennent ou reconstruisent certaines organisations morphologiques malgré des perturbations. Les états-cibles (*setpoints*) participent à cette régulation : l'organisation présente est rapportée à une configuration vers laquelle le système tend à se réorganiser.
 
-Ce rapprochement permet de poser une question utile pour l'enquête : les ressources disponibles épuisent-elles les possibilités de travail, ou leur association et leur transformation peuvent-elles faire apparaître des capacités nouvelles ?
+Cette dynamique peut être rapprochée, avec certaines précautions, du principe d'énergie libre de Karl Friston et de l'inférence active. Dans ce cadre, un système vivant ajuste ses états internes et ses interactions avec son environnement de manière à minimiser l'énergie libre variationnelle. Perception et action contribuent ainsi à maintenir certaines conditions d'organisation.
 
-Il ne faut cependant pas convertir cette analogie en identité théorique. Les mécanismes biologiques étudiés par Levin ne sont pas ceux d'une enquête descriptive. Les processus de morphogenèse, les compétences des collectifs cellulaires et les activités de justification ou de confrontation ne relèvent pas du même niveau d'analyse.
+Les deux approches ne sont cependant pas identiques. La minimisation de l'énergie libre relève d'une formalisation statistique et probabiliste, tandis que les travaux de Levin portent notamment sur les capacités morphogénétiques et bioélectriques des systèmes vivants. Leur rapprochement permet néanmoins d'interroger une même question générale : comment un système mobilise-t-il ses capacités lorsqu'une perturbation met en difficulté son organisation actuelle ?
 
-L'intérêt du rapprochement est limité à une question de structure : un système ne manifeste pas nécessairement toutes ses capacités dans son organisation habituelle, et les relations entre ses composantes peuvent contribuer à faire apparaître des possibilités nouvelles.
+Cette question peut être transposée, à titre heuristique, à la mobilisation de l'enquête.
 
-Pour Protokin, cette proposition constitue une hypothèse de travail concernant la mobilisation des ressources. Elle doit être examinée à partir des situations concrètes d'enquête, et non déduite des résultats de la biologie.
+Une enquête rencontre des difficultés lorsque ses ressources ne permettent pas de rendre compte de certains éléments, lorsque des descriptions deviennent incompatibles ou lorsque les résultats obtenus ne correspondent pas aux exigences de l'examen.
+
+Ces difficultés rendent perceptible un écart entre ce que l'enquête permet actuellement d'établir et ce qu'elle cherche à comprendre ou à justifier.
+
+Cet écart peut conduire à plusieurs transformations :
+
+- reprendre une ressource dont la fonction s'avère insuffisante ;
+- associer des ressources jusque-là mobilisées séparément ;
+- introduire une distinction nouvelle ;
+- modifier les relations entre plusieurs opérations ;
+- élaborer un instrument d'épreuve ;
+- reformuler la difficulté initiale ;
+- réviser les critères à partir desquels le résultat était recherché.
+
+La mobilisation ne consiste donc pas simplement à appliquer des ressources disponibles pour réduire un écart préalablement défini. Elle peut transformer les moyens de l'examen, mais également modifier la manière dont le problème et les résultats attendus sont caractérisés.
+
+Cette possibilité est importante : une enquête peut découvrir que son insuffisance ne provient pas seulement de ses moyens, mais aussi de la manière dont elle avait initialement déterminé ce qu'il fallait examiner.
+
+Il faut toutefois distinguer la réduction d'un écart et la résolution d'un problème. Une description peut devenir plus cohérente sans devenir plus adéquate à la situation étudiée. Une difficulté peut également être déplacée plutôt que traitée. La réduction d'une contradiction apparente ne suffit donc pas à établir la pertinence du résultat.
+
+Pour Protokin, l'intérêt de cette analogie ne consiste pas à importer un principe biologique de minimisation de l'erreur. Il consiste à souligner que les capacités mobilisables ne sont pas entièrement déterminées par les usages déjà connus des ressources. Les perturbations peuvent révéler leurs limites, mais aussi faire apparaître de nouvelles possibilités par leur réorganisation.
+
+Cette analogie ne suppose pas davantage que toutes les capacités nouvelles seraient préexistantes et simplement découvertes. Certaines sont rendues possibles par la transformation effective des relations entre les ressources.
+
+La mobilisation comporte ainsi une dimension adaptative et productive : elle permet de traiter une difficulté, mais peut également transformer les conditions dans lesquelles cette difficulté devient intelligible.
+
+Le rapprochement avec Levin reste limité à cette question de la mobilisation des capacités. Il n'implique pas l'adoption de ses hypothèses ontologiques relatives à un espace platonicien de formes préexistantes.
+
+**La mobilisation ne vise donc pas nécessairement à ramener une situation à un état préalablement fixé. Elle peut conduire à transformer simultanément les ressources disponibles, leur organisation et la détermination du problème à examiner.**
 
 ## 4. Les ressources de l'examen
 
