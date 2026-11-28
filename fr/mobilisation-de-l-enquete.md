@@ -66,6 +66,14 @@ Une ressource devient pertinente lorsqu'elle contribue à examiner un aspect de 
 
 Une ressource peut être utile dans un contexte et insuffisante dans un autre. Sa fonction dépend du travail dans lequel elle intervient et des relations qu'elle entretient avec les autres éléments mobilisés.
 
+Les ressources mobilisables ne remplissent pas des fonctions interchangeables.
+
+Les **opérations** désignent les travaux effectués pour examiner une difficulté. Les **orientations** précisent les rapports sous lesquels les éléments sont interrogés. Les **motifs** contribuent notamment à rendre intelligibles les conduites et les prises de position. Les **critères** fournissent des repères pour apprécier les descriptions, les distinctions et les conclusions.
+
+Ces ressources ne constituent pas les étapes successives d'un même processus. Une orientation peut conduire à mobiliser plusieurs opérations ; un motif peut contribuer à expliquer une prise de position examinée ; un critère peut être utilisé pour éprouver une distinction sans avoir été produit par les opérations qui l'emploient.
+
+Leur association dépend de la difficulté rencontrée. Une configuration d'examen peut mobiliser certaines de ces ressources sans devoir les réunir toutes. Elle peut également conduire à en produire ou à en réviser de nouvelles.
+
 ### 2.2. La sélection des ressources
 
 La sélection des ressources doit pouvoir être rapportée à la difficulté examinée.
