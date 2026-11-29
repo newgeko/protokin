@@ -121,6 +121,21 @@ L'absence d'ordre obligatoire ne signifie pas que l'organisation du travail sera
 
 La mobilisation doit donc être comprise comme une activité organisée, mais non comme l'exécution d'une séquence universelle.
 
+### 2.5. La mobilisation comme pratique intentionnelle
+La mobilisation de l'enquête peut être examinée comme une pratique intentionnelle. Elle ne désigne pas un événement isolé, mais un ensemble d'actions et de travaux coordonnés par lesquels un ou plusieurs agents cherchent à traiter une difficulté descriptive.
+
+La distinction proposée par Stéphane Ferret entre action et pratique permet de préciser ce point. Une action est un geste ou une pensée intentionnels, imputables à un agent. Une pratique rassemble plusieurs actions qui prennent sens dans une activité plus large. La mobilisation de l'enquête relève principalement de cette seconde caractérisation : sélectionner une ressource, construire une comparaison, reprendre une observation ou reformuler une question sont des actions distinctes qui participent d'un travail d'examen commun.
+
+Cette pratique est orientée par des fins, mais celles-ci ne sont pas nécessairement déterminées une fois pour toutes au commencement de l'enquête. La difficulté initiale fournit une première orientation au travail. Les résultats, les résistances rencontrées et les possibilités nouvelles peuvent conduire à préciser ou à transformer ce que l'enquête cherche à établir. Les moyens mobilisés et la détermination du problème se modifient ainsi réciproquement.
+
+L'intentionnalité ne signifie pas que chaque choix procède d'une délibération explicite. Certains usages sont habituels, certains choix restent provisoires et certaines raisons ne deviennent identifiables qu'au cours d'une reprise. Il importe toutefois que les décisions qui orientent significativement l'examen puissent être rapportées aux agents qui les prennent et aux raisons qui les soutiennent.
+
+Il faut à cet égard distinguer l'intention, la raison et la justification. L'intention caractérise ce que l'agent cherche à accomplir ; la raison rend son choix intelligible ; la justification concerne les éléments qui permettent de soutenir la pertinence de ce choix. Une décision peut être intentionnelle et intelligible sans être suffisamment justifiée.
+
+La mobilisation engage donc une responsabilité à l'égard des choix effectués et de leurs conséquences. Cette responsabilité ne suppose pas que l'enquêteur ait prévu toutes les conséquences de ses décisions. Elle implique qu'il puisse rendre compte de ce qui était connu, supposé ou incertain au moment du choix, puis examiner les effets effectivement produits.
+
+La mobilisation peut ainsi être comprise comme une pratique intentionnelle dont les moyens et les fins demeurent révisables. Son organisation ne relève ni d'une procédure prescrite ni d'une régulation entièrement automatique. Elle associe des actions délibérées, des habitudes de travail, des reprises et des transformations dont les raisons et les conséquences doivent pouvoir être examinées.
+
 ## 3. Le répertoire des ressources et le champ des possibilités
 
 ### 3.1. Distinguer ressources identifiées et possibilités de mobilisation
