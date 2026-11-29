@@ -16,6 +16,50 @@ La présente page ne cherche pas à établir une classification exhaustive de ce
 
 La mobilisation ne se mesure pas au nombre de ressources employées ni à la conformité à un parcours prédéfini. Elle s'apprécie à partir de ce que les ressources permettent effectivement d'examiner, des difficultés qu'elles rendent visibles, des possibilités qu'elles font apparaître et des limites qu'elles rencontrent.
 
+## Les distinctions nécessaires à l'analyse de la mobilisation
+
+La mobilisation de l'enquête engage des activités, des orientations, des ressources et des transformations dont les rapports doivent rester distincts. Leur confusion conduit à attribuer à une activité des propriétés qu'elle ne possède pas, à confondre ce qu'elle vise avec ce qu'elle produit ou à traiter comme équivalents des rapports de nature différente.
+
+Plusieurs distinctions sont donc nécessaires.
+
+### Orientation et engagement
+
+Le but désigne le résultat visé par une activité. L'intention caractérise l'engagement d'un agent à accomplir quelque chose. Le motif désigne ce qui donne une raison d'agir ou rend une action intelligible. La fonction désigne le rôle effectivement assumé par un élément ou une activité dans une pratique.
+
+Ces notions ne se confondent pas avec l'action, qui désigne ce qu'un agent fait, ni avec l'activité, qui désigne un ensemble organisé de conduites et d'actions. Une opération constitue une intervention déterminée au sein d'une activité.
+
+Une activité peut ainsi remplir une fonction différente de celle initialement recherchée, et les effets de son déroulement peuvent conduire à modifier son but.
+
+### Production et prolongement
+
+L'effet désigne une modification produite par une action ou une configuration. Le résultat désigne ce qui est obtenu ou accompli. Le produit désigne ce qui est élaboré au cours d'une activité. La conséquence désigne ce qui découle d'un événement, d'une action, d'une décision ou d'une proposition.
+
+Une enquête peut donc produire un document, obtenir un résultat, modifier une pratique et entraîner des conséquences qui n'étaient pas recherchées.
+
+### Production, inférence et justification
+
+La cause et la condition concernent les rapports qui contribuent à la production ou à la possibilité d'un événement. L'inférence désigne un passage entre des propositions. La raison désigne une considération mobilisée pour soutenir une proposition, une décision ou une action.
+
+Un effet produit ne constitue pas automatiquement une inférence. Une inférence ne constitue pas automatiquement une justification recevable. Ces rapports doivent être examinés selon leurs fonctions propres.
+
+### Disponibilité et qualification des éléments
+
+Une trace, un signal, un indice ou un signe ne désignent pas le même statut. De même, une donnée, une information et une preuve ne sont pas interchangeables.
+
+Un élément recueilli ou rendu disponible ne devient pertinent pour l'enquête qu'au sein d'une configuration qui lui attribue une fonction déterminée. Sa mobilisation dépend donc des relations dans lesquelles il est inscrit, des discriminations qu'il permet et des critères auxquels son usage peut être soumis.
+
+### Possibilité, réalisation et évaluation
+
+Une capacité désigne une possibilité de réalisation dans certaines conditions. Une compétence caractérise une capacité acquise ou reconnue à accomplir une activité selon certaines exigences. Une performance désigne une réalisation effective dans une situation déterminée. Un critère permet d'apprécier cette réalisation.
+
+La mobilisation d'une ressource ne garantit donc ni sa performance ni la recevabilité de ce qui est produit à partir d'elle.
+
+### Principe de distinction
+
+Ces notions ne constituent pas les étapes d'une procédure. Elles permettent d'examiner différents rapports engagés dans une même mobilisation : ce qui l'oriente, ce qui est accompli, ce qui est produit, ce qui peut en être inféré et ce qui peut être justifié.
+
+La mobilisation de l'enquête consiste précisément à organiser et à réviser ces rapports en fonction du problème examiné. Elle ne les réduit pas à une chaîne causale, à une progression intentionnelle ou à un enchaînement inférentiel unique.
+
 ## 1. Une enquête prend forme à partir d'une difficulté
 
 ### 1.1. La difficulté comme point de départ provisoire
