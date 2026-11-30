@@ -25,6 +25,8 @@ Ces pages présentent l'objet de Protokin, ses engagements méthodologiques, sa 
 - [Nom, origine et portée](fr/nom-origine-portee.md) — Examiner le choix du nom Protokin et les limites des rapprochements qu'il suggère.
 - [Architecture du projet](fr/architecture-projet.md) — Présenter l'organisation documentaire du corpus et la fonction respective de ses ressources.
 - [Architecture fonctionnelle de l'enquête](fr/architecture-fonctionnelle-de-l-enquete.md) — Présenter les ressources fonctionnelles de l'enquête, leurs statuts et leurs relations.
+- [Motifs structurants de Protokin](fr/motifs-structurants.md) — Identifier les préoccupations intellectuelles récurrentes dans les différentes ressources du projet.
+- [Structures intellectuelles du projet](fr/structures-intellectuelles-du-projet.md) — Examiner les relations entre les motifs, les distinctions et les exigences qui organisent la démarche.
 - [Enquête et organisation des notions](fr/enquete-et-organisation-des-notions.md) — Expliquer comment les notions du corpus sont mobilisées et examinées.
 - [Parcours de lecture](fr/parcours-de-lecture.md) — Proposer des accès au corpus selon les questions du lecteur.
 - [Pourquoi ne pas alourdir l'enquête ?](fr/pourquoi-ne-pas-alourdir-l-enquete.md) — Examiner quand une distinction, une catégorie ou un contrôle supplémentaire apporte réellement quelque chose à l'enquête.
@@ -41,6 +43,7 @@ L'enquête ne consiste pas à parcourir une succession prédéterminée d'opéra
 
 - [Problème descriptif](fr/probleme-descriptif.md) — Caractériser les difficultés qui rendent nécessaire l'examen d'une pratique descriptive.
 - [Enquête](fr/enquete.md) — Définir l'enquête comme examen situé et révisable des pratiques descriptives.
+- [Mobilisation de l'enquête](fr/mobilisation-de-l-enquete.md) — Examiner comment les ressources sont sélectionnées, associées, transformées et révisées dans le traitement d'une difficulté descriptive.
 - [La chaîne principale de l'enquête](fr/la-chaine-principale-de-l-enquete.md) — Présenter les opérations de référence et leurs articulations possibles, sans prescrire leur ordre de mobilisation.
 - [Articulation des orientations et des opérations](fr/orientation-et-chemin-de-l-enquete.md) — Examiner la distinction entre les rapports de questionnement et les travaux mobilisés pour traiter une difficulté.
 - [Conduire une enquête](fr/conduire-une-enquete.md) — Donner des repères pour organiser, mobiliser et reprendre les ressources de Protokin dans une situation concrète.
@@ -103,7 +106,7 @@ Les opérations et les orientations sont distinctes, mais leur mobilisation est 
 - [Niche biologique](fr/niche-biologique.md) — Examiner les relations entre organismes et environnement.
 - [RDRD et entrée perceptive](fr/rdrd-et-entree-perceptive.md) — Examiner les dispositions de discrimination, les réponses perceptives et leurs limites.
 - [Position épistémique](fr/position-epistemique.md) — Examiner les ressources et les contraintes qui affectent la production et l'évaluation des descriptions.
-
+- [Énergie et information](fr/energie-et-information.md) — Distinguer les conditions énergétiques de réalisation d'une activité et les ressources informationnelles qui contribuent à son organisation et à sa différenciation.
 Ces ressources portent sur des conditions, des contraintes, des positions ou des limites susceptibles d'affecter plusieurs pratiques. Elles ne constituent pas des opérations ou des orientations supplémentaires.
 
 ### C. Temporalité, historicité et transformations
@@ -228,6 +231,7 @@ Ces ressources permettent d'étudier comment les différences, les catégories, 
 - [Thème](fr/theme.md) — Examiner le regroupement de récits autour d'un sujet commun et les conditions de leur comparaison.
 - [De la notion au concept](fr/de-la-notion-au-concept.md) — Examiner comment les termes, les notions et les concepts sont déterminés, comment un même terme peut recevoir plusieurs déterminations conceptuelles et quelles fonctions les concepts remplissent dans les pratiques.
 - [Motif](fr/motif.md) — Distinguer les motifs qui conduisent un agent à agir, les causes d'une conduite et les raisons susceptibles de la justifier.
+- [Motifs, structures relationnelles et pratiques descriptives](fr/motifs-structures-relationnelles-et-pratiques-descriptives.md) — Examiner comment les motifs sont identifiés, mis en relation et organisés dans les pratiques descriptives.
 - [Qualification morale : cette personne est mauvaise](fr/cette-personne-est-mauvaise.md) — Examiner les fonctions descriptives et évaluatives d'une qualification morale.
 
 ### C. Images manifeste et scientifique
