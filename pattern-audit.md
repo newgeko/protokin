@@ -18,6 +18,7 @@ Il se distingue des documents suivants :
 - `audit-corpus.md` consigne les constats, les décisions et les interventions concernant l'état effectif du corpus ;
 - `fr/architecture-projet.md` présente l'organisation documentaire du projet ;
 - `fr/architecture-fonctionnelle-de-l-enquete.md` présente les ressources fonctionnelles mobilisables dans l'examen des pratiques descriptives ;
+- `fr/mobilisation-de-l-enquete.md` présente la mobilisation de l'enquête dans nos pratiques descriptives ;
 - `fr/tdm.md` organise l'accès aux ressources du corpus.
 
 Le présent document définit donc les conditions de l'examen, tandis que `audit-corpus.md` en conserve les résultats documentaires.
