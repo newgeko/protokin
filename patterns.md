@@ -34,6 +34,7 @@ Les autres documents de référence conservent leurs fonctions propres :
 
 - `fr/architecture-projet.md` présente l'organisation documentaire du projet ;
 - `fr/architecture-fonctionnelle-de-l-enquete.md` présente les ressources mobilisables dans l'examen des pratiques descriptives ;
+- `fr/mobilisation-de-l-enquete.md` présente la mobilisation de l'enquête dans nos pratiques descriptives ;
 - `fr/tdm.md` organise l'accès aux pages du corpus.
 
 ## 2. Principes éditoriaux
