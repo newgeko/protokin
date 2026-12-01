@@ -87,7 +87,7 @@ Il convient donc de distinguer le déroulement effectif de l'enquête, les possi
 
 La fonction transversale **Temporaliser** examine ces rapports entre temporalité effective, prospective et rétrospective. Les modalités pratiques de reprise et de reconstruction sont précisées dans [Conduire une enquête](fr/conduire-une-enquete.md). Le [plateau d'enquête](fr/plateau-d-enquete.md) peut, lorsque cela est utile, représenter les opérations mobilisées et les relations établies ou reconstruites entre elles.
 
-## La position discursive de l'agent enquêteur
+## 6. La position discursive de l'agent enquêteur
 
 L'agent enquêteur occupe plusieurs positions dans les pratiques discursives qu'il examine. Il intervient comme auditeur lorsqu'il reçoit, interroge et évalue les descriptions produites par les acteurs des pratiques étudiées. Il intervient comme locuteur lorsqu'il formule à son tour des propositions, des caractérisations et des conclusions relatives à ces pratiques.
 
@@ -103,7 +103,7 @@ L'enquêteur ne se situe donc pas à l'extérieur des pratiques discursives. Il 
 
 L'enquêteur est ainsi simultanément responsable de ses propres descriptions et engagé dans l'examen de celles des autres.
 
-## 6. Résultats et limites
+## 7. Résultats et limites
 
 Une enquête peut produire des résultats de portée différente. Elle peut notamment :
 
