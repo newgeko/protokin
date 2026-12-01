@@ -87,6 +87,22 @@ Il convient donc de distinguer le déroulement effectif de l'enquête, les possi
 
 La fonction transversale **Temporaliser** examine ces rapports entre temporalité effective, prospective et rétrospective. Les modalités pratiques de reprise et de reconstruction sont précisées dans [Conduire une enquête](fr/conduire-une-enquete.md). Le [plateau d'enquête](fr/plateau-d-enquete.md) peut, lorsque cela est utile, représenter les opérations mobilisées et les relations établies ou reconstruites entre elles.
 
+## La position discursive de l'agent enquêteur
+
+L'agent enquêteur occupe plusieurs positions dans les pratiques discursives qu'il examine. Il intervient comme auditeur lorsqu'il reçoit, interroge et évalue les descriptions produites par les acteurs des pratiques étudiées. Il intervient comme locuteur lorsqu'il formule à son tour des propositions, des caractérisations et des conclusions relatives à ces pratiques.
+
+Ces deux positions ne correspondent pas nécessairement à deux personnes distinctes ni à deux moments successifs. Elles désignent des fonctions discursives différentes qu'un même agent peut exercer au cours d'une enquête.
+
+En tant qu'auditeur, l'enquêteur examine les contenus avancés, les engagements associés aux assertions, les inférences mobilisées et les raisons susceptibles de soutenir les conclusions. Il peut demander des précisions, contester une qualification, accepter provisoirement une proposition ou suspendre son jugement.
+
+En tant que locuteur, il assume les descriptions et les conclusions qu'il produit. Ses propres propositions comportent des engagements qui peuvent être interrogés, contestés et soumis à justification. Leur statut d'analyse de second ordre ne leur confère aucune immunité particulière.
+
+Cette dualité implique une exigence de réflexivité : l'enquêteur doit pouvoir soumettre ses propres productions aux exigences d'examen qu'il applique aux pratiques étudiées. Les catégories, les critères, les inférences et les caractérisations qu'il mobilise restent susceptibles d'être révisés.
+
+L'enquêteur ne se situe donc pas à l'extérieur des pratiques discursives. Il participe lui-même à des pratiques de production, de réception, d'évaluation et de justification des descriptions. La distinction entre premier et second ordre caractérise ce qui est examiné, non une différence de statut épistémique garantissant la supériorité de l'enquêteur.
+
+L'enquêteur est ainsi simultanément responsable de ses propres descriptions et engagé dans l'examen de celles des autres.
+
 ## 6. Résultats et limites
 
 Une enquête peut produire des résultats de portée différente. Elle peut notamment :
