@@ -149,6 +149,24 @@ Ces notions ne constituent pas les moments successifs d'une procédure. Elles pe
 
 La mobilisation consiste à organiser et à réviser ces rapports en fonction de la difficulté examinée. Elle ne les réduit ni à une chaîne causale, ni à une progression intentionnelle, ni à un enchaînement inférentiel unique.
 
+### 2.8. Discrimination, dérivation relationnelle et transformation fonctionnelle
+
+La mobilisation de l'enquête ne dépend pas exclusivement de ressources conceptuelles ou discursives explicitement constituées. Elle engage également des capacités acquises de discrimination, des relations apprises et des fonctions comportementales qui contribuent à rendre certains éléments pertinents dans une activité.
+
+La **fonction de stimulus** désigne le rôle qu'un événement exerce dans une organisation comportementale déterminée, compte tenu du contexte, de l'histoire d'apprentissage et de l'activité considérée. Elle permet de distinguer les propriétés physiques d'un événement de la fonction qu'il exerce pour un organisme. Un même événement peut ainsi orienter différemment l'attention et la conduite selon les pratiques et les apprentissages concernés.
+
+L'**inférence combinatoire** désigne la dérivation de relations nouvelles à partir de relations apprises séparément. Elle permet d'examiner comment des relations déjà disponibles peuvent être mobilisées dans des configurations nouvelles, sans que chaque relation ait nécessairement fait l'objet d'un apprentissage direct.
+
+Les processus **cumulatifs** concernent la manière dont des observations, des relations et des résultats antérieurs contribuent progressivement à transformer les caractérisations disponibles. Leur accumulation ne produit pas automatiquement une conclusion : les éléments doivent être rapportés les uns aux autres et leurs conditions d'application examinées.
+
+Ces dimensions peuvent contribuer conjointement à la production descriptive. Une fonction de stimulus peut orienter l'attention vers un élément ; des relations apprises peuvent permettre de le rapporter à d'autres éléments ; des observations successives peuvent contribuer à modifier la caractérisation de la situation.
+
+Il ne s'agit toutefois ni d'étapes successives ni de mécanismes garantissant la pertinence des descriptions. La fonction comportementale d'un élément ne justifie pas son interprétation ; la dérivation d'une relation ne garantit pas son adéquation ; l'accumulation d'observations ne suffit pas à établir la recevabilité d'une conclusion.
+
+Pour Protokin, l'enjeu consiste à examiner comment ces capacités participent aux pratiques descriptives, comment elles sont mobilisées et transformées, et dans quelles conditions leurs productions peuvent être défendues.
+
+**La possibilité de produire une description ne se confond pas avec la possibilité de la justifier.**
+
 ## 3. Sélectionner et associer des ressources
 
 ### 3.1. Des ressources disponibles, non des prescriptions
