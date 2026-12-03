@@ -153,13 +153,15 @@ La mobilisation consiste à organiser et à réviser ces rapports en fonction de
 
 La mobilisation de l'enquête ne dépend pas exclusivement de ressources conceptuelles ou discursives explicitement constituées. Elle engage également des capacités acquises de discrimination, des relations apprises et des fonctions comportementales qui contribuent à rendre certains éléments pertinents dans une activité.
 
-La **fonction de stimulus** désigne le rôle qu'un événement exerce dans une organisation comportementale déterminée, compte tenu du contexte, de l'histoire d'apprentissage et de l'activité considérée. Elle permet de distinguer les propriétés physiques d'un événement de la fonction qu'il exerce pour un organisme. Un même événement peut ainsi orienter différemment l'attention et la conduite selon les pratiques et les apprentissages concernés.
+La **fonction de stimulus** désigne le rôle qu'un événement exerce dans une organisation comportementale déterminée, compte tenu du contexte, de l'histoire d'apprentissage et de l'activité considérée. Elle permet de distinguer les propriétés physiques d'un événement de la fonction qu'il exerce pour un organisme. Un même événement peut ainsi orienter différemment l'attention et la conduite selon les apprentissages et les pratiques dans lesquels il intervient.
 
-L'**inférence combinatoire** désigne la dérivation de relations nouvelles à partir de relations apprises séparément. Elle permet d'examiner comment des relations déjà disponibles peuvent être mobilisées dans des configurations nouvelles, sans que chaque relation ait nécessairement fait l'objet d'un apprentissage direct.
+Cette fonction n'est pas nécessairement attachée de manière permanente à l'événement. Les relations apprises peuvent transformer les fonctions comportementales de stimuli. Un événement peut ainsi acquérir une pertinence nouvelle, ou voir sa fonction modifiée, en raison des relations dans lesquelles il est désormais inscrit. La transformation fonctionnelle permet de comprendre comment l'apprentissage de relations peut modifier les conditions dans lesquelles certains éléments orientent une activité.
 
-Les processus **cumulatifs** concernent la manière dont des observations, des relations et des résultats antérieurs contribuent progressivement à transformer les caractérisations disponibles. Leur accumulation ne produit pas automatiquement une conclusion : les éléments doivent être rapportés les uns aux autres et leurs conditions d'application examinées.
+L'**inférence combinatoire** désigne la dérivation de relations nouvelles à partir de relations apprises séparément. Elle permet d'examiner comment des relations déjà disponibles peuvent être mobilisées dans des configurations nouvelles, sans que chaque relation ait nécessairement fait l'objet d'un apprentissage direct. Cette dérivation peut contribuer à transformer les fonctions comportementales des éléments concernés.
 
-Ces dimensions peuvent contribuer conjointement à la production descriptive. Une fonction de stimulus peut orienter l'attention vers un élément ; des relations apprises peuvent permettre de le rapporter à d'autres éléments ; des observations successives peuvent contribuer à modifier la caractérisation de la situation.
+Les processus **cumulatifs** concernent la manière dont des observations, des relations et des résultats antérieurs contribuent progressivement à transformer les caractérisations disponibles. Ils ne désignent pas nécessairement une catégorie d'inférence distincte. Leur intérêt tient à la manière dont des acquis antérieurs sont conservés, rapprochés, repris ou révisés dans un travail d'examen. Leur accumulation ne produit pas automatiquement une conclusion : les éléments doivent être rapportés les uns aux autres et leurs conditions d'application examinées.
+
+Ces dimensions peuvent contribuer conjointement à la production descriptive. Une fonction de stimulus peut orienter l'attention vers un élément ; des relations apprises peuvent permettre de le rapporter à d'autres éléments et de transformer sa pertinence dans l'activité ; des observations et des résultats successifs peuvent contribuer à modifier les caractérisations de la situation.
 
 Il ne s'agit toutefois ni d'étapes successives ni de mécanismes garantissant la pertinence des descriptions. La fonction comportementale d'un élément ne justifie pas son interprétation ; la dérivation d'une relation ne garantit pas son adéquation ; l'accumulation d'observations ne suffit pas à établir la recevabilité d'une conclusion.
 
@@ -173,7 +175,9 @@ Pour Protokin, l'enjeu consiste à examiner comment ces capacités participent a
 
 Une enquête dispose de ressources déjà constituées ou peut en produire de nouvelles au cours de son travail.
 
-Ces ressources peuvent provenir du corpus de Protokin, des pratiques étudiées, de travaux antérieurs, de méthodes disciplinaires, de matériaux empiriques ou de distinctions élaborées pour les besoins de l'examen.
+Ces ressources peuvent provenir du corpus de Protokin, des pratiques étudiées, de travaux antérieurs, de méthodes disciplinaires, de matériaux empiriques ou de distinctions élaborées pour les besoins de l'examen
+
+Elles comprennent également des capacités acquises de discrimination, des relations apprises et des fonctions comportementales susceptibles d'orienter la reconnaissance et la sélection des éléments pertinents. Ces ressources ne sont pas nécessairement explicites ni délibérément mobilisées, mais elles peuvent contribuer aux activités d'examen et être transformées par elles.
 
 Leur disponibilité ne suffit pas à établir leur pertinence. Une ressource devient pertinente lorsqu'elle contribue à examiner un aspect de la difficulté, à rendre une distinction possible, à préciser une relation, à confronter une description ou à expliciter les raisons d'une conclusion.
 
