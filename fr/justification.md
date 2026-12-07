@@ -80,6 +80,8 @@ La correction d'une transition ne garantit ni la vérité de ses prémisses ni l
 
 La justification examine les raisons de soutenir les prémisses, les règles mobilisées et la conclusion avancée. Elle ne se réduit ni à la correction formelle d'un raisonnement ni à la seule acceptation de ses règles dans une pratique.
 
+L'analyse contribue à expliciter les éléments et les distinctions sur lesquels repose un raisonnement ; l'examen logique permet d'évaluer les conséquences qui en sont tirées. La justification porte sur les raisons qui permettent de défendre les prémisses, les relations mobilisées et la conclusion. Ces contributions sont articulées, mais ne se substituent pas les unes aux autres.
+
 ### 4.7. Justification et objectivité
 
 L'objectivité constitue une exigence selon laquelle l'évaluation d'une affirmation ne doit pas être réduite aux préférences des participants ou à leur accord.
