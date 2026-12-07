@@ -329,6 +329,20 @@ Le rapprochement avec Levin ne suppose pas davantage l'adoption de ses hypothès
 
 **La mobilisation ne vise donc pas nécessairement à ramener une situation à un état préalablement fixé. Elle peut transformer simultanément les ressources disponibles, leur organisation et la détermination du problème à examiner.**
 
+### 4.6. Capacités de raisonnement et pratiques discursives
+
+La mobilisation de l'enquête engage des organismes capables de discriminer, d'apprendre, de dériver des relations et de produire des descriptions. Ces capacités reposent sur des conditions biologiques et comportementales qui peuvent contribuer à expliquer comment certaines activités d'examen deviennent possibles.
+
+Elles ne suffisent cependant pas à déterminer la recevabilité des descriptions produites ni la justification des conclusions qui en résultent.
+
+Il faut distinguer les capacités biologiques de raisonnement, les relations dérivées par apprentissage et les engagements normatifs associés aux affirmations dans les pratiques discursives. Un locuteur peut établir une relation nouvelle sans être en mesure de justifier son application dans une situation déterminée. Un auditeur peut également demander des raisons, contester les relations mobilisées ou mettre en question les conséquences d'une affirmation.
+
+La mobilisation de l'enquête ne se réduit donc ni à l'exercice de capacités cognitives ni à la production de relations nouvelles. Elle engage également des activités collectives d'examen dans lesquelles les descriptions, les critères et les conclusions peuvent être défendus, contestés et révisés.
+
+Cette distinction permet de maintenir ensemble les conditions matérielles de l'enquête et l'autonomie des exigences normatives qui organisent les pratiques discursives.
+
+Pour examiner plus précisément ces rapports, voir [Inférence — Transitions et engagements discursifs](fr/inference.md), notamment la distinction entre conditions biologiques, dérivation relationnelle et normativité discursive.
+
 ## 5. Reprendre et réviser les travaux
 
 ### 5.1. Une enquête faite de reprises
