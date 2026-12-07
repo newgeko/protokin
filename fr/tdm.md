@@ -151,7 +151,7 @@ Ces pages portent sur les ressources linguistiques et inférentielles mobilisée
 
 ### B. Inférence et espace des raisons
 
-- [Inférence](fr/inference.md) — Examiner les transitions qui autorisent, exigent ou excluent d'autres descriptions.
+- [Inférence](fr/inference.md) — Examiner les transitions entre contenus, leurs conséquences et leurs engagements, ainsi que les dominances fonctionnelles de l'analyse et de la logique.
 - [Portée inférentielle](fr/la-portee-inferentielle.md) — Examiner les conséquences, les engagements et les incompatibilités associés à un contenu.
 - [Inférence formelle](fr/inference-formelle.md) — Examiner la validité d'un raisonnement à partir de sa structure logique.
 - [Inférence matérielle](fr/inference-materielle.md) — Examiner les relations d'autorisation qui dépendent du contenu des énoncés.
