@@ -169,6 +169,14 @@ Pour Protokin, l'enjeu consiste à examiner comment ces capacités participent a
 
 **La possibilité de produire une description ne se confond pas avec la possibilité de la justifier.**
 
+L'analyse et la logique constituent deux dominances fonctionnelles susceptibles d'intervenir dans ces activités. L'analyse privilégie la distinction, la décomposition et l'organisation des éléments ; la logique privilégie l'examen des relations de conséquence et d'incompatibilité entre les propositions. Elles ne forment pas deux facultés indépendantes ni deux étapes successives : toute analyse mobilise des inférences, tandis que tout raisonnement logique suppose un travail de détermination des termes et des propositions.
+
+La RFT permet d'examiner certaines conditions comportementales de discrimination et de dérivation relationnelle qui contribuent à ces activités. Elle ne suffit cependant pas à établir la correction d'une inférence ni à justifier l'usage d'une relation dans une pratique discursive. L'examen de ces usages engage les relations normatives entre les affirmations, les conséquences et les raisons dont les locuteurs doivent répondre.
+
+Dans la mobilisation de l'enquête, ces ressources ne sont pas engagées selon un ordre prédéfini. Une difficulté peut appeler une distinction analytique, faire apparaître une conséquence inattendue ou conduire à une demande de justification. Les résultats obtenus peuvent ensuite conduire à reprendre les catégories, les relations ou les critères initialement retenus.
+
+Pour approfondir ces distinctions, voir "Inférence — Transitions et engagements discursifs" (fr/inference.md), notamment la section consacrée aux dominances fonctionnelles de l'analyse et de la logique.
+
 ## 3. Sélectionner et associer des ressources
 
 ### 3.1. Des ressources disponibles, non des prescriptions
