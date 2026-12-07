@@ -119,7 +119,90 @@ La correction d’un passage ne garantit donc ni la vérité de ses prémisses n
 
 Voir [Recevabilité](fr/recevabilite.md), [Justification](fr/justification.md), [Raison](fr/raison.md) et [Critère](fr/critere.md).
 
-## 7. Position dans l’enquête de Protokin
+## 7. Conditions biologiques, dérivation relationnelle et normativité discursive
+
+L'examen de l'inférence demande de distinguer les conditions biologiques qui rendent possibles certaines activités de raisonnement, les capacités de dérivation relationnelle étudiées par la psychologie comportementale et les relations normatives qui organisent les pratiques discursives.
+
+Ces dimensions peuvent intervenir dans une même situation sans désigner le même phénomène. Les confondre conduirait à traiter les conditions de production d'une inférence comme si elles suffisaient à établir sa correction ou sa justification.
+
+### 7.1. Les conditions biologiques du raisonnement
+
+Les activités de discrimination, de mémorisation, de comparaison, d'anticipation et de contrôle mobilisent différentes fonctions cérébrales. Les recherches en neurosciences, notamment celles de Robert Sapolsky sur les déterminations biologiques du comportement, examinent les conditions dans lesquelles ces activités sont produites et régulées.
+
+Le cortex préfrontal participe notamment à la mémoire de travail, à la planification, à l'évaluation de conséquences et au contrôle de certaines réponses. Il ne constitue cependant pas un centre autonome de la logique. Les activités de raisonnement mobilisent des réseaux cérébraux distribués, dont le fonctionnement dépend de leurs relations avec d'autres systèmes.
+
+Cette contribution biologique permet d'examiner comment un organisme devient capable de maintenir des informations, de comparer des situations, d'anticiper des conséquences et de modifier ses réponses.
+
+Elle ne permet pas de localiser dans une région cérébrale la validité d'une inférence, la justification d'une proposition ou la recevabilité d'une affirmation dans une pratique discursive.
+
+Il faut donc distinguer les conditions biologiques de production d'une activité de raisonnement et les critères selon lesquels les contenus et les transitions produits peuvent être examinés.
+
+### 7.2. La dérivation relationnelle dans la RFT
+
+La théorie des cadres relationnels (*Relational Frame Theory*, RFT) étudie notamment comment un organisme apprend à établir des relations entre des stimuli et comment il peut dériver de nouvelles relations à partir de relations apprises.
+
+L'inférence mutuelle concerne la dérivation d'une relation réciproque à partir d'une relation apprise. L'inférence combinatoire concerne la dérivation de relations nouvelles à partir de plusieurs relations apprises.
+
+Ces capacités permettent d'examiner comment un organisme peut établir des relations qui n'ont pas fait l'objet d'un apprentissage direct sous la même forme. Elles contribuent ainsi à comprendre certaines formes de généralisation, de classification et de transformation des fonctions de stimulus.
+
+La dérivation relationnelle ne doit toutefois pas être confondue avec la justification d'une conclusion.
+
+Une relation peut être effectivement dérivée sans que son application soit adéquate à la situation considérée. De même, la transformation d'une fonction de stimulus ne suffit pas à établir qu'une affirmation constitue une raison recevable dans une pratique discursive.
+
+La RFT permet donc d'examiner certaines conditions comportementales de production de relations nouvelles. Elle ne constitue pas, à elle seule, une théorie de la validité logique ou de la justification discursive.
+
+### 7.3. La normativité des pratiques discursives
+
+L'inférentialisme, notamment dans les travaux de Wilfrid Sellars et de Robert Brandom, examine les relations entre les contenus discursifs, les engagements et les conséquences auxquels les locuteurs s'exposent lorsqu'ils avancent une affirmation.
+
+Dans une pratique discursive, soutenir une proposition ne consiste pas seulement à produire une réponse ou à établir une relation entre des éléments. Le locuteur prend position à l'égard d'autres affirmations et peut être conduit à répondre des conséquences de ce qu'il soutient.
+
+L'auditeur peut demander des raisons, contester les prémisses, relever une incompatibilité ou demander une précision. Le locuteur doit alors pouvoir maintenir, limiter, justifier ou réviser son affirmation.
+
+La normativité inférentielle concerne ainsi les conditions dans lesquelles des contenus autorisent certaines transitions, engagent leurs auteurs et peuvent être défendus ou contestés dans une pratique.
+
+Cette normativité ne se déduit pas de la seule capacité biologique à produire des relations. Elle suppose des pratiques dans lesquelles les locuteurs et les auditeurs reconnaissent, attribuent et examinent des engagements.
+
+L'inférentialisme ne décrit donc pas une faculté cérébrale supplémentaire. Il examine les relations normatives constitutives des pratiques discursives.
+
+### 7.4. Distinguer production, dérivation et justification
+
+Les trois dimensions précédentes peuvent être rapprochées sans être converties les unes dans les autres.
+
+Il faut distinguer :
+
+- **La production biologique** : les activités cérébrales et corporelles qui rendent possibles certaines discriminations, certains apprentissages et certaines activités de raisonnement.
+- **La dérivation relationnelle** : les capacités par lesquelles un organisme établit de nouvelles relations à partir de relations apprises.
+- **La normativité discursive** : les engagements, les conséquences et les exigences de justification associés aux affirmations dans une pratique collective.
+
+Ces distinctions ne décrivent ni trois étapes successives ni trois niveaux indépendants. Elles indiquent des objets d'examen différents qui peuvent intervenir conjointement dans une même situation.
+
+Un locuteur peut, par exemple, dériver une relation à partir de plusieurs relations apprises et produire une affirmation qui en dépend. Cette affirmation peut ensuite être examinée par un auditeur, qui demande si les relations mobilisées sont pertinentes, si la conclusion est correctement construite et si les raisons avancées permettent de la défendre.
+
+La capacité à produire une conclusion, la possibilité de dériver une relation et la responsabilité de justifier une affirmation ne désignent donc pas la même chose.
+
+La dépendance biologique des activités discursives ne détermine pas à elle seule les conditions normatives de leur exercice. Inversement, l'autonomie des relations de justification ne signifie pas que les pratiques discursives seraient indépendantes des organismes, de leurs capacités et de leurs conditions matérielles.
+
+### 7.5. Portée pour l'examen inférentiel
+
+Pour Protokin, cette distinction permet d'examiner les relations entre les conditions de production d'une description, les capacités relationnelles mobilisées et les raisons qui permettent de soutenir ses conclusions.
+
+Elle évite notamment de :
+
+- déduire la validité d'une conclusion de l'activité cérébrale qui l'a produite ;
+- confondre une relation dérivée avec une relation justifiée ;
+- assimiler une transformation de fonction de stimulus à une modification de la signification discursive ;
+- considérer une capacité de raisonnement comme une garantie de recevabilité ;
+- réduire les engagements d'un locuteur à des dispositions comportementales ;
+- traiter les normes discursives comme des propriétés biologiques localisables.
+
+L'examen peut ainsi porter séparément sur les conditions biologiques d'une activité, les relations effectivement dérivées et les engagements associés aux affirmations produites.
+
+Ces dimensions peuvent également devenir pertinentes lorsqu'une difficulté descriptive conduit à examiner les conditions dans lesquelles une description a été produite, les relations sur lesquelles elle repose et les raisons permettant de la défendre.
+
+**La genèse biologique d'une description, la dérivation des relations qu'elle mobilise et la recevabilité des inférences qu'elle engage constituent des questions distinctes. Leur articulation demande un examen, non une réduction de l'une à l'autre.**
+
+## 8. Position dans l’enquête de Protokin
 
 L’inférence intervient dans l’examen des relations entre des descriptions, des engagements et des conclusions. Elle contribue à rendre explicites les dépendances discursives mobilisées dans une pratique.
 
@@ -131,7 +214,7 @@ Dans l’architecture fonctionnelle de l’enquête, l’examen des inférences 
 
 L’inférence est ainsi une ressource d’analyse dont la pertinence dépend du problème descriptif rencontré.
 
-## 8. Limites
+## 9. Limites
 
 L’analyse d’une inférence ne permet pas, à elle seule, de conclure :
 
@@ -149,7 +232,7 @@ Il faut préciser les contenus concernés, les règles et les prémisses mobilis
 
 L’analyse peut alors établir qu’un passage est correctement construit dans certaines conditions, qu’il nécessite des éléments supplémentaires ou qu’il doit être révisé. Elle ne garantit pas, par elle-même, la vérité des prémisses ni la résolution du problème descriptif.
 
-## 9. Synthèse
+## 10. Synthèse
 
 Une inférence est une transition discursive qui relie des contenus selon des relations d’autorisation, d’engagement ou d’incompatibilité.
 
@@ -163,7 +246,7 @@ L’inférence formelle et l’inférence matérielle examinent des dimensions d
 
 L’inférence contribue ainsi à l’enquête sans se substituer à l’examen des prémisses, à la justification des conclusions ni à l’évaluation de l’adéquation d’une description.
 
-## 10. Pour poursuivre
+## 11. Pour poursuivre
 
 - [La portée inférentielle](fr/la-portee-inferentielle.md)
 - [Inférence formelle](fr/inference-formelle.md)
