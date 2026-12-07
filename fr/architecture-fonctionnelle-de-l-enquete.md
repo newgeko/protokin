@@ -93,7 +93,21 @@ Si un travail ne trouve pas de caractérisation satisfaisante dans les opératio
 
 Les opérations rendent les travaux d'examen identifiables et discutables. Elles ne garantissent pas, à elles seules, la pertinence des résultats obtenus.
 
-Voir [Les opérations de référence et leurs articulations](fr/la-chaine-principale-de-l-enquete.md).
+### Analyse et logique dans les opérations d'examen
+
+L'analyse et la logique ne constituent pas des opérations supplémentaires de l'architecture fonctionnelle.
+
+Elles désignent deux dominances fonctionnelles susceptibles d'intervenir dans plusieurs travaux d'examen.
+
+L'analyse contribue notamment à différencier les éléments, à préciser les catégories, à décomposer les relations et à expliciter les critères mobilisés.
+
+La logique contribue à examiner les relations de conséquence, de compatibilité et d'incompatibilité entre les propositions et les engagements considérés.
+
+Une même opération peut mobiliser ces deux dominances. Distinguer peut nécessiter un examen des conséquences associées aux catégories retenues ; Justifier peut demander à la fois une clarification analytique des prémisses et un examen logique des conclusions.
+
+Leur mobilisation ne détermine aucun ordre obligatoire. Elle dépend du problème examiné et des difficultés qui apparaissent au cours de l'enquête.
+
+Ces dominances ne modifient donc pas le nombre ni la fonction des opérations de référence. Elles permettent de caractériser certains aspects du travail accompli dans leur mobilisation.
 
 ## 3. Les orientations : caractériser les rapports de questionnement
 
