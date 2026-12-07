@@ -183,7 +183,29 @@ La capacité à produire une conclusion, la possibilité de dériver une relatio
 
 La dépendance biologique des activités discursives ne détermine pas à elle seule les conditions normatives de leur exercice. Inversement, l'autonomie des relations de justification ne signifie pas que les pratiques discursives seraient indépendantes des organismes, de leurs capacités et de leurs conditions matérielles.
 
-### 7.5. Portée pour l'examen inférentiel
+### 7.5. Analyse et logique : deux dominances fonctionnelles
+
+L'analyse et la logique désignent deux dominances fonctionnelles au sein des activités cognitives et inférentielles. Elles ne correspondent ni à deux facultés indépendantes ni à deux étapes successives du raisonnement.
+
+L'activité analytique privilégie la distinction, la décomposition, la comparaison et l'organisation des éléments examinés. Elle permet notamment de différencier des catégories, de préciser les termes employés, d'isoler des critères et de rendre explicites les relations entre plusieurs éléments.
+
+L'activité logique privilégie l'examen des relations de conséquence, de compatibilité et d'incompatibilité entre des propositions. Elle permet notamment de déterminer ce qui découle de prémisses admises, quelles conclusions sont autorisées et quelles affirmations ne peuvent être maintenues conjointement dans certaines conditions.
+
+Cette distinction ne signifie pas que l'analyse serait dépourvue d'inférences ou que la logique pourrait s'exercer sans travail analytique. Toute catégorisation, toute subsomption et toute exclusion mobilisent déjà des relations inférentielles. Inversement, l'examen logique suppose que les termes, les propositions et les rapports concernés aient été suffisamment déterminés pour que leurs relations puissent être examinées.
+
+Les deux dominances se présupposent donc et peuvent se corriger mutuellement. Une analyse peut faire apparaître une distinction inadéquate ou une catégorie trop générale. L'examen logique peut révéler qu'une distinction introduite ne permet pas de soutenir les conséquences qui lui sont associées. La révision de l'une peut ainsi conduire à reprendre l'autre.
+
+Ces activités reposent sur des capacités biologiques et cognitives qui ne sont pas propres à une faculté cérébrale unique. La discrimination, l'attention, la mémoire de travail, la comparaison, le maintien de relations et l'évaluation de conséquences mobilisent différentes fonctions et différents réseaux cérébraux. Leur distinction fonctionnelle ne doit donc pas être convertie en une localisation anatomique stricte.
+
+La RFT contribue à examiner certaines conditions comportementales de ces activités. Les relations dérivées peuvent participer à la formation de catégories, à la comparaison et au raisonnement relationnel. Elle éclaire ainsi transversalement les activités analytiques et logiques, sans déterminer la correction des transitions ni la recevabilité des affirmations qui en résultent.
+
+Dans les pratiques discursives, l'inférentialisme permet d'examiner les engagements associés aux affirmations et les conséquences auxquelles leurs locuteurs doivent répondre. L'analyse contribue à expliciter les termes, les catégories et les critères mobilisés ; la logique permet d'examiner les conséquences et les incompatibilités associées aux propositions. Ces deux activités prennent ainsi place dans un espace de justification où leurs résultats peuvent être contestés et révisés.
+
+Il faut toutefois distinguer la fonction de ces ressources de leur ordre de mobilisation. Une demande de justification peut conduire à analyser les catégories employées, à examiner les conséquences d'une affirmation ou à reprendre les prémisses sur lesquelles elle repose. À l'inverse, une difficulté de catégorisation peut faire apparaître une contradiction ou conduire à demander des raisons supplémentaires. Aucun ordre unique ne s'impose indépendamment du problème examiné.
+
+**L'analyse privilégie la détermination des éléments et de leurs relations ; la logique privilégie l'examen des conséquences entre propositions. Toutes deux mobilisent des inférences et peuvent être révisées dans les pratiques discursives où les locuteurs répondent de leurs engagements.**
+
+### 7.6. Portée pour l'examen inférentiel
 
 Pour Protokin, cette distinction permet d'examiner les relations entre les conditions de production d'une description, les capacités relationnelles mobilisées et les raisons qui permettent de soutenir ses conclusions.
 
