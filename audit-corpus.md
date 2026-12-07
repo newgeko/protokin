@@ -827,6 +827,46 @@ Ne pas ajouter une composante à l'architecture au seul motif qu'un concept poss
 
 Examiner le travail effectivement réalisé et la contribution propre de la ressource.
 
+### 6.5. Analyse, logique et analyticité
+
+**Constat vérifié**
+
+La page `fr/inference.md`, dans sa section 7.5, distingue l'analyse et la logique comme deux dominances fonctionnelles des activités cognitives et inférentielles.
+
+La page `fr/mobilisation-de-l-enquete.md`, dans sa section 2.8, reprend cette distinction pour examiner les activités engagées dans la mobilisation.
+
+La distinction porte notamment sur :
+- la différenciation, la décomposition et l'organisation des éléments ;
+- l'examen des relations de conséquence et d'incompatibilité entre propositions.
+
+Les pages consacrées à l'inférence formelle et à l'inférence matérielle distinguent par ailleurs la validité structurelle et les relations d'autorisation dépendant du contenu conceptuel.
+
+**Interprétation**
+
+L'organisation actuelle permet de distinguer les fonctions analytiques et logiques sans en faire des opérations supplémentaires.
+
+Une précision reste cependant nécessaire concernant les différents usages du terme analytique.
+
+L'activité analytique, l'analyticité sémantique et la tradition de philosophie analytique ne désignent pas le même objet.
+
+Leur confusion pourrait conduire à interpréter la distinction fonctionnelle de Protokin comme une prise de position sur la possibilité de définir les vérités analytiques.
+
+Il convient également de préserver la distinction entre l'examen logique des conséquences et la seule validité formelle.
+
+**Intervention proposée**
+
+1. Compléter `fr/inference.md` afin de distinguer explicitement activité analytique, analyticité sémantique et philosophie analytique.
+2. Préciser dans `fr/mobilisation-de-l-enquete.md` que l'analyse y désigne une activité d'examen.
+3. Harmoniser le vocabulaire de `fr/inference-formelle.md` pour éviter de confondre analyse et examen logique de la forme.
+4. Préciser dans `fr/architecture-fonctionnelle-de-l-enquete.md` que l'analyse et la logique ne constituent pas des opérations supplémentaires.
+5. Actualiser la présentation de l'inférence dans `fr/tdm.md`.
+
+**Décision à valider**
+
+Ne pas créer de page autonome consacrée à l'analyse et à la logique.
+
+Maintenir leur distinction au sein des ressources existantes et préserver la séparation entre analyse, inférence et justification.
+
 ## 7. Organisation documentaire et cohérence éditoriale
 
 ### 7.1. Répartition des documents de référence
