@@ -205,6 +205,25 @@ Il faut toutefois distinguer la fonction de ces ressources de leur ordre de mobi
 
 **L'analyse privilégie la détermination des éléments et de leurs relations ; la logique privilégie l'examen des conséquences entre propositions. Toutes deux mobilisent des inférences et peuvent être révisées dans les pratiques discursives où les locuteurs répondent de leurs engagements.**
 
+#### 7.5.1. Activité analytique et analyticité sémantique
+
+Le terme analytique possède plusieurs usages qu'il importe de ne pas confondre.
+
+Dans le présent examen, l'activité analytique désigne un travail de différenciation, de décomposition et de clarification des éléments mobilisés dans un raisonnement ou une pratique descriptive. Elle concerne la manière dont les termes, les catégories, les critères et les relations sont rendus suffisamment explicites pour être examinés.
+
+L'analyticité désigne une autre question : celle du statut de certaines propositions dont la vérité est traditionnellement considérée comme dépendante de leur signification. Dans la caractérisation classique, les vérités logiques constituent un cas particulier de vérités analytiques. D'autres propositions sont dites analytiques en vertu de relations de définition ou de synonymie entre leurs expressions.
+
+Cette distinction a notamment été discutée par Frege et remise en question par Quine dans *Deux dogmes de l'empirisme*. Quine conteste la possibilité de fonder une distinction générale entre vérités analytiques et vérités synthétiques sans présupposer des notions de synonymie ou de signification dont le statut reste problématique.
+
+Il faut donc distinguer deux questions :
+
+- **L'activité analytique** : comment les éléments d'un examen sont-ils différenciés, décomposés et clarifiés ?
+- **L'analyticité sémantique** : en vertu de quoi certaines propositions sont-elles considérées comme vraies ?
+
+La philosophie analytique désigne quant à elle une tradition philosophique historiquement diverse, qui accorde une place importante à l'analyse des concepts, des propositions et du langage. Elle ne se confond ni avec la logique formelle ni avec une théorie particulière de la vérité analytique.
+
+Pour Protokin, la distinction entre analyse et logique porte principalement sur leurs fonctions dans les activités d'examen. Elle ne présuppose aucune position particulière sur la possibilité de définir une classe stable de vérités analytiques.
+
 ### 7.6. Portée pour l'examen inférentiel
 
 Pour Protokin, cette distinction permet d'examiner les relations entre les conditions de production d'une description, les capacités relationnelles mobilisées et les raisons qui permettent de soutenir ses conclusions.
