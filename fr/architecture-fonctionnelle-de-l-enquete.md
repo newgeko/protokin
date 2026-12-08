@@ -60,6 +60,8 @@ Il ne faut donc pas confondre :
 
 L'architecture rend les ressources identifiables. La mobilisation concerne leur engagement effectif.
 
+L'architecture fonctionnelle caractérise les ressources et les fonctions susceptibles de contribuer à l'enquête. La mobilisation désigne leur engagement situé dans le traitement d'une difficulté descriptive. Elle ne consiste pas à appliquer une organisation préalablement définie : elle associe, transforme et révise les ressources en fonction des exigences de l'examen. Les résultats de cette mobilisation peuvent à leur tour conduire à reprendre l'architecture fonctionnelle elle-même.
+
 Voir [Mobilisation de l'enquête](fr/mobilisation-de-l-enquete.md).
 
 ## 2. Les opérations : caractériser les travaux d'examen
