@@ -111,6 +111,24 @@ La logique examine les relations de conséquence, de compatibilité et d'incompa
 
 Cette distinction ne suppose ni que l'analyse précède nécessairement la logique, ni que la logique fournisse à l'analyse ses fondements. Leur articulation dépend du problème examiné. Les distinctions analytiques peuvent modifier les propositions dont les conséquences sont examinées ; inversement, l'examen logique peut conduire à reprendre les distinctions et les catégories initialement retenues.
 
+### Articulation avec les autres travaux d'examen
+
+L'analyse et la logique ne rendent pas compte, à elles seules, de l'ensemble des travaux engagés dans une enquête. Elles interviennent conjointement avec d'autres contributions qui concernent l'élucidation des significations, l'épreuve des caractérisations, leur justification et la révision des résultats de l'examen.
+
+L'élucidation contribue à préciser les significations, les usages et les distinctions associés aux termes et aux catégories mobilisés dans une pratique descriptive. Elle permet de rendre explicites les sens engagés dans une description, sans présupposer que leur clarification conduise nécessairement à des définitions ou à des équivalences sémantiques.
+
+L'analyse explicite les composantes, les distinctions, les critères et les relations qui organisent un examen. La logique examine les conséquences, les compatibilités et les incompatibilités entre les propositions et les engagements considérés. Ces deux contributions peuvent intervenir conjointement : les distinctions analytiques déterminent en partie ce dont les conséquences logiques sont examinées, tandis que l'examen de ces conséquences peut conduire à reprendre les distinctions initialement retenues.
+
+L'épreuve consiste à examiner les caractérisations au regard des matériaux, des observations, des situations et des difficultés auxquels elles se rapportent. Elle permet notamment d'interroger leur adéquation et la pertinence des critères mobilisés. Une caractérisation analytiquement explicite et logiquement cohérente ne se trouve pas, de ce seul fait, suffisamment étayée.
+
+La justification porte sur les raisons avancées pour soutenir les descriptions, les critères retenus et les inférences mobilisées. Elle engage les responsabilités discursives du locuteur et de l'auditeur : avancer une caractérisation, c'est aussi pouvoir répondre des raisons qui la soutiennent et examiner celles qui lui sont opposées. La correction logique des inférences ne suffit donc pas à établir la recevabilité d'une description.
+
+La révision réflexive concerne la possibilité de reprendre les résultats et les conditions de l'examen lui-même. Les distinctions produites par l'analyse, les critères mobilisés, les inférences examinées et les justifications avancées restent susceptibles d'être contestés, précisés ou redélimités. La réflexivité ne constitue pas une opération finale venant achever l'enquête : elle désigne la possibilité de soumettre à nouveau l'examen à ses propres exigences.
+
+Ces contributions ne forment ni une succession d'étapes ni une classification exhaustive de travaux indépendants. Elles peuvent se recouvrir, se soutenir ou se remettre mutuellement en question. Leur mobilisation dépend des difficultés rencontrées et peut conduire à modifier les opérations engagées, les ressources retenues ou la délimitation du problème.
+
+L'architecture fonctionnelle distingue ainsi plusieurs contributions à l'examen sans fixer leur ordre ni déterminer à l'avance leur combinaison. Elle rend leurs articulations examinables, mais ne les soustrait pas à la révision.
+
 ## 3. Les orientations : caractériser les rapports de questionnement
 
 Une orientation précise sous quel rapport une situation, une pratique, une description ou un résultat est interrogé.
