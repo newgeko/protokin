@@ -101,6 +101,16 @@ La logique intervient dans ce même travail en examinant les relations de consé
 
 Analyse et logique contribuent ainsi conjointement à l'examen sans se substituer l'une à l'autre. Leur articulation dépend des opérations mobilisées, des questions posées et des difficultés rencontrées. 
 
+### Portée de la distinction
+
+La distinction entre analyse et logique ne reprend pas simplement l'opposition entre analyse philosophique et logique formelle dans la tradition analytique. Elle permet de différencier deux contributions à l'examen des pratiques descriptives.
+
+L'analyse contribue à expliciter les éléments d'un examen, à préciser les catégories mobilisées, à établir des distinctions et à rendre examinables les critères et les relations qui organisent une description. Elle ne se réduit pas à la recherche de synonymies, d'identités de sens ou de définitions.
+
+La logique examine les relations de conséquence, de compatibilité et d'incompatibilité entre les propositions et les engagements considérés. Elle ne se limite pas à la formalisation symbolique : elle porte également sur les inférences dont l'évaluation dépend du contenu des propositions et des engagements qu'elles impliquent.
+
+Cette distinction ne suppose ni que l'analyse précède nécessairement la logique, ni que la logique fournisse à l'analyse ses fondements. Leur articulation dépend du problème examiné. Les distinctions analytiques peuvent modifier les propositions dont les conséquences sont examinées ; inversement, l'examen logique peut conduire à reprendre les distinctions et les catégories initialement retenues.
+
 ## 3. Les orientations : caractériser les rapports de questionnement
 
 Une orientation précise sous quel rapport une situation, une pratique, une description ou un résultat est interrogé.
