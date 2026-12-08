@@ -51,7 +51,21 @@ Leur pertinence doit être établie à partir de la situation examinée. Il faut
 
 Le problème descriptif ne se réduit donc pas à la présence d'une incertitude. Il apparaît lorsque cette incertitude affecte ce qu'une pratique peut identifier, décrire, discuter ou soutenir.
 
-## 3. Distinguer le problème de son diagnostic et de la tension
+#3. Du mythe du donné à l'examen des descriptions
+
+Une interaction causale avec le monde ne constitue pas, à elle seule, une justification de ce que nous en disons. Une stimulation sensorielle peut provoquer une discrimination, orienter une réaction ou contribuer à un apprentissage. Elle ne détermine cependant pas, par sa seule occurrence, la recevabilité d'une description.
+
+Cette distinction permet d'éviter de confondre les conditions causales de formation d'une description avec les conditions normatives de son examen. Qu'un organisme soit affecté par une situation, qu'il y réagisse ou qu'il y développe des habitudes discriminatoires ne suffit pas à établir les raisons pour lesquelles une caractérisation devrait être retenue plutôt qu'une autre.
+
+Une description mobilise des ressources conceptuelles, des catégories, des critères et des relations inférentielles. Elle prend place dans des pratiques où les locuteurs peuvent être tenus de répondre de leurs affirmations et où les auditeurs peuvent en examiner les raisons, les conséquences et les limites.
+
+Le fait descriptif ne constitue donc pas un donné épistémique indépendant des pratiques qui permettent de l'établir. Cela ne signifie pas que le monde serait produit par nos descriptions, ni que toutes les caractérisations se vaudraient. Cela signifie que leur adéquation, leur justification et leur révisabilité ne peuvent être examinées sans considérer les ressources et les normes engagées dans leur établissement.
+
+L'enquête porte précisément sur ces conditions : elle examine comment une pratique transforme des interactions, des discriminations et des informations disponibles en descriptions susceptibles d'être justifiées, contestées et révisées.
+
+La critique du mythe du donné ne conduit donc pas à nier le monde ou ses effets causaux. Elle conduit à refuser que ces effets puissent, sans médiation, tenir lieu de raisons.
+
+## 4. Distinguer le problème de son diagnostic et de la tension
 
 Identifier un problème descriptif ne revient pas encore à déterminer précisément ce qui l'explique ni comment le traiter.
 
@@ -77,7 +91,7 @@ Le problème descriptif désigne la difficulté à examiner ; la tension en cara
 
 Voir [Tension](fr/tension.md).
 
-## 4. Exemple : une catégorie et un cas limite
+## 5. Exemple : une catégorie et un cas limite
 
 Une catégorie permet habituellement de classer des situations et de guider une décision. Un nouveau cas apparaît, mais les critères disponibles ne permettent pas de déterminer clairement s'il relève de cette catégorie.
 
@@ -98,7 +112,7 @@ Il peut également montrer que la catégorie reste pertinente dans les condition
 
 Cet exemple montre qu'un problème descriptif ne prescrit pas nécessairement une transformation. Il rend nécessaire un examen dont les résultats restent ouverts.
 
-## 5. Ce que le problème descriptif n'établit pas
+## 6. Ce que le problème descriptif n'établit pas
 
 L'identification d'un problème descriptif ne prouve pas :
 
@@ -121,7 +135,7 @@ Enfin, un problème descriptif ne provient pas nécessairement du langage seul. 
 
 Les relations entre les descriptions, les pratiques concernées et les conditions dans lesquelles elles se déploient doivent être examinées, non présupposées.
 
-## 6. Du problème à l'enquête
+## 7. Du problème à l'enquête
 
 Le problème descriptif ne constitue pas seulement le point de départ chronologique d'une enquête. Il en est le principe générateur : c'est à partir de la difficulté rencontrée que se précisent les besoins d'examen, les questions à traiter et les ressources susceptibles d'y répondre.
 
