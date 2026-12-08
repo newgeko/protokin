@@ -95,19 +95,11 @@ Les opérations rendent les travaux d'examen identifiables et discutables. Elles
 
 ### Analyse et logique dans les opérations d'examen
 
-L'analyse et la logique ne constituent pas des opérations supplémentaires de l'architecture fonctionnelle.
+L'analyse mobilise les opérations de l'enquête pour différencier, décomposer, caractériser et organiser les éléments d'un examen. Elle ne constitue pas une opération supplémentaire, mais une dominance fonctionnelle susceptible d'intervenir dans plusieurs opérations. Elle ne détermine pas davantage leur ordre de mobilisation : les opérations engagées dépendent de la difficulté examinée et peuvent être reprises ou associées au cours de l'enquête.
 
-Elles désignent deux dominances fonctionnelles susceptibles d'intervenir dans plusieurs travaux d'examen.
+La logique intervient dans ce même travail en examinant les relations de conséquence, de compatibilité et d'incompatibilité entre les propositions et les engagements considérés. Elle ne se confond pas avec l'organisation analytique des éléments : identifier les composantes d'un raisonnement ne suffit pas à établir la correction des inférences qui les relient.
 
-L'analyse contribue notamment à différencier les éléments, à préciser les catégories, à décomposer les relations et à expliciter les critères mobilisés.
-
-La logique contribue à examiner les relations de conséquence, de compatibilité et d'incompatibilité entre les propositions et les engagements considérés.
-
-Une même opération peut mobiliser ces deux dominances. Distinguer peut nécessiter un examen des conséquences associées aux catégories retenues ; Justifier peut demander à la fois une clarification analytique des prémisses et un examen logique des conclusions.
-
-Leur mobilisation ne détermine aucun ordre obligatoire. Elle dépend du problème examiné et des difficultés qui apparaissent au cours de l'enquête.
-
-Ces dominances ne modifient donc pas le nombre ni la fonction des opérations de référence. Elles permettent de caractériser certains aspects du travail accompli dans leur mobilisation.
+Analyse et logique contribuent ainsi conjointement à l'examen sans se substituer l'une à l'autre. Leur articulation dépend des opérations mobilisées, des questions posées et des difficultés rencontrées. 
 
 ## 3. Les orientations : caractériser les rapports de questionnement
 
