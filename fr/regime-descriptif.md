@@ -80,6 +80,32 @@ Ces éléments peuvent diverger. Une règle écrite peut ne pas correspondre aux
 
 La stabilisation d'une règle ne suffit donc pas à établir sa justification. De même, la régularité d'une pratique ne garantit pas la correction des descriptions qu'elle produit.
 
+
+### Conditions d'application et méta-prémisses
+
+L'examen des règles d'un régime descriptif ne porte pas seulement sur leur formulation et leur application. Il doit également considérer les conditions qui rendent leur emploi recevable dans une pratique déterminée.
+
+Une règle ne s'applique pas indépendamment des catégories, des critères et des distinctions qui permettent d'identifier les situations auxquelles elle est destinée. Son application suppose notamment que certaines caractérisations soient admises, que des différences soient jugées pertinentes et que les relations mobilisées soient considérées comme appropriées.
+
+On peut désigner par **méta-prémisse** une proposition ou une condition explicitée qui contribue à autoriser l'emploi d'une règle dans une situation déterminée. Elle ne constitue pas nécessairement une prémisse supplémentaire dans chaque inférence. Elle rend examinables les conditions auxquelles une règle est reconnue comme applicable.
+
+Il faut ainsi distinguer :
+
+- la règle formulée ;
+- les conditions de son application ;
+- les critères qui permettent d'apprécier cette application ;
+- les raisons avancées pour défendre la pertinence de la règle et de ses critères.
+
+Ces dimensions peuvent être stabilisées dans une pratique sans être entièrement explicites ni faire l'objet d'un accord permanent.
+
+La reconnaissance d'une méta-prémisse ne garantit toutefois pas la validité de la règle qu'elle contribue à autoriser. La condition invoquée peut elle-même être contestée, se révéler insuffisante ou ne plus convenir à certaines situations.
+
+Il ne s'agit donc pas de construire une hiérarchie indéfinie de règles qui en valideraient d'autres. L'examen doit pouvoir porter sur les conditions effectives d'application, les conséquences des règles et les difficultés rencontrées dans leur usage.
+
+Un régime descriptif organise ainsi des conditions de recevabilité sans disposer d'une autorité définitive sur leur validité. Ces conditions restent accessibles à l'examen et à la révision.
+
+La stabilisation d'une règle, même accompagnée de conditions explicites d'application, ne constitue donc pas une garantie de sa pertinence.
+
 ### 3.4. Les supports et les conditions matérielles
 
 Les descriptions dépendent également de supports, d'instruments, de documents, de procédures et de ressources matérielles.
