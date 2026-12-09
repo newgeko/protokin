@@ -126,6 +126,22 @@ Protokin ne prend pas une ontologie générale pour point de départ. Il ne pré
 
 Cette réserve ne signifie pas que Protokin serait dépourvu de tout engagement ontologique. L'enquête suppose notamment que les pratiques rencontrent des situations, des événements et des contraintes qui ne sont pas réductibles à leurs descriptions. Elle admet que celles-ci peuvent être inadéquates à ce qu'elles prétendent établir et que les situations peuvent leur opposer une résistance.
 
+### Conditions matérielles, régimes descriptifs et révisabilité
+
+Les pratiques descriptives sont exercées par des organismes et des collectifs matériellement situés. Leur activité dépend de conditions physiques, biologiques, temporelles et énergétiques qui ne sont pas entièrement déterminées par leurs descriptions. Le temps disponible, les ressources mobilisables et les possibilités d'action limitent notamment l'étendue et la durée des examens qu'ils peuvent entreprendre.
+
+Ces conditions matérielles ne déterminent pas directement la recevabilité des descriptions. Il faut distinguer les conditions causales qui rendent une activité possible, les contraintes qui affectent son déroulement et les raisons qui permettent de défendre une caractérisation ou une conclusion.
+
+Les régimes descriptifs organisent les catégories, les critères, les règles et les engagements à partir desquels les pratiques produisent et examinent leurs descriptions. Ils déterminent également des conditions de recevabilité pour les inférences et les règles mobilisées. Certaines de ces conditions peuvent être explicitées sous la forme de méta-prémisses : elles contribuent à autoriser l'emploi d'une règle sans garantir définitivement sa validité.
+
+Ces conditions restent elles-mêmes examinables. Leur explicitation ne met pas fin à la demande de justification et ne conduit pas à construire une hiérarchie indéfinie de règles de validation.
+
+Les pratiques rencontrent par ailleurs des résistances qui peuvent rendre certaines de leurs configurations descriptives insuffisantes ou intenables. Le **butoir** désigne une telle résistance rencontrée dans une configuration déterminée. Il ne constitue ni une justification ultime ni une règle extérieure qui viendrait arbitrer les descriptions. Il rend manifeste une limite susceptible de conduire à la problématisation et à la réorganisation de l'enquête.
+
+La mobilisation de l'enquête intervient dans ces conditions. Elle consiste à sélectionner, associer, éprouver et réviser des ressources en fonction des difficultés rencontrées et des possibilités effectives de poursuivre l'examen. Les contraintes matérielles peuvent limiter cet examen ou imposer son interruption, sans que cette interruption établisse la validité des conclusions obtenues.
+
+L'enquête articule ainsi des conditions matérielles d'effectivité, des organisations descriptives et des exigences normatives de justification. Ces dimensions sont interdépendantes sans être convertibles les unes dans les autres. Une résistance ne constitue pas une raison, une contrainte énergétique ne valide pas une décision et l'acceptation d'une règle ne garantit pas la correction de son application.
+
 Les questions ontologiques ne sont donc ni acceptées par principe ni exclues par méthode. Les affirmations concernant l'existence d'une entité, les propriétés d'un objet ou la nature d'un processus peuvent devenir des objets d'enquête.
 
 Il s'agit alors d'examiner ce qui est affirmé, à quoi l'affirmation se rapporte, les conditions de son identification, les éléments qui la soutiennent et les raisons de la maintenir ou de la contester.
