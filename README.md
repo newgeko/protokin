@@ -64,6 +64,12 @@ L'architecture fonctionnelle ne détermine pas à elle seule la conduite d'une e
 
 La mobilisation désigne l'activité située par laquelle des ressources sont sélectionnées, combinées, éprouvées, transformées ou abandonnées en fonction du problème examiné.
 
+La mobilisation s'effectue dans des conditions matérielles limitées. Le temps, l'énergie, les capacités disponibles et les contraintes de l'environnement affectent les possibilités de poursuivre un examen et de mobiliser certaines ressources. Ces conditions ne déterminent cependant pas la recevabilité des descriptions ni la justification des conclusions.
+
+Les pratiques descriptives rencontrent également des résistances. Le butoir désigne une résistance qui met en difficulté une configuration descriptive et peut rendre nécessaire sa réorganisation. Il ne constitue pas une justification ultime : il rend certaines limites examinables sans déterminer à lui seul les réponses à leur apporter.
+
+Les régimes descriptifs organisent les catégories, les critères, les règles et les conditions de recevabilité des inférences. Ces conditions peuvent elles-mêmes être examinées et révisées. La mobilisation de l'enquête permet de reprendre les ressources et les engagements concernés, sans supposer qu'une règle, une convention ou une justification puisse garantir définitivement toutes les autres.
+
 Une enquête ne suit donc pas nécessairement un ordre prédéfini. Elle peut revenir sur une caractérisation, déplacer ses critères, reformuler le problème, introduire de nouvelles distinctions ou suspendre provisoirement une conclusion.
 
 Cette mobilisation engage également la responsabilité discursive des participants. Le locuteur répond de ses affirmations et des engagements qu'elles impliquent ; l'auditeur peut en examiner les raisons, les conséquences et les conditions de recevabilité.
