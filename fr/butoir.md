@@ -60,6 +60,32 @@ L'enquête doit donc déterminer si l'échec tient, par exemple, à une conditio
 
 ---
 
+## Butoir, arrêt pratique et limites de l'examen
+
+Le butoir permet de caractériser une résistance rencontrée dans une configuration donnée. Il ne constitue pas pour autant une justification ultime qui viendrait mettre fin à toute demande de justification.
+
+Il faut distinguer la limite rencontrée par une pratique et l'interruption de l'examen qui porte sur cette limite.
+
+Une résistance matérielle peut rendre une opération impossible, compromettre une attente ou empêcher le maintien d'une configuration descriptive. Elle ne détermine cependant ni la description à retenir ni les raisons qui permettent de la défendre.
+
+L'examen lui-même rencontre également des limites matérielles. Les organismes qui enquêtent disposent d'un temps, d'une énergie, d'une attention et de ressources qui ne sont pas illimités. Ces conditions restreignent les possibilités de poursuivre une investigation, de multiplier les confrontations ou de reprendre indéfiniment les justifications.
+
+Il importe toutefois de ne pas confondre ces deux fonctions :
+
+- le butoir désigne une résistance rencontrée dans une configuration ;
+- les contraintes temporelles et énergétiques limitent les possibilités de mobilisation et de poursuite de l'examen ;
+- l'interruption pratique d'un examen ne démontre pas que ses conclusions sont définitivement justifiées.
+
+Le butoir ne résout donc pas une régression logique ou normative par l'introduction d'une dernière condition de validation. Il contribue à rendre manifeste une limite effective qui peut obliger à réorganiser l'enquête.
+
+Une enquête peut ainsi être interrompue faute de temps ou de ressources, alors même que certaines questions restent ouvertes. Elle peut également aboutir à une conclusion provisoire suffisamment justifiée pour permettre une décision, sans que toute possibilité de contestation ou de révision soit épuisée.
+
+La distinction est importante : une limite matérielle peut imposer une décision ou une interruption sans produire, par elle-même, la justification de cette décision.
+
+Le butoir contribue ainsi à situer l'enquête dans des conditions d'effectivité, sans se substituer aux exigences discursives qui règlent l'examen des conclusions.
+
+---
+
 Le butoir dans l'enquête
 
 Le butoir intervient principalement du côté de la Condition et de l'Ancrage, mais son rôle se prolonge dans les opérations d'épreuve et de reconstruction.
