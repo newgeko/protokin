@@ -256,6 +256,33 @@ La mobilisation engage donc une responsabilité à l'égard des choix effectués
 
 La mobilisation peut ainsi être comprise comme une pratique intentionnelle dont les moyens et les fins demeurent révisables.
 
+### 3.6. Sélection et limites matérielles de la mobilisation
+
+La mobilisation de l'enquête est exercée par des organismes et des collectifs dont les possibilités d'action et d'examen sont matériellement limitées.
+
+Le temps disponible, les ressources énergétiques, les capacités attentionnelles, les instruments accessibles et les conditions matérielles de la situation influencent les possibilités de poursuivre un examen, de multiplier les confrontations ou de reprendre les travaux antérieurs.
+
+Ces contraintes ne déterminent pas directement les ressources qui doivent être retenues ni les conclusions qui doivent être admises. Elles contribuent cependant à déterminer ce qui peut effectivement être entrepris dans une situation donnée.
+
+La mobilisation comporte ainsi une dimension de sélection qui ne relève pas uniquement d'un choix intellectuel ou méthodologique. Elle dépend également des possibilités effectives de l'organisme et des collectifs engagés dans l'enquête.
+
+Il faut distinguer :
+
+- **La pertinence d'une ressource** : son rapport avec la difficulté examinée.
+- **Sa disponibilité** : la possibilité matérielle de la mobiliser.
+- **Son coût de mobilisation** : le temps, l'énergie et les autres ressources nécessaires à son emploi.
+- **Sa contribution effective** : ce que son utilisation permet réellement d'examiner ou d'établir.
+
+Une ressource peut être pertinente sans être disponible. Une ressource disponible peut être trop coûteuse au regard des conditions de l'enquête. Une ressource peu coûteuse peut également se révéler insuffisante pour traiter la difficulté.
+
+Ces contraintes peuvent conduire à différer un examen, à réduire son étendue, à privilégier certaines confrontations ou à interrompre provisoirement les travaux.
+
+Cette interruption ne constitue pas une validation des résultats obtenus. Elle indique que les conditions de poursuite de l'examen ne sont plus réunies ou que les acteurs considèrent qu'un résultat provisoire suffit à soutenir une décision.
+
+La mobilisation doit donc être comprise comme une organisation révisable des ressources sous des contraintes d'effectivité. Elle ne suppose ni disponibilité illimitée des moyens ni possibilité de poursuivre indéfiniment l'examen des conditions qui autorisent les descriptions et les inférences.
+
+Les contraintes matérielles expliquent certaines sélections et certaines interruptions. Elles ne se substituent pas aux raisons qui permettent de défendre les choix effectués.
+
 ## 4. Transformer les ressources et faire apparaître de nouvelles possibilités
 
 ### 4.1. Répertoire et possibilités de mobilisation
