@@ -88,6 +88,37 @@ Il faut enfin distinguer la correction du passage et l’adéquation descriptive
 
 Pour approfondir ces distinctions, voir [Inférence formelle](fr/inference-formelle.md) et [Inférence matérielle](fr/inference-materielle.md).
 
+### Formulation d'une règle et exercice de l'inférence
+
+La formulation d'une règle d'inférence ne doit pas être confondue avec l'activité qui consiste à effectuer une inférence conformément à cette règle.
+
+Le paradoxe de Lewis Carroll, présenté dans « What the Tortoise Said to Achilles » (1895), met en évidence cette distinction.
+
+Achille demande à la Tortue d'admettre deux prémisses et la relation qui permet d'en tirer une conclusion. La Tortue accepte les propositions, mais refuse d'effectuer le passage inférentiel. Achille tente alors de transformer la règle en une proposition supplémentaire. La difficulté se reproduit : l'acceptation de cette nouvelle proposition ne réalise toujours pas l'inférence. Il faudrait une nouvelle règle pour autoriser son application.
+
+Le paradoxe montre qu'une proposition qui énonce une règle ne réalise pas, par elle-même, l'activité inférentielle qu'elle décrit. Transformer une règle en contenu propositionnel ne suffit donc pas à expliquer comment cette règle est effectivement appliquée.
+
+Cette difficulté concerne également les tentatives de fonder la logique sur des conventions. Dans « Truth by Convention » (1936), W. V. O. Quine examine les limites d'une explication des vérités logiques par l'adoption de conventions. Les conventions peuvent définir des règles et contribuer à constituer un langage formalisé. Toutefois, leur application suppose déjà des capacités permettant de reconnaître et d'effectuer des transitions inférentielles.
+
+La difficulté ne consiste pas à nier le rôle des conventions dans les pratiques logiques. Elle consiste à ne pas leur attribuer une fonction explicative qu'elles ne peuvent remplir seules.
+
+La position de Carnap doit être distinguée de cette réduction. Son principe de tolérance autorise la construction de différents systèmes linguistiques et logiques selon leurs règles et leurs objectifs. La question de la constitution d'un système ne se confond cependant pas avec celle de l'activité qui permet d'appliquer ses règles.
+
+Il faut ainsi distinguer :
+
+- la formulation d'une règle ;
+- la reconnaissance des conditions dans lesquelles elle s'applique ;
+- l'activité consistant à effectuer la transition qu'elle autorise ;
+- l'examen de la correction de cette transition.
+
+Cette distinction rejoint celle entre analyse et logique. L'analyse permet de déterminer les éléments, les prémisses, les catégories et les conditions mobilisés dans un raisonnement. La logique examine les relations de conséquence, de compatibilité et d'incompatibilité entre les propositions. Ni l'une ni l'autre ne se réduit à la formulation d'un ensemble de règles.
+
+Dans une pratique discursive, l'application d'une règle peut également être discutée par les locuteurs et les auditeurs. Ils peuvent demander si les conditions sont réunies, si les prémisses sont recevables ou si la conclusion découle effectivement des engagements pris.
+
+La règle n'est donc ni une simple convention qui garantirait sa propre application, ni une proposition dont l'acceptation suffirait à produire l'inférence.
+
+Pour Protokin, cette distinction permet de maintenir ensemble l'explicitation des règles, l'activité inférentielle et l'examen de leur correction.
+
 ## 6. Inférence, recevabilité et justification
 
 L’inférence ne doit pas être confondue avec la recevabilité.
