@@ -294,6 +294,7 @@ L'épreuve désigne une exigence générale de confrontation. Elle ne constitue 
 
 - [Comparer deux descriptions](fr/comparer-deux-descriptions.md) — Mettre en regard les différences d'engagement, de fonction et de conséquence entre deux descriptions.
 - [Exégèse](fr/exegese.md) — Reconstruire le fonctionnement descriptif d'un texte et examiner le réemploi de ses ressources dans une autre enquête.
+- [Constitution et transmission des corpus](fr/constitution-et-transmission-des-corpus.md) — Examiner les conditions historiques et institutionnelles de constitution, de conservation et de transmission des corpus documentaires.
 - [Révision descriptive et résultats scientifiques](fr/revision-descriptive-et-resultats-scientifiques.md) — Examiner comment un résultat scientifique peut conduire à réviser une description, ses critères ou les engagements associés.
 
 #### C. Instruments d'épreuve
