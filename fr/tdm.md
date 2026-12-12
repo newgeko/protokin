@@ -330,6 +330,7 @@ Les études de cas permettent d'examiner des distinctions, des descriptions et d
 - [Intelligence artificielle](fr/intelligence-artificielle.md) — Examiner ce que les classifications, prédictions, recommandations et productions d'un système d'IA permettent de conclure.
 - [Conscience artificielle — Chiang et Bentham](fr/conscience-ia-chiang-bentham.md) — Examiner les arguments qui relient comportement linguistique, fonctionnement computationnel et expérience subjective.
 - [Pont Saint-Bénezet](fr/pont-saint-benezet.md) — Examiner les rapports entre dégradation d'un ouvrage, entretien, continuité du franchissement et décisions d'abandon.
+- [Transmission du corpus aristotélicien](fr/transmission-du-corpus-aristotelicien.md) — Examiner la constitution, la transmission, la traduction et les transformations éditoriales du corpus attribué à Aristote.
 
 ## X. Références philosophiques
 
