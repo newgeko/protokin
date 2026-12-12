@@ -346,6 +346,7 @@ Ces pages présentent des ressources conceptuelles utiles à l'examen des pratiq
 - [Charles Sanders Peirce](fr/charles-sanders-peirce.md) — Examiner la clarification pragmatique des concepts, les relations sémiotiques, l'abduction et la révision des croyances.
 - [Ludwig Wittgenstein](fr/ludwig-wittgenstein.md) — Examiner les rapports entre usages du langage, suivi des règles, formes de vie et critères de correction.
 - [Wilfrid Sellars](fr/wilfrid-sellars.md) — Examiner la critique du donné et les rapports entre expérience, explication et espace des raisons.
+- [Éducation et communauté linguistique chez Sellars](fr/education-et-communaute-linguistique-chez-sellars.md) — Examiner le rôle de l'apprentissage, de l'éducation et de la transmission communautaire dans l'acquisition des capacités linguistiques et la participation aux pratiques normatives.
 - [Robert Brandom](fr/robert-brandom.md) — Examiner la priorité explicative de la pragmatique, les engagements discursifs, le contenu inférentiel et les conditions de l'objectivité.
 - [Joseph Rouse](fr/joseph-rouse.md) — Examiner les pratiques scientifiques comme activités matérielles, sociales et normativement organisées.
 - [Ruth Millikan](fr/ruth-millikan.md) — Examiner les fonctions propres et les propositions de la téléosémantique concernant le contenu représentatif.
