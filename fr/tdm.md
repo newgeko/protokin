@@ -151,6 +151,7 @@ Ces pages portent sur les ressources linguistiques et inférentielles mobilisée
 
 ### B. Inférence et espace des raisons
 
+- [Genèse causale, correction inférentielle et justification discursive](fr/genese-causale-correction-inferentielle-justification-discursive.md) — Distinguer les conditions causales de production d'une inférence, les conditions de sa correction et les conditions discursives de sa justification.
 - [Inférence](fr/inference.md) — Examiner les transitions entre contenus, leurs conséquences et leurs engagements, ainsi que les dominances fonctionnelles de l'analyse et de la logique.
 - [Portée inférentielle](fr/la-portee-inferentielle.md) — Examiner les conséquences, les engagements et les incompatibilités associés à un contenu.
 - [Inférence formelle](fr/inference-formelle.md) — Examiner la validité d'un raisonnement à partir de sa structure logique.
