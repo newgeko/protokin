@@ -26,11 +26,19 @@ Cette orientation repose sur cinq engagements :
 - **Non-ontologique** : Protokin refuse de réifier les catégories descriptives en essences ou en constituants ultimes de la réalité.
 - **Révisable** : aucune organisation des ressources ni aucune caractérisation n'est soustraite par principe à la révision.
 
-La distinction entre les **conditions causales** de formation d'une description et les **conditions normatives** de sa justification est centrale.
+La distinction entre les **conditions causales** de formation d'une description et les **conditions normatives** de son examen est centrale.
 
-Qu'une situation affecte un organisme, produise une régularité ou explique causalement la formation d'une description ne suffit pas à justifier cette description. Sa recevabilité suppose des pratiques discursives dans lesquelles des raisons peuvent être avancées, examinées et contestées.
+Qu'une situation affecte un organisme, produise une régularité ou explique causalement la formation d'une description ne suffit pas à justifier cette description. Sa recevabilité suppose des pratiques dans lesquelles des raisons peuvent être avancées, examinées et contestées.
 
-La genèse d'une description n'est donc pas sa recevabilité, pas plus que la discrimination d'une différence n'est encore sa justification. Cette distinction n'implique pas une indépendance absolue des pratiques discursives à l'égard de leurs conditions matérielles et causales. Elle permet de reconnaître la spécificité des normes et des responsabilités engagées dans l'espace des raisons.
+Cette distinction conduit à distinguer trois questions :
+
+- **La genèse causale** : dans quelles conditions matérielles, perceptives, cognitives, techniques, sociales et historiques une description ou une inférence a-t-elle été produite ?
+- **La correction inférentielle** : quelles relations entre les contenus mobilisés autorisent le passage des prémisses à une conclusion, et sous quelles conditions ?
+- **La justification discursive** : quelles raisons et quels critères permettent de défendre les engagements associés à une caractérisation ou à une conclusion devant autrui ?
+
+Ces questions portent sur des dimensions distinctes d'une même pratique. Elles ne constituent pas trois étapes successives. La correction inférentielle et la justification discursive relèvent toutes deux de l'examen normatif, sans se confondre : examiner ce que des prémisses autorisent à conclure ne suffit pas à justifier les prémisses elles-mêmes.
+
+La genèse d'une description n'est donc pas sa recevabilité, pas plus que la discrimination d'une différence n'est encore sa justification. Cette distinction n'implique pas une indépendance absolue des pratiques discursives à l'égard de leurs conditions matérielles et causales. Elle permet de reconnaître la spécificité des normes, des engagements et des responsabilités associés aux pratiques discursives.
 
 ## 2. Le problème descriptif
 
@@ -69,6 +77,8 @@ Face à une résistance empirique ou conceptuelle, rien ne prédétermine s'il f
 L'enquête peut suspendre provisoirement une conclusion, reprendre une distinction ou revenir sur ses propres présupposés. Elle ne relève ni d'un algorithme rigide ni d'une improvisation arbitraire : les choix opérés doivent pouvoir être rapportés aux difficultés examinées et aux raisons qui les motivent.
 
 Cette mobilisation engage la **responsabilité discursive** des participants. Le locuteur répond de ses caractérisations et des engagements inférentiels qu'elles impliquent. L'auditeur est habilité à en demander les raisons, à en examiner les conséquences et à en contester la recevabilité.
+
+Cette responsabilité ne dispense pas d'examiner séparément la correction des inférences mobilisées. Une conclusion peut découler correctement de prémisses sans que celles-ci soient suffisamment établies ; inversement, la défense discursive d'une position ne garantit pas à elle seule la correction des passages inférentiels qui la soutiennent.
 
 L'enquête ne consiste donc pas seulement à transformer des descriptions. Elle engage également des participants dans des pratiques où les caractérisations, les inférences et les justifications peuvent être discutées et révisées.
 
@@ -121,6 +131,7 @@ Les documents méthodologiques et théoriques peuvent notamment être consultés
 - `fr/mobilisation-de-l-enquete.md` — la mobilisation située et révisable des ressources.
 - `fr/plans-et-niveaux-de-l-analyse-descriptive.md` — les distinctions entre les plans et les niveaux de l'analyse.
 - `fr/inference.md` — les relations inférentielles et leurs conséquences.
+- `fr/genese-causale-correction-inferentielle-justification-discursive.md` — distinguer la genèse causale d'une inférence, sa correction et sa justification discursive.
 - `fr/enquete-et-organisation-des-notions.md` — l'organisation des notions dans l'enquête.
 - `fr/conduire-une-enquete.md` — la conduite de l'examen.
 
