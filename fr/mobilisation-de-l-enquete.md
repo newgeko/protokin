@@ -382,6 +382,14 @@ Le rapprochement avec Levin ne suppose pas davantage l'adoption de ses hypothès
 
 **La mobilisation ne vise donc pas nécessairement à ramener une situation à un état préalablement fixé. Elle peut transformer simultanément les ressources disponibles, leur organisation et la détermination du problème à examiner.**
 
+### Sapolsky et la genèse causale des comportements humains
+
+Les travaux de Robert Sapolsky, notamment dans Behave: The Biology of Humans at Our Best and Worst (2017), constituent une troisième référence heuristique. Sapolsky examine les comportements humains en articulant plusieurs niveaux d'explication : activité neuronale, stimulations sensorielles, régulations hormonales, développement individuel, expérience, facteurs génétiques, conditions culturelles et histoire évolutionnaire. Son approche invite à ne pas isoler une cause unique, mais à examiner les interactions entre des facteurs qui interviennent à différentes échelles temporelles et organisationnelles.
+
+Pour Protokin, cet apport permet d'interroger les conditions causales dans lesquelles se constituent les comportements, les dispositions et les capacités mobilisées au cours des pratiques descriptives. Il rappelle notamment que les activités discursives ne sont pas indépendantes des conditions biologiques, développementales et sociales dans lesquelles elles prennent place.
+
+Cette référence ne conduit cependant pas à réduire la correction des inférences ou la justification des affirmations à leurs conditions causales de production. Expliquer pourquoi un individu adopte une description ne suffit pas à établir si cette description est recevable, ni si les inférences qui la soutiennent sont correctes. L'approche de Sapolsky contribue ainsi à l'examen de la genèse des pratiques humaines sans se substituer à l'analyse de leur normativité discursive.
+
 ## 6. Reprendre et réviser les travaux
 
 ### 6.1. Une enquête faite de reprises
