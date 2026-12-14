@@ -161,6 +161,7 @@ Ces pages portent sur les ressources linguistiques et inférentielles mobilisée
 - [Espace des raisons](fr/espace-des-raisons.md) — Situer les relations entre raisons, conclusions, habilitations et incompatibilités.
 - [Raison](fr/raison.md) — Préciser ce qui peut soutenir, contester ou conduire à réviser une conclusion.
 - [Justification](fr/justification.md) — Examiner les conditions dans lesquelles un engagement peut être défendu.
+- [Inférences matérielles, correction inférentielle et justification](fr/inferences-materielles-correction-et-justification.md) — Articuler les relations inférentielles dépendant du contenu des propositions, l'examen de leurs conditions de correction et la justification discursive des engagements qu'elles impliquent.
 - [Critère](fr/critere.md) — Préciser ce qui compte dans l'évaluation d'une attribution ou d'une conclusion.
 - [Pairs](fr/pairs.md) — Examiner l'engagement discursif et les habilitations dans les relations entre participants.
 - [Scorekeeping déontique](fr/scorekeeping-deontique.md) — Examiner comment les engagements et les habilitations sont attribués, suivis et contestés.
