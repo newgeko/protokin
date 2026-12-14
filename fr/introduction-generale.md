@@ -72,17 +72,14 @@ Il importe donc de distinguer les conditions matérielles de l'activité, les te
 
 ### 4.2. Activités cognitives et inférences
 
-Les pratiques descriptives mobilisent différentes activités de connaissance : prêter attention, percevoir, identifier, distinguer, anticiper, inférer, évaluer et réviser. Ces activités peuvent être distribuées entre plusieurs acteurs, instruments et dispositifs. Elles ne forment pas nécessairement une séquence ordonnée et ne se laissent pas ramener à un mécanisme unique.
+Les inférences matérielles constituent une dimension importante de ces pratiques. Contrairement aux inférences dont la correction dépend uniquement de leur forme logique, elles reposent sur les relations entre les contenus des propositions mobilisées. Passer de la pluie au sol mouillé, d'une caractéristique observée à une identification ou d'un constat à une conséquence pratique suppose des engagements conceptuels et des relations dont la portée dépend des conditions d'emploi.
 
-Il faut notamment distinguer la genèse cognitive d'une inférence, sa correction et sa justification. Les processus par lesquels une inférence est produite ou reconnue peuvent être associatifs, perceptifs, heuristiques ou probabilistes. Leur étude ne suffit pas à déterminer si l'inférence est correcte.
+Ces relations peuvent être mobilisées sans être explicitement formulées. Leur présence dans une pratique ne garantit cependant pas leur correction. L'enquête peut donc examiner les conditions dans lesquelles elles autorisent effectivement un passage entre des propositions, les circonstances qui en limitent la portée et les raisons susceptibles de soutenir leur emploi.
 
-La correction inférentielle concerne les relations entre les éléments d'une inférence et les règles selon lesquelles elle est évaluée. La justification discursive concerne les raisons qu'un locuteur peut avancer et auxquelles un auditeur peut demander de répondre. Ces questions peuvent être articulées, mais elles ne se confondent pas.
+Il convient ainsi de distinguer les relations inférentielles matériellement mobilisées, les conditions de leur correction et les justifications discursives avancées pour les défendre. Une inférence peut être couramment admise sans être correcte dans toutes les circonstances ; elle peut également être correcte sans que son auteur soit en mesure d'en expliciter la justification.
 
-**La discrimination n'est pas encore la justification, et la genèse d'une description n'est pas sa recevabilité.**
-
-Les pratiques descriptives mobilisent différentes formes d'inférence, notamment déductives et inductives. Elles peuvent également examiner le degré de confirmation qu'un ensemble d'éléments apporte à une hypothèse. La validité déductive, la force inductive et la confirmation répondent à des questions distinctes.
-
-Protokin ne propose pas une théorie unifiée de l'inférence. Il permet d'examiner les règles, les engagements, les conséquences et les conditions de recevabilité mobilisés dans des pratiques déterminées.
+Pour approfondir cette distinction, voir
+[Inférences matérielles, correction inférentielle et justification](fr/inferences-materielles-correction-et-justification.md).
 
 ### 4.3. Langage, engagements et justification
 
