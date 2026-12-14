@@ -1,0 +1,266 @@
+# Inférences matérielles, correction inférentielle et justification
+
+## 1. Fonction
+
+Cette page distingue trois dimensions de l'activité inférentielle : les inférences matérielles mobilisées dans les pratiques descriptives, l'examen de leur correction et la justification discursive des engagements qu'elles impliquent.
+
+Cette distinction permet de comprendre comment une pratique peut mobiliser des relations inférentielles sans nécessairement expliciter les conditions qui les autorisent, et comment une enquête peut examiner ces relations, leurs limites et les raisons avancées pour les défendre.
+
+Elle s'inscrit dans la tradition de l'inférentialisme de Wilfrid Sellars et de Robert Brandom. Elle contribue à préciser le rapport entre les pratiques descriptives de premier ordre et leur examen réflexif dans Protokin.
+
+## 2. Le problème
+
+Les pratiques descriptives mobilisent continuellement des inférences. Une observation, une caractérisation ou une affirmation peut entraîner d'autres affirmations, orienter une décision ou exclure certaines interprétations.
+
+Ces passages ne relèvent pas tous de la seule forme logique. Ils dépendent également du contenu des concepts employés, des connaissances disponibles, des régularités admises et des conditions dans lesquelles les propositions sont mobilisées.
+
+Une difficulté apparaît lorsque les relations inférentielles habituellement admises sont contestées. Il devient alors nécessaire de distinguer plusieurs questions :
+
+- Quelles relations inférentielles la pratique mobilise-t-elle ?
+- Dans quelles conditions ces relations sont-elles correctes ?
+- Quelles raisons permettent de défendre leur emploi ?
+- Comment ces relations et ces raisons peuvent-elles être révisées ?
+
+Confondre ces questions conduit à assimiler la présence d'une inférence à sa correction, ou sa correction à sa justification.
+
+Or une inférence peut être couramment mobilisée sans être correcte dans toutes les circonstances. Elle peut également être correcte sans que celui qui l'effectue sache en expliciter les raisons. Inversement, une justification apparemment recevable peut soutenir une inférence qui sera ultérieurement reconnue comme incorrecte.
+
+## 3. Les inférences matérielles
+
+### 3.1. Définition
+
+Une inférence matérielle est une relation inférentielle dont l'autorisation dépend du contenu des propositions mobilisées, et non uniquement de leur forme logique.
+
+Par exemple :
+
+- Il pleut, donc le sol est probablement mouillé.
+- Cet animal est un mammifère, donc il allaite ses petits.
+- Ce métal est chauffé, donc il se dilate.
+
+Ces passages mobilisent des relations conceptuelles, des connaissances empiriques et des régularités admises dans certaines pratiques.
+
+Leur correction ne peut pas être déterminée par la seule inspection de leur structure formelle. Elle dépend également des conditions dans lesquelles les concepts et les propositions sont employés.
+
+Dans la tradition de Sellars, cette notion permet de reconnaître que les contenus conceptuels comportent des engagements inférentiels. Comprendre une proposition ne consiste donc pas seulement à identifier ce qu'elle désigne, mais également à saisir certaines conséquences auxquelles son affirmation engage.
+
+### 3.2. Une dimension constitutive des pratiques descriptives
+
+Les inférences matérielles ne sont pas nécessairement formulées explicitement.
+
+Un professionnel peut effectuer correctement un raisonnement sans être capable d'en énoncer toutes les règles. Une pratique peut également stabiliser certaines relations entre descriptions, observations et décisions sans avoir procédé à leur examen systématique.
+
+Ces relations participent à l'organisation des pratiques descriptives. Elles déterminent notamment ce qui peut être affirmé à partir d'une observation, quelles conclusions sont considérées comme plausibles et quelles décisions peuvent être envisagées.
+
+L'examen ne doit donc pas supposer que les pratiques disposent déjà d'une théorie explicite de leurs propres inférences.
+
+Il doit commencer par identifier les relations effectivement mobilisées.
+
+### 3.3. Les limites des inférences matérielles
+
+Une relation inférentielle matériellement admise n'est pas nécessairement universelle.
+
+Par exemple, passer de « le sol est mouillé » à « il a plu » peut sembler naturel dans certaines circonstances. Pourtant, l'arrosage, une fuite ou une autre cause peuvent expliquer le même constat.
+
+La familiarité d'une relation ne garantit donc pas sa correction.
+
+L'enquête doit examiner les circonstances dans lesquelles une inférence est autorisée, celles dans lesquelles elle cesse de l'être et les éléments susceptibles de conduire à sa révision.
+
+## 4. La correction inférentielle
+
+### 4.1. Définition
+
+La correction inférentielle concerne les conditions dans lesquelles un passage entre des prémisses et une conclusion peut être reconnu comme acceptable.
+
+Elle ne se réduit ni à la fréquence d'une inférence, ni à son efficacité pratique, ni à sa cohérence avec un ensemble de croyances.
+
+Elle suppose d'examiner les relations qui autorisent le passage considéré, ainsi que les conditions qui en limitent la portée.
+
+Il convient de distinguer deux dimensions complémentaires :
+
+- **La correction formelle** : la conclusion découle-t-elle des prémisses en vertu de la forme logique de l'argument ?
+- **La correction matérielle** : le contenu des propositions autorise-t-il effectivement le passage considéré dans les circonstances pertinentes ?
+
+Une inférence peut être formellement valide tout en reposant sur des prémisses contestables. Une inférence matériellement admise peut, quant à elle, perdre sa recevabilité lorsque certaines conditions ne sont plus réunies.
+
+### 4.2. Les conditions de correction
+
+L'examen de la correction peut porter notamment sur :
+
+- les conditions d'application des concepts ;
+- les présupposés nécessaires au raisonnement ;
+- les relations entre les propositions mobilisées ;
+- les contre-exemples possibles ;
+- les circonstances qui limitent la portée de l'inférence ;
+- les critères permettant de distinguer une régularité empirique d'une relation suffisamment établie.
+
+La correction n'est donc pas une propriété que l'on pourrait attribuer définitivement à une inférence indépendamment de ses conditions d'emploi.
+
+Elle doit être examinée relativement aux engagements conceptuels, aux prémisses et aux circonstances qui rendent le passage possible.
+
+### 4.3. Correction et révision
+
+Une inférence habituellement admise peut devenir problématique à la suite d'une observation nouvelle, d'un contre-exemple ou d'un changement dans les conditions d'application d'un concept.
+
+La révision peut alors concerner :
+
+- la relation inférentielle elle-même ;
+- les prémisses mobilisées ;
+- les conditions d'application des concepts ;
+- les critères employés pour reconnaître une situation ;
+- la portée de la conclusion.
+
+L'examen de la correction ne consiste donc pas seulement à vérifier l'application d'une règle préexistante. Il peut également conduire à modifier les relations inférentielles reconnues dans une pratique.
+
+## 5. La justification discursive
+
+### 5.1. Définition
+
+La justification discursive concerne les raisons qu'un locuteur peut avancer pour défendre une affirmation ou une inférence dans une pratique de discussion.
+
+Dans la perspective de Brandom, affirmer quelque chose revient à prendre des engagements susceptibles d'être reconnus, contestés et justifiés par d'autres participants.
+
+La justification implique ainsi une responsabilité discursive : celui qui affirme doit pouvoir répondre des engagements associés à son affirmation et prendre en considération les objections qui lui sont adressées.
+
+Elle ne consiste pas simplement à exposer les causes d'une croyance ou à décrire les circonstances dans lesquelles elle a été produite.
+
+Elle suppose de donner des raisons susceptibles d'être examinées par d'autres participants.
+
+### 5.2. Engagements et autorisations
+
+Une pratique discursive articule notamment deux dimensions :
+
+- **L'engagement** : ce qu'un locuteur assume en affirmant une proposition, y compris les conséquences inférentielles auxquelles il s'expose.
+- **L'autorisation** : les raisons et les conditions qui permettent de soutenir cette affirmation et les inférences qui en découlent.
+
+Ces dimensions sont liées sans être identiques.
+
+Un locuteur peut être engagé dans une affirmation sans disposer des autorisations nécessaires pour la défendre. Il peut également perdre une autorisation à la suite d'une objection ou d'une information nouvelle.
+
+La justification discursive rend ainsi visibles les responsabilités associées aux affirmations et aux relations inférentielles qu'elles mobilisent.
+
+### 5.3. La dimension collective de la justification
+
+La justification ne relève pas exclusivement d'une opération individuelle.
+
+Elle s'inscrit dans des pratiques où plusieurs participants peuvent reconnaître, contester ou réviser les engagements d'un locuteur.
+
+Les critères de justification sont eux-mêmes susceptibles d'être discutés. Une communauté peut stabiliser des manières de justifier qui se révèlent insuffisantes lorsqu'apparaissent de nouvelles difficultés descriptives.
+
+La dimension collective ne garantit donc pas automatiquement la correction des inférences ni la vérité des affirmations.
+
+Elle rend possible leur examen contradictoire et leur révision.
+
+## 6. Distinguer correction et justification
+
+La correction inférentielle et la justification discursive sont étroitement liées, mais elles ne désignent pas la même chose.
+
+Une inférence peut être correcte sans que son auteur soit en mesure d'en fournir une justification explicite. À l'inverse, un locuteur peut disposer de raisons qu'il estime recevables pour défendre une inférence qui se révélera incorrecte.
+
+Il faut donc distinguer :
+
+| Dimension | Question |
+|---|---|
+| Correction | Le passage inférentiel est-il acceptable dans les conditions considérées ? |
+| Justification | Quelles raisons permettent de défendre ce passage ? |
+| Révision | Que faut-il modifier lorsque les raisons ou les conditions de correction sont contestées ? |
+
+Cette distinction évite deux réductions.
+
+La première consisterait à identifier la correction à l'accord collectif : une communauté peut partager une inférence incorrecte.
+
+La seconde consisterait à identifier la justification à la vérité : disposer de raisons recevables ne garantit pas infailliblement la vérité d'une conclusion.
+
+La justification reste une activité faillible, susceptible d'être corrigée par l'examen des prémisses, des inférences et des conditions dans lesquelles les propositions sont employées.
+
+## 7. Le rapport à la genèse causale
+
+L'examen des inférences matérielles, de leur correction et de leur justification doit être distingué de l'étude de leur genèse causale.
+
+Une inférence peut être produite par des mécanismes cognitifs, des apprentissages, des habitudes perceptives ou des dispositions acquises dans un environnement donné.
+
+Ces conditions contribuent à expliquer comment une personne en vient à discriminer une situation, à former une croyance ou à mobiliser une relation inférentielle.
+
+Elles ne suffisent cependant pas à établir la correction de cette relation ni à justifier discursivement la conclusion qui en découle.
+
+Trois questions doivent donc rester distinctes :
+
+1. **Genèse cognitive et causale** : comment une inférence est-elle produite et mobilisée ?
+2. **Correction inférentielle** : dans quelles conditions cette inférence est-elle correcte ?
+3. **Justification discursive** : quelles raisons permettent de défendre cette inférence auprès d'autres participants ?
+
+Cette distinction ne suppose pas une séparation absolue entre cognition et discours. Les apprentissages, les interactions sociales et les pratiques langagières participent à la formation des dispositions inférentielles.
+
+Elle interdit toutefois de déduire la recevabilité d'une inférence de sa seule genèse causale.
+
+La genèse d'une description n'est pas sa justification.
+
+## 8. Un exemple d'examen : la gestion forestière
+
+Un forestier affirme :
+
+« Cette parcelle doit être éclaircie parce que la densité des arbres compromet leur développement. »
+
+Cette affirmation mobilise plusieurs relations inférentielles.
+
+**Inférences matérielles**
+
+- Une forte densité peut limiter certaines ressources disponibles pour les arbres.
+- La compétition peut affecter leur croissance.
+- Une intervention sylvicole peut modifier les conditions de développement du peuplement.
+
+Ces relations sont mobilisées dans une pratique professionnelle et reposent sur des connaissances empiriques et des concepts spécialisés.
+
+**Correction inférentielle**
+
+L'examen doit déterminer dans quelles conditions ces relations sont correctes :
+
+- La densité observée est-elle effectivement problématique ?
+- Quels arbres et quels indicateurs de développement sont considérés ?
+- Les conditions écologiques de la parcelle confirment-elles l'hypothèse ?
+- Existe-t-il des contre-exemples ou des facteurs explicatifs concurrents ?
+- L'éclaircie constitue-t-elle une conséquence suffisamment justifiée des constats ?
+
+**Justification discursive**
+
+Le forestier doit pouvoir défendre ses affirmations et répondre aux objections :
+
+- Pourquoi considère-t-il cette densité comme excessive ?
+- Quel développement cherche-t-il à favoriser ?
+- Quels critères permettent d'évaluer l'intervention ?
+- Comment prend-il en considération les objectifs de biodiversité, de régénération ou de production ?
+
+L'écologue, le propriétaire ou une association peuvent contester les critères retenus et proposer d'autres relations entre les observations et les conclusions.
+
+L'enquête ne porte donc pas uniquement sur la conclusion pratique. Elle peut conduire à réexaminer les concepts, les critères et les relations inférentielles qui rendent cette conclusion possible.
+
+## 9. Conséquence pour Protokin : examiner les relations inférentielles
+
+Protokin ne cherche pas à substituer un nouveau fondement aux pratiques descriptives.
+
+Il cherche à rendre examinables les difficultés qui apparaissent dans leur organisation, notamment lorsque les relations inférentielles habituellement mobilisées deviennent contestables.
+
+L'examen peut alors porter sur trois dimensions complémentaires :
+
+- les inférences matérielles effectivement mobilisées ;
+- les conditions de correction qui autorisent les passages entre propositions ;
+- les justifications discursives par lesquelles les participants défendent leurs engagements.
+
+Ces dimensions ne constituent pas une procédure linéaire. Elles peuvent être mobilisées dans différents ordres selon la difficulté descriptive rencontrée.
+
+Une objection discursive peut conduire à réexaminer une inférence matérielle. Un contre-exemple peut conduire à modifier un critère de correction. Une nouvelle description peut transformer les engagements associés à une proposition.
+
+La mobilisation de l'enquête consiste notamment à organiser les ressources nécessaires à ces examens, sans présupposer une hiérarchie définitive entre les questions à traiter.
+
+La validité ne doit donc pas être recherchée dans une proposition fondatrice soustraite à l'examen. Les conditions qui autorisent les inférences peuvent elles-mêmes devenir des objets d'enquête lorsqu'une difficulté le justifie.
+
+Cela ne signifie pas que toute justification doive être recommencée indéfiniment, mais qu'aucune condition ne bénéficie d'une immunité de principe contre la révision.
+
+## 10. Synthèse
+
+Les inférences matérielles, la correction inférentielle et la justification discursive désignent trois dimensions distinctes de l'activité inférentielle.
+
+Les inférences matérielles constituent les relations conceptuelles effectivement mobilisées dans les pratiques descriptives. La correction inférentielle permet d'examiner les conditions dans lesquelles ces relations autorisent le passage entre des propositions. La justification discursive rend les engagements associés à ces passages défendables, contestables et révisables dans une pratique collective.
+
+Leur articulation permet de distinguer la production d'une inférence, sa correction et les raisons avancées pour la soutenir.
+
+**Protokin prend ces trois dimensions comme des objets d'examen susceptibles d'être mobilisés conjointement, afin de rendre les relations inférentielles des pratiques descriptives explicites, discutables et révisables.**
