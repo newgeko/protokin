@@ -1,104 +1,121 @@
 # Protokin 🧭
 
-**Une démarche d'enquête pragmatiste, inférentialiste, réflexive et non-ontologique sur les pratiques descriptives.**
+**Une démarche d'enquête pragmatiste, inférentialiste, réflexive et non-ontologique sur les pratiques descriptives et les pratiques de raisonnement.**
 
-Protokin propose un cadre d'examen des pratiques par lesquelles nous décrivons, classons, caractérisons, expliquons et justifions ce dont nous parlons.
+Protokin examine les pratiques par lesquelles nous apprenons à décrire, à caractériser, à classer, à expliquer et à raisonner. Il s'intéresse aux conditions dans lesquelles ces pratiques se forment, aux ressources qu'elles mobilisent, aux engagements qu'elles impliquent et aux moyens de mettre leurs résultats à l'épreuve.
 
-Son point de départ est que décrire — au sens large, incluant la catégorisation, la modélisation et l'explication — ne consiste pas simplement à recueillir des faits déjà constitués. Toute pratique descriptive mobilise des catégories, des critères, des distinctions, des schémas inférentiels et des normes qui rendent certaines caractérisations possibles, pertinentes et recevables.
+Décrire ou raisonner ne consiste pas simplement à recueillir des faits ou à appliquer des règles déjà constituées. Ces activités prennent place dans des usages partagés, des apprentissages, des situations matérielles et des pratiques langagières. Elles mobilisent des catégories, des critères, des distinctions et des relations inférentielles, souvent sans que toutes leurs étapes soient explicitement formulées.
 
-Ces ressources se stabilisent dans des usages ordinaires, professionnels, scientifiques ou institutionnels. Elles rencontrent aussi des résistances et des difficultés : désaccords, ambiguïtés, insuffisances explicatives, déplacements de critères ou inadéquations entre les descriptions produites et les situations examinées.
+Les pratiques ordinaires, professionnelles, scientifiques ou institutionnelles produisent ainsi des descriptions et des conclusions qui peuvent être admises, discutées, vérifiées ou contestées. Elles rencontrent aussi des difficultés : ambiguïtés, désaccords, critères insuffisants, inférences fragiles, explications inadéquates ou résistances des situations examinées.
 
-Protokin s'intéresse à ces difficultés descriptives et aux conditions dans lesquelles elles deviennent des objets d'enquête.
+Protokin prend ces difficultés comme des occasions privilégiées d'enquête. Il cherche à rendre explicites les conditions de production des descriptions, les relations qui soutiennent les inférences et les raisons avancées pour défendre les affirmations.
 
-Il examine ces pratiques depuis un second ordre d'analyse, sans prétendre occuper une position extérieure ou supérieure à celles qu'il étudie. Ses propres descriptions, distinctions et caractérisations restent elles-mêmes susceptibles d'examen et de révision.
+Il procède depuis un second ordre d'analyse, sans prétendre occuper une position extérieure ou supérieure aux pratiques qu'il examine. Ses propres descriptions, distinctions et propositions restent elles-mêmes susceptibles d'examen et de révision.
 
 ---
 
 ## 1. Orientation générale
 
-Protokin ne cherche pas à établir une ontologie générale du monde ni une classification définitive de ses objets. Il adopte une orientation épistémologique critique et non-ontologique : examiner comment des sujets et des collectifs produisent des descriptions, les confrontent aux situations, en évaluent les justifications et les révisent.
+Protokin ne cherche pas à établir une ontologie générale du monde, une théorie unifiée de la connaissance ou une méthode universelle du raisonnement. Il examine les pratiques humaines à partir des problèmes qu'elles rencontrent et des ressources qu'elles mobilisent pour les traiter.
 
-Cette orientation repose sur cinq engagements :
+Son orientation repose sur cinq engagements :
 
-- **Pragmatiste** : les descriptions et les explications sont examinées à partir des pratiques, des problèmes et des contextes de pertinence dans lesquels elles prennent place.
-- **Inférentialiste** : le contenu et la portée d'une caractérisation s'analysent à travers les relations d'inférence, les engagements et les conséquences qu'elle autorise ou interdit.
-- **Réflexive** : les catégories, les critères et les instruments mobilisés dans l'examen peuvent eux-mêmes devenir objets d'examen.
-- **Non-ontologique** : Protokin refuse de réifier les catégories descriptives en essences ou en constituants ultimes de la réalité.
-- **Révisable** : aucune organisation des ressources ni aucune caractérisation n'est soustraite par principe à la révision.
+- **Pragmatiste** : partir des pratiques, des situations problématiques et des conséquences des descriptions et des raisonnements, sans réduire la vérité à l'utilité.
+- **Inférentialiste** : examiner les relations entre les affirmations, les conséquences qu'elles autorisent, les engagements qu'elles impliquent et les raisons susceptibles de les soutenir.
+- **Réflexive** : rendre les catégories, les critères et les instruments d'examen eux-mêmes accessibles à l'enquête.
+- **Non-ontologique** : ne pas présupposer une classification générale des choses ou des essences qui déterminerait à l'avance les descriptions recevables.
+- **Révisable** : maintenir la possibilité de reprendre les caractérisations, les critères et les procédures mobilisés.
 
-La distinction entre les **conditions causales** de formation d'une description et les **conditions normatives** de son examen est centrale.
+Une distinction est essentielle : les conditions qui expliquent la production d'une affirmation ne sont pas, à elles seules, les raisons qui permettent de la justifier. Une cause peut expliquer pourquoi une personne affirme quelque chose sans établir que son affirmation est correcte. De même, une capacité perceptive ou cognitive ne suffit pas à déterminer la recevabilité discursive d'une conclusion.
 
-Qu'une situation affecte un organisme, produise une régularité ou explique causalement la formation d'une description ne suffit pas à justifier cette description. Sa recevabilité suppose des pratiques dans lesquelles des raisons peuvent être avancées, examinées et contestées.
+Protokin distingue donc trois dimensions liées mais non substituables :
 
-Cette distinction conduit à distinguer trois questions :
+- **La genèse cognitive et causale** : dans quelles conditions matérielles, perceptives, biologiques, cognitives, sociales et historiques une description ou une inférence est-elle produite ?
+- **La correction inférentielle** : quelles relations entre les contenus mobilisés autorisent le passage de certaines propositions à une conclusion, et sous quelles conditions ?
+- **La justification discursive** : quelles raisons permettent de défendre une affirmation, d'en répondre devant autrui et d'examiner les objections qui lui sont adressées ?
 
-- **La genèse causale** : dans quelles conditions matérielles, perceptives, cognitives, techniques, sociales et historiques une description ou une inférence a-t-elle été produite ?
-- **La correction inférentielle** : quelles relations entre les contenus mobilisés autorisent le passage des prémisses à une conclusion, et sous quelles conditions ?
-- **La justification discursive** : quelles raisons et quels critères permettent de défendre les engagements associés à une caractérisation ou à une conclusion devant autrui ?
+Ces dimensions ne constituent pas trois étapes successives. Elles permettent d'examiner différentes fonctions au sein de pratiques qui se développent conjointement.
 
-Ces questions portent sur des dimensions distinctes d'une même pratique. Elles ne constituent pas trois étapes successives. La correction inférentielle et la justification discursive relèvent toutes deux de l'examen normatif, sans se confondre : examiner ce que des prémisses autorisent à conclure ne suffit pas à justifier les prémisses elles-mêmes.
+## 2. Usages, apprentissage et règles
 
-La genèse d'une description n'est donc pas sa recevabilité, pas plus que la discrimination d'une différence n'est encore sa justification. Cette distinction n'implique pas une indépendance absolue des pratiques discursives à l'égard de leurs conditions matérielles et causales. Elle permet de reconnaître la spécificité des normes, des engagements et des responsabilités associés aux pratiques discursives.
+Les pratiques de raisonnement prennent place dans des usages du langage et des activités partagées. Apprendre à employer un concept, à reconnaître une différence ou à suivre une règle ne consiste pas seulement à mémoriser une définition. Cela suppose un apprentissage situé, des exemples, des corrections et des manières de poursuivre une activité.
 
-## 2. Le problème descriptif
+Les règles ne déterminent pas mécaniquement toutes leurs applications. Leur emploi dépend de pratiques dans lesquelles les participants apprennent à reconnaître ce qui compte comme une application correcte, une erreur ou une situation qui demande un nouvel examen.
+
+Une part importante de ces pratiques reste implicite. Nous comprenons et produisons quotidiennement des affirmations sans expliciter toutes les relations qui les rendent intelligibles. Dire que son vélo est rouge, par exemple, ne suppose pas de dérouler un raisonnement déductif. Cela mobilise néanmoins des apprentissages, des critères d'identification et des usages partagés du langage.
+
+L'absence de formulation explicite d'une inférence ne signifie donc pas l'absence de toute relation inférentielle. Elle invite plutôt à examiner les pratiques et les conditions dans lesquelles une affirmation est comprise, employée et éventuellement contestée.
+
+## 3. Engagements, correction et justification
+
+Affirmer quelque chose, c'est prendre un engagement dont le locuteur peut être amené à répondre. Une affirmation peut avoir des conséquences, entrer en relation avec d'autres propositions et être contestée par un interlocuteur.
+
+L'auditeur peut demander des précisions, examiner les conséquences d'une affirmation, contester une inférence ou réclamer des raisons. Le locuteur doit alors pouvoir expliciter ou réviser ses engagements.
+
+Cette dimension normative ne se réduit ni aux causes qui ont conduit à produire une affirmation ni à la fréquence avec laquelle elle est admise dans un groupe. Une proposition couramment acceptée n'est pas nécessairement correcte. Une affirmation sincèrement soutenue n'est pas pour autant justifiée.
+
+Il convient également de distinguer la correction d'un passage inférentiel et la justification des propositions qui y interviennent. Une conclusion peut découler correctement de prémisses sans que celles-ci soient suffisamment établies. Inversement, une personne peut être incapable d'expliciter une justification alors même que son inférence est correcte dans la situation considérée.
+
+L'enquête examine ces relations sans supposer que toutes les pratiques de raisonnement prennent la forme d'une déduction formelle.
+
+## 4. Produire, examiner et vérifier
+
+Les pratiques humaines produisent des descriptions, des hypothèses, des explications et des solutions. Leur production et leur examen ne se confondent pas.
+
+Il importe notamment de distinguer :
+
+- la formulation d'une proposition ou d'une hypothèse ;
+- l'examen des relations et des présupposés qu'elle mobilise ;
+- la vérification des éléments qui peuvent être soumis à une procédure d'épreuve ;
+- l'évaluation de sa correction et de sa justification ;
+- la révision de la proposition lorsque l'examen révèle une difficulté.
+
+La théorie de la complexité computationnelle fournit ici une distinction utile, à condition de ne pas en étendre abusivement la portée. La distinction entre les problèmes de décision appartenant à P et à NP permet notamment de formaliser certaines différences entre résolution et vérification d'une solution proposée. Elle ne constitue pas une classification des raisonnements humains et ne suffit pas à décrire les pratiques discursives.
+
+Protokin s'intéresse plus largement aux conditions dans lesquelles une proposition est produite, aux moyens de l'examiner et aux critères permettant d'en apprécier la correction ou la recevabilité.
+
+## 5. Le problème descriptif et la mobilisation de l'enquête
 
 Les ressources d'une pratique descriptive fonctionnent ordinairement sans difficulté apparente. Elles deviennent problématiques lorsque leurs catégories ne différencient plus suffisamment les situations, lorsque leurs critères entrent en tension, lorsque leurs inférences ne soutiennent plus les conclusions attendues ou lorsque les matériaux examinés résistent aux cadres établis.
 
-Le **problème descriptif** désigne cette difficulté qui rend nécessaire un examen.
+Le **problème descriptif** désigne une difficulté qui rend nécessaire un examen des ressources mobilisées. Il peut porter sur la pertinence d'une catégorie, la portée d'un critère, la fiabilité d'un instrument d'épreuve, la validité d'une relation inférentielle ou l'organisation d'un régime descriptif.
 
-Il ne se réduit pas à une erreur de perception, à un manque d'information ou à une contradiction formelle. Il peut porter sur la pertinence d'une catégorie, la portée d'un critère, la légitimité d'un déplacement de problème, la fiabilité d'un instrument d'épreuve ou l'organisation d'un régime descriptif.
+La formulation du problème peut elle-même évoluer au cours de l'enquête. Un désaccord initial peut révéler une ambiguïté ; une difficulté de catégorisation peut conduire à reprendre les critères employés ; une explication insuffisante peut rendre nécessaire un changement d'orientation.
 
-L'enquête ne présuppose donc pas que le problème soit entièrement arrêté avant son examen. Sa formulation peut évoluer à mesure que les ressources sont mobilisées et mises à l'épreuve.
+La **mobilisation de l'enquête** désigne le travail situé par lequel des ressources sont sélectionnées, ajustées, associées, éprouvées ou abandonnées en fonction des difficultés rencontrées.
 
-Un problème initial peut ainsi conduire à reformuler les questions posées, à déplacer les critères d'examen ou à reconnaître une difficulté jusque-là non identifiée.
+Cette mobilisation ne suit pas une succession universelle d'opérations. Elle ne relève ni d'un algorithme rigide ni d'une improvisation arbitraire : les choix effectués doivent pouvoir être rapportés aux problèmes examinés et aux raisons qui les motivent.
 
-## 3. Architecture fonctionnelle de l'enquête
+## 6. Architecture fonctionnelle
 
-L'enquête mobilise différentes ressources dont les fonctions doivent pouvoir être distinguées sans être isolées les unes des autres.
+L'architecture de Protokin sert à rendre intelligibles les différentes fonctions mobilisées dans l'enquête. Elle ne constitue ni une ontologie des pratiques ni une procédure à appliquer.
 
-Protokin distingue notamment trois ensembles :
+Elle permet notamment de distinguer :
 
-- **Les opérations**, qui caractérisent les travaux d'examen susceptibles d'être accomplis.
-- **Les orientations**, qui précisent les rapports sous lesquels une situation, une pratique ou une description est interrogée.
-- **Les motifs d'examen**, qui permettent de reconnaître des préoccupations récurrentes et de les reprendre dans différents travaux.
+- les activités par lesquelles un examen est conduit ;
+- les orientations qui précisent sous quel rapport une situation est interrogée ;
+- les motifs qui rendent certaines préoccupations récurrentes et réutilisables ;
+- les caractérisations stabilisées, les distinctions conceptuelles et les instruments d'épreuve mobilisés.
 
-D'autres ressources interviennent dans l'enquête, notamment les caractérisations stabilisées, les distinctions conceptuelles, les matériaux et les instruments d'épreuve. Elles ne remplissent pas toutes la même fonction et ne constituent pas les éléments d'une classification unique.
+Ces ressources peuvent intervenir conjointement et être réorganisées en fonction de l'enquête. Leur distinction vise à clarifier leur fonction, non à les isoler ou à les ranger dans une séquence obligatoire.
 
-Cette architecture est une production révisable de l'enquête. Elle ne constitue ni une ontologie des pratiques descriptives ni une procédure à appliquer. Elle permet de reconnaître les ressources disponibles sans déterminer à l'avance leur mobilisation dans une situation donnée.
+L'organisation des ressources reste révisable : une difficulté peut conduire à modifier les critères, à reprendre une caractérisation, à changer d'orientation ou à reformuler le problème lui-même.
 
-Les distinctions fonctionnelles proposées par Protokin servent ainsi à rendre l'examen intelligible, et non à prescrire une succession obligatoire d'étapes.
-
-## 4. Mobilisation située et responsabilité discursive
-
-L'architecture fonctionnelle ne dicte pas mécaniquement la conduite d'une enquête. La **mobilisation** désigne le travail situé par lequel des ressources sont sélectionnées, ajustées, éprouvées, combinées ou abandonnées selon le problème rencontré.
-
-Face à une résistance empirique ou conceptuelle, rien ne prédétermine s'il faut réviser une catégorie, déplacer un critère, recalibrer un instrument d'épreuve ou reformuler le problème lui-même.
-
-L'enquête peut suspendre provisoirement une conclusion, reprendre une distinction ou revenir sur ses propres présupposés. Elle ne relève ni d'un algorithme rigide ni d'une improvisation arbitraire : les choix opérés doivent pouvoir être rapportés aux difficultés examinées et aux raisons qui les motivent.
-
-Cette mobilisation engage la **responsabilité discursive** des participants. Le locuteur répond de ses caractérisations et des engagements inférentiels qu'elles impliquent. L'auditeur est habilité à en demander les raisons, à en examiner les conséquences et à en contester la recevabilité.
-
-Cette responsabilité ne dispense pas d'examiner séparément la correction des inférences mobilisées. Une conclusion peut découler correctement de prémisses sans que celles-ci soient suffisamment établies ; inversement, la défense discursive d'une position ne garantit pas à elle seule la correction des passages inférentiels qui la soutiennent.
-
-L'enquête ne consiste donc pas seulement à transformer des descriptions. Elle engage également des participants dans des pratiques où les caractérisations, les inférences et les justifications peuvent être discutées et révisées.
-
-## 5. Principes théoriques
+## 7. Principes théoriques
 
 Protokin s'inscrit dans un dialogue critique avec plusieurs traditions philosophiques et épistémologiques :
 
-- **Le pragmatisme** (Charles S. Peirce, John Dewey), autour des notions de doute situé, d'enquête et de révisabilité des connaissances.
-- **L'inférentialisme** (Wilfrid Sellars, Robert Brandom), autour de la distinction entre l'ordre causal et l'espace normatif des raisons, des engagements discursifs et des pratiques de justification.
-- **Le holisme épistémologique et la sous-détermination** (Pierre Duhem, Willard V. O. Quine), qui montrent que les données de l'expérience ne suffisent pas à imposer logiquement une description ou une théorie unique.
-- **Les approches de l'explication et du changement conceptuel** (Thomas Kuhn, Bas van Fraassen, Andrew Pickering), attentives aux contextes de pertinence, aux déplacements de critères et aux ajustements entre modèles, instruments et phénomènes.
-- **L'épistémologie sociale et les études sur les sciences**, qui prennent en compte le caractère collectif, distribué et historiquement situé des pratiques descriptives, sans dissoudre les normes de justification dans les seules causes sociales.
+- **Le pragmatisme** — Charles S. Peirce et John Dewey — pour l'enquête, le doute situé et la révisabilité des connaissances.
+- **La philosophie du langage ordinaire** — notamment le second Wittgenstein — pour les usages, l'apprentissage des règles et les pratiques dans lesquelles les expressions prennent leur sens.
+- **L'inférentialisme** — Wilfrid Sellars et Robert Brandom — pour les relations entre engagements, conséquences, autorisations et justifications, ainsi que pour la distinction entre l'ordre causal et l'espace normatif des raisons.
+- **La logique et la théorie de la computation** — pour l'examen des formes de raisonnement, des procédures de preuve et de certaines distinctions entre production et vérification.
+- **L'épistémologie et les études sociales des sciences** — pour l'historicité, la pluralité et le caractère collectif des pratiques de connaissance.
 
-Ces références ne forment pas un système doctrinal à appliquer, mais un répertoire de ressources théoriques susceptibles d'être discutées et mises à l'épreuve.
+Ces références ne forment pas un système doctrinal à appliquer. Elles constituent des ressources théoriques distinctes, susceptibles d'être discutées et mises à l'épreuve. Elles ne dispensent jamais d'examiner les situations concrètes auxquelles les descriptions et les raisonnements se rapportent.
 
-Elles contribuent à éclairer différentes dimensions de l'enquête sans présupposer l'existence d'une théorie unifiée de l'inférence, de la description ou de la justification.
+## 8. Domaines d'examen
 
-## 6. Domaines d'application et pluralisme descriptif
-
-Protokin peut être mobilisé pour examiner des pratiques descriptives dans des contextes variés :
+Protokin peut être mobilisé dans des contextes variés :
 
 - scientifiques et techniques ;
 - professionnels et institutionnels ;
@@ -107,15 +124,11 @@ Protokin peut être mobilisé pour examiner des pratiques descriptives dans des 
 - environnementaux et écologiques ;
 - ordinaires et collectifs.
 
-Un même objet peut donner lieu à plusieurs descriptions recevables sous des rapports différents, selon les pratiques, les problèmes et les critères engagés.
+Un même objet peut faire l'objet de plusieurs descriptions selon les pratiques, les problèmes, les fonctions et les critères engagés. Cette pluralité ne signifie pas que toutes les descriptions se valent. Elle invite à examiner leurs conditions de pertinence, leurs justifications, leurs compatibilités et leurs limites.
 
-À l'image des différentes disciplines scientifiques qui examinent un même phénomène selon des niveaux d'organisation, des fonctions ou des échelles distinctes, cette pluralité ne suppose pas nécessairement une description unique à laquelle toutes les autres devraient être réduites.
+L'enjeu n'est donc ni d'imposer une description générale ni de réduire toutes les descriptions à un seul niveau d'analyse. Il est de rendre explicites les conditions dans lesquelles elles peuvent être soutenues, discutées et révisées.
 
-Elle ne dispense cependant pas d'examiner les justifications de chaque description, leurs compatibilités éventuelles, leurs désaccords et leurs limites de pertinence.
-
-L'enjeu n'est donc ni d'imposer une description générale ni de considérer toutes les descriptions comme équivalentes. Il est de rendre explicites les conditions dans lesquelles elles peuvent être soutenues, discutées et éventuellement révisées.
-
-## 7. Documentation
+## 9. Documentation
 
 La documentation développe progressivement les notions, les distinctions et les ressources nécessaires à la conduite d'une enquête.
 
@@ -123,21 +136,19 @@ Le point d'entrée est la table des matières :
 
 - [Table des matières](fr/tdm.md)
 
-Les documents méthodologiques et théoriques peuvent notamment être consultés à travers :
+Quelques pages centrales :
 
 - `fr/probleme-descriptif.md` — le problème descriptif et les conditions de son examen.
 - `fr/enquete.md` — la notion d'enquête.
 - `fr/architecture-fonctionnelle-de-l-enquete.md` — les dimensions fonctionnelles de l'examen.
 - `fr/mobilisation-de-l-enquete.md` — la mobilisation située et révisable des ressources.
-- `fr/plans-et-niveaux-de-l-analyse-descriptive.md` — les distinctions entre les plans et les niveaux de l'analyse.
 - `fr/inference.md` — les relations inférentielles et leurs conséquences.
-- `fr/genese-causale-correction-inferentielle-justification-discursive.md` — distinguer la genèse causale d'une inférence, sa correction et sa justification discursive.
 - `fr/enquete-et-organisation-des-notions.md` — l'organisation des notions dans l'enquête.
 - `fr/conduire-une-enquete.md` — la conduite de l'examen.
 
-Les documents de référence et d'audit contribuent à maintenir la cohérence éditoriale et conceptuelle du dépôt.
+La table des matières permet d'accéder aux autres développements théoriques, méthodologiques et aux documents d'audit du projet.
 
-## 8. État et révisabilité du projet
+## 10. État et révisabilité du projet
 
 Protokin est un projet en développement. Ses distinctions, ses instruments d'examen et son architecture fonctionnelle ne constituent pas un système achevé.
 
@@ -145,7 +156,9 @@ La documentation évolue à mesure que de nouveaux problèmes sont examinés, qu
 
 Cette révisabilité ne signifie pas que toutes les propositions se valent ou que toute modification soit arbitraire. Les transformations du projet doivent pouvoir être motivées, discutées et rapportées aux difficultés qu'elles cherchent à résoudre.
 
-Protokin applique ainsi à ses propres productions l'exigence qu'il adresse aux pratiques descriptives qu'il examine : rendre explicites leurs engagements, leurs critères et leurs justifications, et maintenir leur possibilité de révision.
+Protokin applique ainsi à ses propres productions l'exigence qu'il adresse aux pratiques qu'il examine : rendre explicites leurs engagements, leurs critères et leurs justifications, et maintenir leur possibilité de révision.
+
+**Continuité des dépendances, distinction des fonctions, non-conversion automatique.**
 
 ---
 
