@@ -325,6 +325,12 @@ Il faut également distinguer l'explicitation d'une inférence et sa justificati
 
 L'explicitation est donc une ressource de l'enquête, non une garantie de correction.
 
+Il convient également de distinguer les inférences formelles et les inférences matérielles. Dans les premières, la correction du passage dépend de sa structure logique et ne dépend pas du contenu particulier des propositions substituées aux variables. Dans les secondes, le passage dépend des relations entre les contenus conceptuels mobilisés et des conditions dans lesquelles ces relations sont reconnues comme pertinentes.
+
+Cette distinction ne sépare pas deux domaines étanches du raisonnement. Les inférences matérielles peuvent être explicitées au moyen de prémisses supplémentaires et soumises à une mise en forme déductive. Cette transformation ne garantit toutefois pas la recevabilité des prémisses ajoutées. La validité formelle du raisonnement ainsi reconstruit ne résout donc pas, à elle seule, la question de la justification du passage initial.
+
+L'enquête peut examiner ces deux formes d'inférence sans considérer les relations matérielles comme des déductions incomplètes ni faire de la formalisation une exigence générale des pratiques de raisonnement.
+
 ## 9. Audit, épreuve et réflexivité
 
 L'audit, l'épreuve et la réflexivité contribuent à rendre les travaux de l'enquête accessibles à l'examen. Ils ne constituent ni des étapes supplémentaires ni des garanties automatiques de validité.
