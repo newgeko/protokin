@@ -84,7 +84,21 @@ La présence d'une relation inférentielle dans une pratique ne garantit cependa
 
 Il convient ainsi de distinguer les relations inférentielles mobilisées, les conditions de leur correction et les justifications discursives avancées pour les défendre. Une inférence peut être couramment admise sans être correcte dans toutes les circonstances ; elle peut également être correcte sans que son auteur soit en mesure d'en expliciter la justification.
 
-Pour approfondir cette distinction, voir [Inférences matérielles, correction inférentielle et justification](fr/inferences-materielles-correction-et-justification.md).
+L'implicite peut intervenir à différents niveaux du passage des prémisses à la conclusion.
+
+Il peut d'abord prendre la forme d'une **prémisse non formulée**. Dans un raisonnement comme « Socrate est un homme, donc Socrate est mortel », la proposition « tous les hommes sont mortels » reste sous-entendue. Son explicitation permet de reconstruire le raisonnement et d'examiner les engagements qu'il comporte.
+
+L'implicite peut également concerner la **règle d'inférence**. Même lorsque les prémisses sont énoncées, la règle qui autorise le passage à la conclusion n'est pas nécessairement nommée ni consciemment représentée. Une personne peut appliquer correctement le modus ponens sans connaître son appellation logique ni formuler explicitement la règle qu'elle mobilise.
+
+Enfin, certains passages reposent sur des **compétences pratiques et des relations inférentielles acquises**. Reconnaître une situation, anticiper une conséquence ou tirer une conclusion à partir d'une observation suppose souvent des apprentissages et des usages qui ne prennent pas la forme de prémisses explicitement disponibles. Ces compétences ne doivent pas être systématiquement reconstruites comme des propositions cachées.
+
+Il importe donc de ne pas réduire l'implicite à une prémisse manquante. Il peut résider dans le contenu des propositions mobilisées, dans la règle qui autorise leur articulation ou dans les compétences pratiques qui rendent cette articulation possible.
+
+L'explicitation constitue alors un travail d'examen. Elle peut consister à reconstruire une prémisse, à identifier une règle, à décrire une relation matérielle ou à examiner les conditions d'apprentissage et d'emploi d'une compétence. Cette reconstruction ne garantit cependant pas, à elle seule, la correction de l'inférence.
+
+L'enquête doit notamment examiner si les éléments reconstruits rendent effectivement compte du passage effectué, si les relations mobilisées sont recevables dans les circonstances considérées et si les conclusions peuvent être défendues face aux objections.
+
+
 
 ### 4.3. Langage, apprentissage des règles et engagements
 
@@ -124,6 +138,8 @@ Il importe donc de distinguer plusieurs questions :
 - Dans quelles conditions le passage inférentiel est-il correct ?
 - Quelles raisons permettent de défendre les affirmations et les prémisses engagées ?
 - Quelles révisions deviennent nécessaires lorsque l'examen révèle une difficulté ?
+- Quels éléments du raisonnement restent implicites : prémisses non formulées, règles d'inférence non explicitées ou compétences pratiques acquises ?
+- Quelles reconstructions permettent de rendre ces éléments examinables sans réduire toute compétence à une proposition cachée ?
 
 La théorie de la complexité computationnelle fournit ici une distinction utile, à condition de ne pas en étendre abusivement la portée. La distinction entre les classes de problèmes de décision P et NP permet notamment de formaliser certaines différences entre la résolution d'un problème et la vérification d'une solution proposée. Dans le cadre de NP, une réponse positive peut être accompagnée d'un certificat dont la vérification peut être effectuée en temps polynomial.
 
