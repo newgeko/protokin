@@ -42,9 +42,15 @@ Les pratiques de raisonnement prennent place dans des usages du langage et des a
 
 Les règles ne déterminent pas mécaniquement toutes leurs applications. Leur emploi dépend de pratiques dans lesquelles les participants apprennent à reconnaître ce qui compte comme une application correcte, une erreur ou une situation qui demande un nouvel examen.
 
-Une part importante de ces pratiques reste implicite. Nous comprenons et produisons quotidiennement des affirmations sans expliciter toutes les relations qui les rendent intelligibles. Dire que son vélo est rouge, par exemple, ne suppose pas de dérouler un raisonnement déductif. Cela mobilise néanmoins des apprentissages, des critères d'identification et des usages partagés du langage.
+Une part importante de ces pratiques reste implicite. Nous comprenons et produisons quotidiennement des affirmations sans expliciter toutes les relations qui les rendent intelligibles. L'absence de formulation explicite d'une inférence ne signifie donc pas l'absence de toute relation entre les éléments mobilisés.
 
-L'absence de formulation explicite d'une inférence ne signifie donc pas l'absence de toute relation inférentielle. Elle invite plutôt à examiner les pratiques et les conditions dans lesquelles une affirmation est comprise, employée et éventuellement contestée.
+Cet implicite peut prendre plusieurs formes. Il peut s'agir d'une prémisse qui n'est pas énoncée, d'une règle d'inférence qui n'est pas explicitement mentionnée ou encore d'une compétence acquise par apprentissage qui permet d'effectuer un passage sans le reconstruire consciemment.
+
+Ces formes ne doivent pas être confondues. Une prémisse implicite peut parfois être formulée pour rendre un raisonnement plus explicite. Une règle peut être identifiée sans avoir été nommée par celui qui l'utilise. Une compétence pratique, en revanche, ne se réduit pas nécessairement à un ensemble de propositions dissimulées.
+
+Dire que son vélo est rouge ne suppose pas de dérouler une déduction ni d'énoncer les critères qui permettent de reconnaître cette couleur. L'affirmation mobilise néanmoins des apprentissages, des critères d'identification et des usages partagés du langage.
+
+Protokin examine ainsi non seulement les propositions explicitement formulées, mais également les relations, les règles et les compétences qui rendent possibles les inférences ordinaires. Il ne présuppose pas que les participants disposent déjà d'une formulation théorique de ce qu'ils font pour que leurs pratiques puissent être examinées.
 
 ## 3. Engagements, correction et justification
 
