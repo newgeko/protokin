@@ -33,7 +33,7 @@ L'enquête ne contient donc pas déjà son diagnostic ni sa solution. Elle ouvre
 
 Les pratiques descriptives produisent et utilisent des descriptions pour identifier des situations, établir des différences, construire des relations, expliquer des phénomènes ou soutenir des décisions. Elles mobilisent à cette fin des catégories, des critères, des observations, des procédures et des formes de justification.
 
-Les pratiques de raisonnement mobilisent des inférences, des règles, des engagements et des relations entre propositions. Elles ne se limitent pas aux raisonnements déductifs explicitement formulés. Des inférences peuvent être implicites, acquises par apprentissage ou intégrées à des usages ordinaires.
+Les pratiques de raisonnement mobilisent des inférences, des règles, des engagements et des relations entre propositions. Elles ne se limitent pas aux raisonnements déductifs explicitement formulés. Des inférences peuvent être implicites, acquises par apprentissage ou intégrées à des usages ordinaires. L'implicite peut concerner une prémisse non formulée, une règle d'inférence non explicitée ou une compétence pratique qui permet d'effectuer un passage entre des propositions sans reconstruction formelle.
 
 Ces pratiques peuvent examiner leurs propres descriptions et leurs propres raisonnements. Leurs acteurs peuvent contester une catégorie, reprendre un critère, comparer plusieurs interprétations, expliciter une inférence ou réviser une décision.
 
@@ -91,6 +91,12 @@ Ces verbes caractérisent des travaux possibles. Ils ne constituent ni une liste
 Il convient de distinguer une activité ordinaire d'une activité considérée dans sa fonction d'examen. Reconnaître une couleur peut être une activité perceptive courante. Comparer plusieurs descriptions de cette couleur dans une enquête constitue un travail d'examen.
 
 De même, toute activité cognitive n'est pas une opération délibérée de l'enquête. Une inférence peut être implicite ou immédiate. Son examen peut demander de l'expliciter, d'en examiner les conditions ou d'en vérifier les conséquences.
+
+L'examen d'une inférence peut demander de distinguer plusieurs travaux. Il peut être nécessaire de reconstruire une prémisse non formulée, d'identifier une règle d'inférence mobilisée sans être nommée ou de décrire les compétences acquises qui rendent un passage intelligible.
+
+Ces travaux ne sont pas équivalents. Expliciter une prémisse consiste à formuler un contenu propositionnel qui intervenait implicitement. Identifier une règle consiste à rendre visible une relation qui autorise le passage à la conclusion. Examiner une compétence pratique consiste à étudier les conditions dans lesquelles un agent apprend et parvient à effectuer ce passage.
+
+L'enquête ne doit donc pas transformer systématiquement les compétences implicites en prémisses supplémentaires. Elle doit déterminer quelle forme d'explicitation est pertinente pour la difficulté examinée.
 
 ### 3.5. Avec quelles ressources l'examen est-il conduit ?
 
@@ -310,6 +316,14 @@ Une explication de la production d'une inférence ne suffit pas à établir sa c
 L'assertion engage celui qui l'avance à répondre de ses conséquences et des raisons qui la soutiennent. L'auditeur peut demander que ces raisons soient explicitées ou contester les engagements associés à la proposition.
 
 L'enquêteur ne se situe donc pas à l'extérieur des pratiques discursives. Il participe lui-même à des pratiques de production, de réception, d'évaluation et de justification des descriptions.
+
+L'examen discursif peut conduire à expliciter des éléments qui n'étaient pas formulés dans le raisonnement initial. Un interlocuteur peut demander quelle prémisse autorise une conclusion, quelle règle permet le passage effectué ou sur quelle compétence et quels apprentissages repose l'inférence mobilisée.
+
+Cette demande d'explicitation ne signifie pas que tout raisonnement ordinaire doive être traduit en déduction formelle. Elle permet de déterminer ce qui doit être rendu explicite pour examiner une difficulté particulière.
+
+Il faut également distinguer l'explicitation d'une inférence et sa justification. Reconstruire une prémisse ou identifier une règle permet de mieux comprendre le passage effectué ; cela ne suffit pas à établir que la prémisse est vraie, que la règle est correctement appliquée ou que la conclusion est justifiée.
+
+L'explicitation est donc une ressource de l'enquête, non une garantie de correction.
 
 ## 9. Audit, épreuve et réflexivité
 
