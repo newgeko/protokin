@@ -76,7 +76,7 @@ Il importe donc de distinguer les conditions matérielles de l'activité, les te
 
 Les activités cognitives participent à la formation des descriptions et des raisonnements. Elles comprennent notamment des capacités de discrimination, de reconnaissance, de mémoire, d'anticipation et de mise en relation. Elles contribuent à produire des affirmations et à effectuer des passages entre des propositions, sans que ces activités prennent nécessairement la forme d'un raisonnement explicitement formulé.
 
-*Régulation, anticipation et économie des ressources*
+**Régulation, anticipation et économie des ressources**
 
 Les capacités perceptives et cognitives des organismes se développent dans des conditions biologiques et matérielles déterminées. Elles participent à la régulation des relations entre l'organisme et son environnement. Discriminer des signaux, reconnaître des régularités, anticiper des événements et ajuster son activité permettent de répondre aux variations du milieu sans devoir examiner explicitement toutes les possibilités.
 
