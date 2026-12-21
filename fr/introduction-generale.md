@@ -76,6 +76,24 @@ Il importe donc de distinguer les conditions matérielles de l'activité, les te
 
 Les activités cognitives participent à la formation des descriptions et des raisonnements. Elles comprennent notamment des capacités de discrimination, de reconnaissance, de mémoire, d'anticipation et de mise en relation. Elles contribuent à produire des affirmations et à effectuer des passages entre des propositions, sans que ces activités prennent nécessairement la forme d'un raisonnement explicitement formulé.
 
+*Régulation, anticipation et économie des ressources*
+
+Les capacités perceptives et cognitives des organismes se développent dans des conditions biologiques et matérielles déterminées. Elles participent à la régulation des relations entre l'organisme et son environnement. Discriminer des signaux, reconnaître des régularités, anticiper des événements et ajuster son activité permettent de répondre aux variations du milieu sans devoir examiner explicitement toutes les possibilités.
+
+Ces activités impliquent des mécanismes de sélection et de traitement de l'information. L'attention, la mémoire et les capacités d'anticipation contribuent à privilégier certaines différences et à orienter les réponses de l'organisme. Les expériences antérieures et les apprentissages modifient également les attentes à partir desquelles les signaux sont interprétés.
+
+Les approches de l'inférence active, notamment associées aux travaux de Karl Friston, proposent d'examiner ces processus à partir des relations entre prédiction, perception et action. L'organisme mobilise des modèles anticipatifs, les confronte aux signaux reçus et peut modifier ses attentes ou ses actions en fonction des écarts rencontrés. Cette activité participe à la régulation de ses relations avec le milieu.
+
+Ces mécanismes doivent également être considérés au regard des ressources nécessaires à leur fonctionnement. Le traitement de l'information, le maintien de l'attention et la poursuite d'une activité ont des coûts matériels et énergétiques. Les organismes ne disposent pas de ressources illimitées et leurs activités cognitives s'inscrivent dans des conditions de disponibilité et de dépense qui contribuent à déterminer les modalités de leur fonctionnement.
+
+Il ne faut cependant pas réduire l'inférence active à une simple recherche de dépense énergétique minimale. Les arbitrages entre précision, incertitude, anticipation et action dépendent des conditions de l'organisme et de son environnement. L'économie des ressources constitue une contrainte parmi d'autres, et non une explication suffisante de toute activité cognitive.
+
+Cette perspective permet de poser une distinction importante pour Protokin : les mécanismes qui rendent une discrimination ou une anticipation fonctionnellement avantageuse ne garantissent pas la justesse de la perception ni la correction des inférences qui en résultent. Une réponse peut être adaptée à une situation sans que la description qui l'accompagne soit suffisamment fondée.
+
+L'efficacité adaptative, la correction inférentielle et la justification discursive désignent ainsi des questions distinctes. La première concerne les relations entre l'organisme et les conditions de son maintien dans le milieu ; la deuxième porte sur les passages entre contenus et sur ce qu'ils autorisent à conclure ; la troisième concerne les raisons permettant de soutenir et de défendre une affirmation.
+
+L'enquête peut alors examiner comment certaines capacités perceptives et cognitives se sont constituées, quelles distinctions elles privilégient, quelles inférences elles rendent possibles et dans quelles conditions leurs productions peuvent être corrigées et justifiées.
+
 Les inférences matérielles constituent une dimension importante de ces pratiques. Contrairement aux inférences dont la correction dépend de leur forme logique, elles reposent également sur les relations entre les contenus des propositions mobilisées. Passer de la pluie au sol mouillé, d'une caractéristique observée à une identification ou d'un constat à une conséquence pratique suppose des engagements conceptuels et des relations dont la portée dépend des conditions d'emploi.
 
 Ces relations peuvent être mobilisées sans être explicitement formulées. Dire quotidiennement que son vélo est rouge, par exemple, ne suppose pas de dérouler une déduction. L'affirmation mobilise néanmoins des apprentissages, des critères d'identification et des usages partagés du langage. L'absence de formulation explicite d'une inférence ne signifie donc pas l'absence de toute relation qui rend l'affirmation intelligible ou susceptible d'être contestée.
