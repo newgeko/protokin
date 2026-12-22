@@ -1,60 +1,93 @@
 # Nom, origine et portée
 
-## 1. Fonction
+## Fonction
 
-Cette page explique le choix du nom Protokin, la lecture conceptuelle qui lui est associée et la portée de cette lecture. Elle situe l’orientation du projet sans remplacer l’introduction générale ni développer à nouveau l’architecture de l’enquête.
+Cette page explique le choix du nom Protokin et les rapprochements conceptuels auxquels il se prête. Elle précise ce que ces rapprochements permettent de suggérer, mais aussi ce qu'ils ne permettent pas d'établir.
 
-## 2. Pourquoi « Protokin » ?
+Le nom constitue un repère pour comprendre l'orientation du projet. Il ne fonde ni ses concepts, ni ses engagements théoriques, ni les conclusions auxquelles ses enquêtes peuvent parvenir.
 
-Protokin est un nom construit pour désigner une démarche d’enquête sur les pratiques descriptives. Il associe deux évocations complémentaires : les conditions dans lesquelles des pratiques prennent forme et les mouvements relationnels par lesquels elles se transforment, se transmettent et se stabilisent.
+## 1. Le choix du nom
 
-- **Proto** évoque les conditions corporelles, matérielles, biologiques et environnementales dans lesquelles des différences peuvent compter pour un vivant et ses activités.
-- **Kin** évoque le mouvement et la transformation, par rapprochement avec *kinésis*, mais aussi les relations de parenté, de filiation et de transmission suggérées par le terme anglais *kinship*.
+Protokin est un nom construit pour désigner une démarche d'enquête sur les pratiques descriptives.
 
-Ces rapprochements constituent une lecture conceptuelle du nom, non une étymologie historique démontrée. Ils indiquent une orientation de recherche ; ils ne fondent ni les concepts du projet ni les conclusions auxquelles l’enquête peut parvenir.
+Il associe deux éléments qui évoquent des préoccupations complémentaires du projet :
 
-## 3. Une orientation, pas une ontologie
+- **PROTO** renvoie à l'idée de conditions initiales, de formation et de constitution. Il invite à examiner les conditions corporelles, matérielles, biologiques et environnementales dans lesquelles les pratiques prennent forme.
+- **KIN** évoque le mouvement et la transformation, par rapprochement avec *kinésis*, ainsi que les relations de parenté, de filiation et de transmission suggérées par le terme anglais *kinship*.
 
-Le nom Protokin ne désigne ni une substance, ni une entité située derrière les phénomènes, ni un processus universel dont les pratiques seraient les manifestations. Il désigne une démarche d’enquête.
+Ces rapprochements relèvent d'une construction interprétative du nom. Ils ne constituent pas une démonstration étymologique : les rapprochements entre *kin*, *kinésis* et *kinship* ne doivent notamment pas être compris comme l'affirmation d'une origine linguistique commune.
 
-La distinction suggérée par **PROTO / KIN** aide à garder conjointement à l’examen les conditions dans lesquelles les pratiques se déroulent et les relations par lesquelles elles se transforment. Elle ne divise pas le réel en deux domaines et ne prescrit pas une progression allant de la matière au langage, puis du langage aux raisons.
+Le nom a ainsi une fonction d'évocation et de cadrage. Il permet de rappeler deux préoccupations du projet : examiner les conditions dans lesquelles les pratiques se constituent et étudier les relations par lesquelles elles se transforment, se transmettent et se maintiennent.
 
-Les conditions matérielles, les relations, les fonctions descriptives et les justifications peuvent dépendre les unes des autres sans remplir la même fonction. Une condition peut contraindre une pratique sans justifier ses conclusions ; une relation peut contribuer à expliquer une transformation sans établir la validité d’une affirmation.
+## 2. Une orientation sans ontologie
 
-**PROTO n’est pas l’espace des causes ; KIN n’est pas l’espace des raisons.** Ces rapprochements ne permettent pas de réduire les raisons aux causes, ni les causes aux raisons. Ils invitent à examiner leurs relations sans les convertir les unes dans les autres.
+La lecture proposée de Protokin ne désigne ni une substance, ni une entité située derrière les phénomènes, ni un processus universel dont les pratiques seraient les manifestations.
 
-## 4. Portée de la démarche
+Elle ne divise pas davantage le réel en deux domaines correspondant à PROTO et KIN.
 
-Protokin enquête sur les conditions, les fonctions et les transformations par lesquelles des pratiques rendent certaines différences descriptibles, discutables, justifiables, stabilisables, contestables et révisables.
+Les conditions matérielles, les activités cognitives, les relations, les fonctions descriptives et les justifications peuvent dépendre les unes des autres sans remplir les mêmes fonctions.
 
-Son champ d’examen comprend notamment :
+Une condition matérielle peut contraindre une pratique sans justifier ses conclusions. Une relation causale peut contribuer à expliquer une transformation sans établir la validité d'une affirmation. Une justification discursive peut soutenir une proposition sans expliquer à elle seule les conditions dans lesquelles celle-ci a été produite.
 
-- les conditions corporelles, matérielles et environnementales des pratiques ;
-- les relations et les dépendances entre les éléments d’une configuration ;
-- les opérations de qualification, de description et de référence ;
-- les engagements associés aux assertions et les conséquences inférentielles qu’elles autorisent ;
-- les critères, les raisons et les procédures mobilisés pour défendre ou contester une conclusion ;
-- les processus de stabilisation, de transmission et de transformation des pratiques descriptives.
+Le rapprochement entre PROTO et KIN ne prescrit donc aucune progression allant de la matière au vivant, du vivant au langage, puis du langage aux raisons.
 
-Ces dimensions ne constituent pas une classification exhaustive ni les étapes successives d’un processus unique. Leur pertinence dépend du problème rencontré et des distinctions nécessaires pour l’examiner.
+**Continuité des dépendances, distinction des fonctions, non-conversion automatique.**
 
-Le principe directeur est le suivant : **continuité des dépendances, discontinuité des fonctions, non-conversion**. Les dimensions examinées peuvent être liées, mais une réponse obtenue sous un rapport ne suffit pas automatiquement à répondre à une question relevant d’un autre rapport.
+Ce principe caractérise l'orientation méthodologique du projet. Il ne découle pas du nom lui-même : il doit être établi, précisé et mis à l'épreuve dans les travaux de Protokin.
 
-## 5. Ce que le nom n’établit pas
+## 3. Ce que le nom suggère
 
-Le nom Protokin ne fonde, à lui seul :
+La lecture de Protokin permet de maintenir conjointement à l'examen deux préoccupations.
 
-- aucune ontologie ni théorie générale du réel ;
-- aucune séparation en deux substances, mondes ou niveaux ;
-- aucune théorie de l’origine de la conscience ou du langage ;
-- aucune réduction des raisons aux causes, ou des causes aux raisons ;
-- aucune hiérarchie entre Condition, Relation, Fonction et Justification ;
-- aucune conclusion sur la validité ou l’adéquation d’une description particulière.
+La première concerne les conditions dans lesquelles les pratiques descriptives et les activités de raisonnement deviennent possibles : conditions corporelles, biologiques, matérielles, environnementales, cognitives, sociales et historiques.
 
-Les rapprochements lexicaux ne remplacent ni les arguments, ni l’enquête empirique, ni l’examen des usages. Les références au pragmatisme, à l’inférentialisme, à la philosophie du langage, à l’énactivisme ou à l’épistémologie sociale doivent être évaluées pour leurs apports, leurs limites et leurs divergences propres. Elles ne sont pas garanties par le nom du projet.
+La seconde concerne les relations et les transformations qui interviennent dans ces pratiques : apprentissages, usages, transmissions, distinctions, inférences, engagements et révisions.
 
-## 6. Synthèse
+Ces préoccupations ne constituent pas deux niveaux indépendants. Elles invitent à examiner les dépendances entre les conditions de production des pratiques et les activités par lesquelles leurs descriptions et leurs raisonnements sont élaborés, employés et discutés.
 
-Protokin est le nom d’une démarche d’enquête sur les pratiques descriptives. Les rapprochements entre *proto*, *kinésis* et *kinship* en indiquent l’orientation : examiner les conditions dans lesquelles des pratiques prennent forme ainsi que les relations et les transformations par lesquelles elles se maintiennent ou se réorganisent.
+Elles ne déterminent pas non plus les questions à poser dans chaque enquête. Les rapports pertinents dépendent des difficultés effectivement rencontrées.
 
-Cette lecture reste une proposition de cadrage, révisable et non fondationnelle. La portée du projet dépend des distinctions qu’il établit, des arguments qui les soutiennent et des épreuves auxquelles ses analyses sont soumises, non de l’origine supposée de son nom.
+Le nom suggère ainsi une orientation générale, mais ne fournit ni une classification des pratiques ni une architecture fonctionnelle de l'enquête.
+
+## 4. Ce que le nom n'établit pas
+
+Le nom Protokin ne permet pas, à lui seul, d'établir :
+
+- une ontologie ou une théorie générale du réel ;
+- une séparation entre deux substances, mondes ou niveaux ;
+- une théorie de l'origine de la conscience, du langage ou de la normativité ;
+- une réduction des raisons aux causes, ou des causes aux raisons ;
+- une hiérarchie entre les conditions, les relations, les fonctions et les justifications ;
+- une théorie générale de l'évolution des pratiques descriptives ;
+- la validité ou l'adéquation d'une description particulière.
+
+Les rapprochements lexicaux ne remplacent ni les arguments, ni l'examen empirique, ni la confrontation des propositions aux matériaux disponibles.
+
+De même, les références au pragmatisme, à l'inférentialisme, à la philosophie du langage ou à l'épistémologie sociale ne sont pas garanties par le nom du projet. Leur pertinence doit être examinée à partir des problèmes auxquels elles contribuent à répondre, des arguments qu'elles proposent et des limites qu'elles présentent.
+
+Le nom ne constitue donc pas une justification théorique. Il reste lui-même une proposition de cadrage susceptible d'être discutée et révisée.
+
+## 5. Place du nom dans le projet
+
+Protokin désigne une démarche d'enquête dont la portée dépend des distinctions qu'elle établit, des problèmes qu'elle examine et des raisons qui permettent de soutenir ses propositions.
+
+Le nom facilite l'identification du projet et rappelle certaines de ses préoccupations. Il ne détermine pas le contenu des enquêtes et ne dispense pas de préciser les fonctions des différentes ressources du corpus.
+
+Il convient notamment de distinguer :
+
+- la présentation générale du projet et de ses engagements, développée dans l'[introduction générale](fr/introduction-generale.md) ;
+- la définition des difficultés qui rendent nécessaire un examen, présentée dans [Problème descriptif](fr/probleme-descriptif.md) ;
+- la définition et l'organisation de l'activité d'examen, développées dans [L'enquête](fr/enquete.md) ;
+- l'organisation documentaire du corpus, présentée dans [Architecture du projet](fr/architecture-projet.md).
+
+La page consacrée au nom ne remplace aucune de ces ressources. Elle précise uniquement le statut de la dénomination qui les rassemble.
+
+## Synthèse
+
+Protokin est le nom d'une démarche d'enquête sur les pratiques descriptives et les pratiques de raisonnement.
+
+Les rapprochements entre PROTO, *kinésis* et *kinship* suggèrent une attention conjointe aux conditions dans lesquelles les pratiques prennent forme et aux relations par lesquelles elles se transforment et se transmettent.
+
+Cette lecture ne constitue ni une étymologie démontrée ni une théorie du réel. Elle ne fonde pas les concepts du projet et ne préjuge pas des résultats de ses enquêtes.
+
+**Le nom Protokin indique une orientation ; la portée du projet dépend des problèmes examinés, des distinctions établies et des arguments qui permettent de les soutenir.**
