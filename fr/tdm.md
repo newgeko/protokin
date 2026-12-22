@@ -137,9 +137,11 @@ Elle ne constitue ni une opération supplémentaire ni une phase terminale. Elle
 
 ## V. Examiner le langage, les contenus et les inférences
 
-Ces pages portent sur les ressources linguistiques et inférentielles mobilisées dans les pratiques descriptives. Elles permettent notamment de distinguer le contenu d'un énoncé, l'acte par lequel il est endossé et les conséquences que cet engagement autorise.
+Ces pages portent sur les ressources linguistiques, conceptuelles et inférentielles mobilisées dans les pratiques descriptives. Elles permettent d'examiner ce qui est formulé, ce qui est affirmé, les transitions entre propositions, les conséquences des engagements discursifs et les conditions dans lesquelles une description peut être soutenue, contestée ou révisée.
 
 ### A. Proposition, assertion et pratiques discursives
+
+Ces pages permettent de distinguer le contenu d'une proposition, l'acte par lequel un locuteur l'endosse et les responsabilités associées à sa formulation.
 
 - [Proposition](fr/proposition.md) — Examiner les contenus susceptibles d'être évalués et mobilisés comme prémisses ou conclusions.
 - [Assertion](fr/assertion.md) — Examiner l'acte d'endossement d'un contenu et la responsabilité discursive associée.
@@ -149,25 +151,48 @@ Ces pages portent sur les ressources linguistiques et inférentielles mobilisée
 - [Engagement descriptif](fr/engagement-descriptif.md) — Préciser les engagements associés à une prise de position descriptive.
 - [Le débordement pragmatique de l'assertion](fr/le-debordement-pragmatique-de-l-assertion.md) — Examiner l'écart entre intention, conséquences autorisées et attribution au locuteur.
 
-### B. Inférence et espace des raisons
+### B. Inférence et transitions entre propositions
 
-- [Genèse causale, correction inférentielle et justification discursive](fr/genese-causale-correction-inferentielle-justification-discursive.md) — Distinguer les conditions causales de production d'une inférence, les conditions de sa correction et les conditions discursives de sa justification.
-- [Inférence](fr/inference.md) — Examiner les transitions entre contenus, leurs conséquences et leurs engagements, ainsi que les dominances fonctionnelles de l'analyse et de la logique.
+Ces pages examinent les relations entre propositions, les différentes formes de transition inférentielle et les conséquences qu'un contenu peut autoriser. Elles distinguent les relations qui dépendent de la structure logique, du contenu des propositions ou de conditions particulières de dérivation.
+
+- [Inférence](fr/inference.md) — Présenter le problème général des transitions entre contenus et de leurs conséquences.
+- [Qu'est-ce qui permet le passage entre propositions ?](fr/passage-entre-propositions.md) — Examiner les conditions qui permettent de produire, de corriger et de justifier le passage d'une proposition à une autre.
 - [Portée inférentielle](fr/la-portee-inferentielle.md) — Examiner les conséquences, les engagements et les incompatibilités associés à un contenu.
 - [Inférence formelle](fr/inference-formelle.md) — Examiner la validité d'un raisonnement à partir de sa structure logique.
 - [Inférence matérielle](fr/inference-materielle.md) — Examiner les relations d'autorisation qui dépendent du contenu des énoncés.
+- [Inférence bayésienne, révision des croyances et justification](fr/inference-bayesienne.md) — Examiner la révision probabiliste des hypothèses et distinguer cohérence probabiliste et justification discursive.
 - [Inférence mutuelle](fr/inference-mutuelle.md) — Examiner la dérivation d'une relation réciproque à partir d'une relation apprise.
 - [Inférence combinatoire](fr/inference-combinatoire.md) — Examiner la dérivation de relations nouvelles à partir de relations apprises séparément.
+
+### C. Genèse cognitive et production des inférences
+
+Ces pages portent sur les conditions de production des activités inférentielles, leur apprentissage et les mécanismes par lesquels des organismes acquièrent des capacités de discrimination, d'identification et de dérivation relationnelle.
+
+- [Perception, assertion et justification : au-delà du mythe du donné](fr/perception-assertion-et-justification.md) — Examiner le passage d'une situation perceptive à une proposition et distinguer la production d'une assertion de sa justification.
+- [Éducation et communauté linguistique chez Sellars](fr/education-et-communaute-linguistique-chez-sellars.md) — Examiner le rôle de l'apprentissage et des pratiques collectives dans la constitution des capacités conceptuelles et discursives.
+- [Causes, conditions, inférences et raisons](fr/distinctions-fonctionnelles/causes-inferences-et-raisons.md) — Distinguer les rapports causaux, les conditions de production, les transitions inférentielles et les raisons qui soutiennent une conclusion.
+
+### D. Correction inférentielle, raisons et justification
+
+Ces pages examinent les conditions auxquelles une transition peut être tenue pour correcte, les raisons qui soutiennent une conclusion et les engagements qui accompagnent une prise de position discursive.
+
+- [Genèse causale, correction inférentielle et justification discursive](fr/genese-causale-correction-inferentielle-justification-discursive.md) — Distinguer les conditions causales de production d'une inférence, les conditions de sa correction et les conditions discursives de sa justification.
+- [Logique formelle et pratiques inférentielles](fr/logique-formelle-et-pratiques-inferentielles.md) — Articuler l'apprentissage de la logique formelle, l'examen de la correction inférentielle et la justification discursive.
 - [Espace des raisons](fr/espace-des-raisons.md) — Situer les relations entre raisons, conclusions, habilitations et incompatibilités.
 - [Raison](fr/raison.md) — Préciser ce qui peut soutenir, contester ou conduire à réviser une conclusion.
 - [Justification](fr/justification.md) — Examiner les conditions dans lesquelles un engagement peut être défendu.
-- [Inférences matérielles, correction inférentielle et justification](fr/inferences-materielles-correction-et-justification.md) — Articuler les relations inférentielles dépendant du contenu des propositions, l'examen de leurs conditions de correction et la justification discursive des engagements qu'elles impliquent.
+- [Inférences matérielles, correction inférentielle et justification](fr/inferences-materielles-correction-et-justification.md,) — Articuler les relations inférentielles dépendant du contenu des propositions, l'examen de leurs conditions de correction et la justification discursive des engagements qu'elles impliquent.
+- [Justifier](fr/justifier.md) — Examiner les raisons, les prémisses, les critères et les inférences qui soutiennent ou contestent une conclusion.
 - [Critère](fr/critere.md) — Préciser ce qui compte dans l'évaluation d'une attribution ou d'une conclusion.
+- [Validité](fr/validite.md) — Examiner les conditions auxquelles une description ou une inférence peut être tenue pour valide.
 - [Pairs](fr/pairs.md) — Examiner l'engagement discursif et les habilitations dans les relations entre participants.
 - [Scorekeeping déontique](fr/scorekeeping-deontique.md) — Examiner comment les engagements et les habilitations sont attribués, suivis et contestés.
 - [Ascriptions de dicto et de re](fr/ascriptions-de-dicto-de-re.md) — Distinguer l'attribution d'un contenu sous une description de son attribution au sujet d'un objet identifié autrement.
+- [Vérité, correction et justification](fr/verite-correction-et-justification.md) — Distinguer les problèmes de vérité, de correction et de justification dans l'examen des descriptions.
 
-### C. Prédication, référence et reprise
+### E. Prédication, référence et reprise
+
+Ces pages portent sur les opérations linguistiques et conceptuelles par lesquelles des objets sont identifiés, qualifiés, désignés et repris dans des pratiques descriptives.
 
 - [Prédication](fr/predication.md) — Examiner l'attribution d'une propriété ou d'une qualification et les engagements associés.
 - [Référent](fr/referent.md) — Examiner les pratiques d'identification, les jugements d'identité et la visée d'objet.
@@ -181,7 +206,9 @@ Ces pages portent sur les ressources linguistiques et inférentielles mobilisée
 - [Effet cliquet](fr/effet-cliquet.md) — Examiner les asymétries qui rendent la révision ou l'abandon d'une configuration plus difficile que son maintien.
 - [Indexation et réindexation](fr/indexation-et-reindexation.md) — Examiner l'ancrage situé d'un signe, sa reprise dans d'autres contextes et la réévaluation de son interprétation.
 
-### D. Explication et traduction
+### F. Explication et traduction
+
+Ces pages examinent les relations entre descriptions, explications et traductions, ainsi que les conditions dans lesquelles plusieurs ressources descriptives peuvent être mises en rapport.
 
 - [Cause](fr/cause.md) — Examiner ce qu'une relation causale permet d'établir et la distinguer d'une raison ou d'une justification.
 - [Explication](fr/explication.md) — Préciser ce qu'une explication permet d'établir et la distinguer de la justification des conclusions.
@@ -192,7 +219,7 @@ Ces pages portent sur les ressources linguistiques et inférentielles mobilisée
 
 L'explication peut être une activité descriptive de premier ordre ou devenir un objet d'examen. Elle n'est pas présentée ici comme une opération supplémentaire de l'architecture fonctionnelle.
 
-### E. Dimensions de la connaissance mobilisées par l'enquête
+### G. Dimensions de la connaissance mobilisées par l'enquête
 
 Ces dimensions caractérisent différents aspects des activités de connaissance que les pratiques descriptives mobilisent et que l'enquête peut avoir à examiner. Elles permettent notamment de distinguer les activités perceptives, identificatoires, inférentielles, évaluatives et révisables, sans les isoler les unes des autres.
 
