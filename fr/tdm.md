@@ -153,13 +153,15 @@ Ces pages permettent de distinguer le contenu d'une proposition, l'acte par lequ
 
 ### B. Inférence et transitions entre propositions
 
-Ces pages examinent les relations entre propositions, les différentes formes de transition inférentielle et les conséquences qu'un contenu peut autoriser. Elles distinguent les relations qui dépendent de la structure logique, du contenu des propositions ou de conditions particulières de dérivation.
+Ces pages examinent les relations entre propositions, les différentes formes de transition inférentielle et les conséquences qu'un contenu peut autoriser. Elles distinguent les relations qui dépendent de la structure logique, du contenu des propositions ou de conditions particulières de dérivation, ainsi que les exigences auxquelles ces transitions doivent satisfaire.
 
 - [Inférence](fr/inference.md) — Présenter le problème général des transitions entre contenus et de leurs conséquences.
 - [Qu'est-ce qui permet le passage entre propositions ?](fr/passage-entre-propositions.md) — Examiner les conditions qui permettent de produire, de corriger et de justifier le passage d'une proposition à une autre.
 - [Portée inférentielle](fr/la-portee-inferentielle.md) — Examiner les conséquences, les engagements et les incompatibilités associés à un contenu.
 - [Inférence formelle](fr/inference-formelle.md) — Examiner la validité d'un raisonnement à partir de sa structure logique.
 - [Inférence matérielle](fr/inference-materielle.md) — Examiner les relations d'autorisation qui dépendent du contenu des énoncés.
+- [Correction inférentielle](fr/correction-inferentielle.md) — Examiner les conditions auxquelles une transition entre propositions est correcte, en distinguant sa correction formelle et sa correction matérielle.
+- [Correction matérielle](fr/correction-materielle.md) — Examiner les relations entre contenus propositionnels qui autorisent une transition, leurs conditions d'application et la possibilité de les réviser.
 - [Inférence bayésienne, révision des croyances et justification](fr/inference-bayesienne.md) — Examiner la révision probabiliste des hypothèses et distinguer cohérence probabiliste et justification discursive.
 - [Inférence mutuelle](fr/inference-mutuelle.md) — Examiner la dérivation d'une relation réciproque à partir d'une relation apprise.
 - [Inférence combinatoire](fr/inference-combinatoire.md) — Examiner la dérivation de relations nouvelles à partir de relations apprises séparément.
