@@ -253,22 +253,27 @@ Il faut donc distinguer l'histoire technique du dépôt et l'historicité des pr
 
 L'historicité concerne ainsi la formation, la transmission et la transformation des pratiques, des ressources qu'elles mobilisent et des supports documentaires qui contribuent à leur conservation.
 
-### 4.6. Articulation des dimensions
+### 4.6. Articulation et portée des dimensions
 
-Les pratiques descriptives et les pratiques de raisonnement peuvent être examinées sous six dimensions :
+Les pratiques descriptives et les pratiques de raisonnement peuvent être examinées sous plusieurs dimensions :
 
 1. **Les conditions matérielles et les rapports au temps** : les conditions physiques, biologiques, temporelles et énergétiques dans lesquelles les pratiques se déroulent.
 2. **Les activités cognitives et les inférences** : les capacités de discrimination, de reconnaissance, d'anticipation et les relations permettant des passages entre propositions.
 3. **Le langage et l'apprentissage des règles** : les concepts, les usages, les compétences acquises et les conditions d'application des règles.
 4. **La production, l'examen et la vérification** : les différences entre la formation des propositions, l'examen de leurs relations et le contrôle de certains de leurs résultats.
 5. **L'historicité et la transmission** : la formation, la conservation et la transformation des ressources descriptives et inférentielles.
-6. **L'articulation de ces dimensions** : les relations de dépendance entre elles et les conditions qui permettent de les examiner sans confondre leurs fonctions.
 
-Ces dimensions ne constituent ni quatre domaines autonomes ni six étapes d'une même séquence. Elles désignent des rapports sous lesquels les pratiques peuvent être examinées.
+Ces dimensions ne constituent ni des domaines indépendants ni les étapes d'une même séquence. Elles désignent des rapports sous lesquels les pratiques peuvent être examinées. Leur pertinence dépend des difficultés rencontrées et des questions que l'enquête doit traiter.
 
-Leur articulation ne suppose pas qu'elles remplissent la même fonction. Une condition matérielle ne constitue pas une raison ; une activité cognitive ne vaut pas automatiquement comme justification ; une stabilisation historique ne garantit pas la recevabilité d'une affirmation.
+Leur articulation constitue un problème transversal, et non une dimension supplémentaire. Elle concerne les relations de dépendance entre les dimensions, les médiations qui permettent de les mettre en rapport et les différences de fonction qui doivent être maintenues.
+
+Cette présentation n'est pas une classification exhaustive des composantes des pratiques humaines. Les institutions, les rapports de pouvoir, les conditions économiques et politiques, les affects et les motivations peuvent également devenir pertinents lorsqu'ils affectent la production, la circulation, la contestation ou la justification des descriptions.
+
+Ces éléments ne doivent pas être ajoutés systématiquement à chaque enquête. Leur prise en compte dépend de leur rôle dans la difficulté examinée. Les négliger lorsqu'ils affectent directement les pratiques conduirait toutefois à produire une représentation insuffisante de la situation.
 
 Les théories du temps, de la connaissance, du langage, de la cognition, de la logique et des sciences peuvent fournir des ressources conceptuelles pour cet examen. Elles ne déterminent pas à l'avance la conduite de l'enquête. Leurs concepts et leurs propositions restent soumis aux mêmes exigences de discussion et de révision que les autres ressources théoriques mobilisées.
+
+La délimitation du périmètre de Protokin et son positionnement par rapport aux traditions voisines sont précisés dans [Périmètre et positionnement théorique](perimetre-et-positionnement-theorique.md).
 
 ## 5. Les engagements méthodologiques
 
