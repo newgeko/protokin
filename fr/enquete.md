@@ -118,6 +118,25 @@ L'enquête constitue elle-même une pratique. Elle rassemble et organise des act
 
 L'enquête peut ainsi porter sur des activités particulières, sur les pratiques dans lesquelles elles prennent place ou sur les relations entre plusieurs pratiques. Elle peut également examiner ses propres conditions, ses propres activités et les critères qu'elle mobilise. Elle n'occupe donc pas une position extérieure aux pratiques qu'elle examine : elle est elle-même une pratique susceptible d'être interrogée et révisée.
 
+**Distinguer les activités et les pratiques dans la description**
+
+La distinction entre activités et pratiques peut être soutenue par un repère grammatical et méthodologique : l'activité s'exprime généralement par un verbe, tandis que la pratique se désigne généralement par un substantif.
+
+Le verbe permet de caractériser ce qui est effectivement accompli. Il répond à la question : que fait-on ? Observer, comparer, mesurer, identifier, décrire, inférer ou justifier sont des exemples d'activités. Leur formulation permet de préciser ce qu'accomplissent les participants et, lorsque c'est pertinent, sur quoi porte leur activité.
+
+Le substantif permet de désigner la pratique dans laquelle ces activités prennent place. Il répond à une autre question : dans quelle pratique ces activités sont-elles organisées ? La botanique, l'identification taxonomique, la description scientifique ou l'enquête désignent ainsi des pratiques qui comportent des usages, des compétences, des règles, des critères et des formes de coopération et de correction.
+
+Ce repère ne constitue pas une équivalence grammaticale stricte. Toutes les activités ne sont pas transitives et toutes les pratiques ne sont pas désignées par un substantif simple. Il sert à distinguer deux niveaux de description qui ne doivent pas être confondus.
+
+Cette distinction permet notamment de comprendre que des personnes peuvent accomplir une même activité sans participer exactement à la même pratique. Deux personnes peuvent, par exemple, comparer des échantillons, mais mobiliser des compétences, des critères et des exigences de justification différents.
+
+On retiendra donc la règle méthodologique suivante :
+
+- Le verbe caractérise l'activité accomplie : ce qui est fait.
+- Le substantif désigne la pratique : la manière socialement et historiquement constituée dont des activités sont organisées, apprises et évaluées.
+
+Cette règle permet de décrire séparément les activités observables ou reconstituables et les pratiques qui leur donnent un cadre d'intelligibilité et d'évaluation. Elle s'applique également à l'enquête elle-même : on peut décrire les activités qu'elle engage tout en examinant la pratique d'enquête dans laquelle elles prennent place.
+
 ### 3.5. Avec quelles ressources l'examen est-il conduit ?
 
 Les ressources désignent les éléments auxquels l'enquête peut recourir pour formuler, conduire et discuter ses travaux.
