@@ -104,6 +104,20 @@ Ces travaux ne sont pas équivalents. Expliciter une prémisse consiste à formu
 
 L'enquête ne doit donc pas transformer systématiquement les compétences implicites en prémisses supplémentaires. Elle doit déterminer quelle forme d'explicitation est pertinente pour la difficulté examinée.
 
+**Activités, pratiques et enquête**
+
+Il convient de distinguer les activités des pratiques dans lesquelles elles prennent place.
+
+Une activité désigne un travail effectivement accompli par un ou plusieurs agents. Elle peut être cognitive, perceptive, langagière, matérielle ou discursive. Observer, comparer, identifier, mesurer, inférer, formuler une proposition ou demander une justification sont des exemples d’activités. Certaines sont délibérées et explicites ; d'autres reposent sur des compétences acquises et ne font pas nécessairement l'objet d'une décision consciente.
+
+Une pratique désigne une manière socialement et historiquement constituée d'accomplir et d'organiser des activités. Elle implique des usages, des compétences, des règles, des critères, des habitudes et des formes de coopération ou de correction. Elle ne se réduit donc ni à une activité particulière ni à la somme des activités de ses participants.
+
+Les activités prennent sens dans des pratiques déterminées, mais les pratiques ne déterminent pas mécaniquement les activités qui s'y déroulent. Elles sont reproduites, transformées et parfois contestées par les activités de ceux qui y participent.
+
+L'enquête constitue elle-même une pratique. Elle rassemble et organise des activités diverses : observer, décrire, comparer, formuler des hypothèses, examiner des inférences, confronter des propositions, demander des justifications ou réviser des conclusions. Ces activités prennent place dans des pratiques d'enquête qui comportent leurs propres ressources, compétences, exigences et critères d'évaluation.
+
+L'enquête peut ainsi porter sur des activités particulières, sur les pratiques dans lesquelles elles prennent place ou sur les relations entre plusieurs pratiques. Elle peut également examiner ses propres conditions, ses propres activités et les critères qu'elle mobilise. Elle n'occupe donc pas une position extérieure aux pratiques qu'elle examine : elle est elle-même une pratique susceptible d'être interrogée et révisée.
+
 ### 3.5. Avec quelles ressources l'examen est-il conduit ?
 
 Les ressources désignent les éléments auxquels l'enquête peut recourir pour formuler, conduire et discuter ses travaux.
