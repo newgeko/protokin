@@ -60,6 +60,34 @@ L'enquête doit donc déterminer si l'échec tient, par exemple, à une conditio
 
 ---
 
+## Distinguer une difficulté locale, une résistance persistante et un butoir
+
+Toute résistance ne constitue pas nécessairement un butoir.
+
+Une difficulté locale peut provenir d'un incident, d'une erreur d'application, d'une information manquante ou d'un défaut matériel ponctuel. Elle peut être traitée sans reprendre l'organisation générale de l'examen.
+
+Une résistance devient plus significative lorsqu'elle se maintient après vérification des conditions de l'opération, qu'elle affecte plusieurs résultats ou qu'elle met en question une attente dont dépend la poursuite du travail.
+
+Le terme de butoir doit être réservé aux situations dans lesquelles la résistance oblige à reprendre les conditions de l'examen, et pas seulement à corriger un résultat obtenu dans leur cadre.
+
+La reconnaissance d'un butoir demande donc de documenter plusieurs éléments :
+
+- **La ressource mise en difficulté** : catégorie, critère, règle, inférence, instrument ou organisation descriptive.
+- **La résistance rencontrée** : incompatibilité, impossibilité pratique, résultat inattendu ou contrainte persistante.
+- **La vérification des conditions** : éléments permettant d'écarter, autant que possible, un incident local ou une erreur d'application.
+- **La portée de la résistance** : conséquences pour les descriptions, les opérations et les conclusions concernées.
+- **La reprise rendue nécessaire** : modification des ressources, limitation de leur portée ou reformulation du problème.
+
+Ces éléments ne constituent pas une liste de conditions cumulatives. Ils forment un ensemble de questions diagnostiques. Leur pertinence dépend de la situation et des matériaux disponibles.
+
+Un butoir peut être reconnu sans répétition indéfinie de l'échec, par exemple lorsqu'une incompatibilité déterminante est établie. Inversement, la répétition d'un échec ne suffit pas si les conditions de l'opération ne sont pas contrôlées.
+
+La reconnaissance d'un butoir reste donc située et révisable. Elle doit pouvoir être rapportée à une configuration, à une résistance et aux conséquences de celle-ci pour la poursuite de l'examen.
+
+Un phénomène ne constitue pas un butoir par nature. Il le devient pour une enquête déterminée lorsque sa confrontation avec les ressources mobilisées met effectivement en difficulté les conditions de poursuite de cette enquête.
+
+---
+
 ## Butoir, arrêt pratique et limites de l'examen
 
 Le butoir permet de caractériser une résistance rencontrée dans une configuration donnée. Il ne constitue pas pour autant une justification ultime qui viendrait mettre fin à toute demande de justification.
