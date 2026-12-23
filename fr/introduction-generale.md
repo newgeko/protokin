@@ -461,11 +461,23 @@ Cette révisabilité possède deux dimensions complémentaires.
 
 Ces possibilités techniques ne constituent pas en elles-mêmes une garantie de qualité intellectuelle. La facilité de modifier un fichier ne rend pas sa modification pertinente ; l'existence d'un historique ne garantit pas que les raisons d'un changement soient suffisamment explicitées.
 
+L'historique technique du dépôt permet de retrouver des états successifs des fichiers et de comparer certaines transformations. Il ne restitue pas nécessairement les raisons qui ont conduit à une modification. La documentation d'une révision conceptuelle importante demande donc, lorsque les éléments sont disponibles, de conserver séparément la difficulté rencontrée, les raisons de la décision et les conséquences de la transformation.
+
+Cette exigence ne signifie pas que toutes les modifications doivent faire l'objet d'un dossier justificatif. Elle concerne principalement les transformations qui affectent une distinction centrale, une définition, une relation entre ressources ou un engagement méthodologique. Elle impose également de distinguer les motifs explicitement documentés des reconstructions rétrospectives et des raisons qui restent inconnues.
+
+La production du dépôt doit elle aussi être considérée dans ses conditions effectives. Les propositions peuvent être formulées, discutées, comparées et révisées par des personnes, des collectifs et des dispositifs techniques. Ces contributions ne sont pas interchangeables : produire un contenu, le sélectionner, l'évaluer et l'endosser constituent des fonctions différentes. L'enquête doit pouvoir préciser ces attributions lorsque leur distinction affecte la responsabilité des propositions ou les conditions de leur examen.
+
+Les conditions institutionnelles et sociales de production ne sont pas nécessairement extérieures au problème. Elles peuvent affecter l'accès aux matériaux, la possibilité de contester une proposition et la reconnaissance des compétences. Leur pertinence doit être examinée lorsqu'elles interviennent dans la situation étudiée.
+
 La révisabilité documentaire doit donc rester articulée à l'exigence méthodologique qui justifie les transformations. Une modification du dépôt doit pouvoir être rapportée à un problème identifié, à une insuffisance constatée ou à une meilleure organisation des ressources.
 
 Le dépôt est ainsi à la fois le support matériel de la représentation analytique et un objet dont l'organisation peut être reprise. Sa structure n'est pas définitive : elle participe à une activité de formalisation qui demeure ouverte à l'examen.
 
 La révisabilité ne suspend donc pas les engagements du projet. Elle précise les conditions dans lesquelles ils peuvent être maintenus, corrigés ou abandonnés.
+
+Cette exigence ne signifie pas que Protokin couvre toutes les dimensions des pratiques humaines. Son périmètre est déterminé par les difficultés descriptives et inférentielles qu'il cherche à rendre examinables. Les dimensions institutionnelles, politiques, affectives ou motivationnelles doivent être intégrées lorsqu'elles affectent effectivement ces pratiques, sans devenir pour autant des rubriques obligatoires de chaque enquête.
+
+Le positionnement théorique du projet ne constitue pas davantage une synthèse de toutes les traditions qui étudient les pratiques, le langage et les sciences. Les ressources mobilisées et les traditions voisines doivent être situées selon les problèmes auxquels elles contribuent à répondre. Ces limites sont précisées dans [Périmètre et positionnement théorique](perimetre-et-positionnement-theorique.md).
 
 ### Pour poursuivre
 
