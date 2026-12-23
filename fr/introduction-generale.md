@@ -381,29 +381,33 @@ Les pratiques rencontrent des résistances qui peuvent rendre certaines de leurs
 
 Le **butoir** désigne une résistance qui met en difficulté les conditions de poursuite d'un examen dans une configuration descriptive déterminée. Il ne constitue ni une justification ultime ni une règle extérieure qui viendrait arbitrer les descriptions.
 
-Une difficulté contingente ne constitue pas nécessairement un butoir. Pour reconnaître un butoir, l'enquête doit pouvoir préciser plusieurs éléments :
+Une difficulté locale ne constitue pas nécessairement un butoir. Elle peut provenir d'un incident, d'une erreur d'application, d'une information manquante ou d'un défaut matériel ponctuel.
+
+La reconnaissance d'un butoir demande de préciser plusieurs éléments :
 
 - **La ressource concernée** : quelle catégorie, quel critère, quelle règle, quelle inférence ou quel dispositif est mis en difficulté ?
 - **La nature de la résistance** : s'agit-il d'une incompatibilité, d'un échec de discrimination, d'une conséquence non maîtrisée, d'une impossibilité de poursuivre ou d'une confrontation avec des éléments qui ne correspondent pas aux attentes ?
 - **La portée de la difficulté** : quelles affirmations, quelles relations ou quelles opérations deviennent problématiques ?
-- **Les conditions de persistance** : la difficulté se maintient-elle lorsqu'on vérifie les conditions de l'examen, ou peut-elle être rapportée à un incident local, à une information manquante ou à un défaut matériel contingent ?
+- **Les conditions de persistance** : la difficulté se maintient-elle après vérification des conditions de l'examen, ou peut-elle être rapportée à un incident local, à une information manquante ou à un défaut matériel contingent ?
 - **Les conséquences pour la poursuite de l'examen** : la difficulté oblige-t-elle à reprendre les ressources mobilisées, à modifier leur portée ou à reformuler le problème ?
 
-Ces éléments ne constituent pas une procédure obligatoire ni une liste de conditions cumulatives. Ils permettent de distinguer une difficulté locale d'une résistance qui affecte effectivement l'organisation de l'examen.
+Ces éléments constituent des questions diagnostiques, et non une liste de conditions cumulatives. Leur pertinence dépend de la situation examinée et des matériaux disponibles.
 
-La répétition d'un échec peut contribuer à établir la portée d'un butoir, mais elle n'est pas toujours nécessaire. Une contradiction manifeste, une incompatibilité ou une contrainte matérielle déterminante peuvent suffire à révéler une limite.
+La répétition d'un échec peut contribuer à établir la portée d'un butoir, mais elle n'est pas toujours nécessaire. Une incompatibilité déterminante ou une contrainte matérielle établie peuvent suffire. Inversement, la répétition d'un échec ne suffit pas si les conditions de l'opération n'ont pas été examinées.
 
-Le butoir ne contient pas déjà la solution du problème. Il rend manifeste une limite et permet de déterminer ce qui doit être repris dans l'enquête.
+Un butoir ne désigne donc pas une propriété intrinsèque d'un phénomène. Il désigne une résistance qui, dans une enquête déterminée, met en difficulté les conditions de poursuite d'un examen. Il ne contient pas la solution du problème : il rend nécessaire une reprise dont les raisons et les conséquences doivent être examinées.
 
-**Le multiscalaire biologique comme cas d'examen**
+**Le multiscalaire biologique comme cas potentiel d'examen**
 
-Les recherches de Michael Levin sur les organisations biologiques à plusieurs échelles fournissent un exemple de confrontation entre les descriptions disponibles et les phénomènes examinés. Les relations entre cellules, tissus, organes et organismes ne peuvent pas toujours être suffisamment caractérisées à partir d'une seule échelle d'analyse. Les travaux sur la bioélectricité, la morphogenèse et les capacités collectives des systèmes biologiques invitent à examiner les relations entre ces différentes organisations.
+Les recherches de Michael Levin sur les organisations biologiques à plusieurs échelles fournissent un matériau pertinent pour examiner les relations entre les descriptions biologiques et les phénomènes étudiés. Les travaux sur la bioélectricité, la morphogenèse et les capacités collectives des systèmes biologiques invitent notamment à considérer les relations entre cellules, tissus, organes et organismes.
 
-Ce cas ne démontre pas une thèse générale sur la structure du vivant. Il permet plutôt d'examiner empiriquement les limites de certaines descriptions lorsque celles-ci isolent une échelle ou un mécanisme sans rendre suffisamment compte de ses relations avec d'autres organisations. La résistance rencontrée peut alors conduire à reprendre les catégories, les relations explicatives et les inférences mobilisées.
+Ce matériau permet de poser une question méthodologique : dans quelles conditions une description qui privilégie une échelle ou un mécanisme devient-elle insuffisante pour rendre compte des phénomènes examinés ?
 
-Le multiscalaire biologique constitue ainsi un cas possible de butoir empirique : les phénomènes examinés contraignent les descriptions sans déterminer à eux seuls une interprétation unique. Leur examen demande de distinguer les mécanismes causaux, les capacités fonctionnelles des organisations biologiques et les conditions de recevabilité des affirmations formulées à leur sujet.
+Il ne suffit toutefois pas de constater que plusieurs échelles sont pertinentes pour établir qu'un butoir a été rencontré. Pour constituer un cas documenté, l'enquête devrait identifier une description initiale déterminée, les résultats qui lui résistent, les ressources mises en difficulté et la révision effectivement opérée.
 
-Il importe notamment de ne pas déduire de l'organisation adaptative d'un système biologique une normativité discursive. Les capacités de régulation et de coordination ne se confondent pas avec les pratiques dans lesquelles des interlocuteurs peuvent justifier leurs affirmations et répondre de leurs engagements.
+En l'absence de cette reconstruction, les recherches de Levin doivent être considérées comme un cas potentiel d'examen, et non comme la démonstration déjà acquise d'un butoir empirique.
+
+Il importe également de distinguer les capacités de régulation et de coordination des systèmes biologiques des pratiques discursives dans lesquelles des interlocuteurs peuvent justifier leurs affirmations et répondre de leurs engagements. L'organisation adaptative d'un système ne constitue pas, à elle seule, une normativité discursive.
 
 #### 6.2.2. Mobilisation et réorganisation de l'enquête
 
