@@ -408,14 +408,3 @@ La mobilisation concerne la sélection, l'association et la transformation des r
 L'enquêteur est lui-même engagé dans les pratiques discursives qu'il examine. Ses propositions, ses inférences et ses justifications restent soumises aux mêmes exigences de discussion et de révision.
 
 **L'enquête est un examen situé des pratiques descriptives et des pratiques de raisonnement, dont les ressources, les résultats et les conditions de production restent ouverts à la confrontation et à la révision.**
-
-## Pour poursuivre
-
-- [Introduction générale](introduction-generale.md) — Présenter le problème auquel répond Protokin et les engagements de la démarche.
-- [Problème descriptif](probleme-descriptif.md) — Définir les difficultés qui rendent nécessaire un examen.
-- [Architecture fonctionnelle de l'enquête](architecture-fonctionnelle-de-l-enquete.md) — Examiner les fonctions et les éléments qui interviennent dans l'organisation d'un examen.
-- [Mobilisation de l'enquête](mobilisation-de-l-enquete.md) — Approfondir la sélection, l'association et la transformation des ressources.
-- [Conduire une enquête](conduire-une-enquete.md) — Disposer de repères pratiques pour organiser et reprendre les travaux d'examen.
-- [Inférence](inference.md) — Distinguer les conditions de production des inférences, leur correction et leur justification discursive.
-- [Vérité, correction et justification](verite-correction-et-justification.md) — Examiner les relations entre affirmation, correction et justification.
-- [Table des matières](tdm.md) — Retrouver les ressources du corpus.
