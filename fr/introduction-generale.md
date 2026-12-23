@@ -372,6 +372,16 @@ La répétition d'un échec peut contribuer à établir la portée d'un butoir, 
 
 Le butoir ne contient pas déjà la solution du problème. Il rend manifeste une limite et permet de déterminer ce qui doit être repris dans l'enquête.
 
+**Le multiscalaire biologique comme cas d'examen**
+
+Les recherches de Michael Levin sur les organisations biologiques à plusieurs échelles fournissent un exemple de confrontation entre les descriptions disponibles et les phénomènes examinés. Les relations entre cellules, tissus, organes et organismes ne peuvent pas toujours être suffisamment caractérisées à partir d'une seule échelle d'analyse. Les travaux sur la bioélectricité, la morphogenèse et les capacités collectives des systèmes biologiques invitent à examiner les relations entre ces différentes organisations.
+
+Ce cas ne démontre pas une thèse générale sur la structure du vivant. Il permet plutôt d'examiner empiriquement les limites de certaines descriptions lorsque celles-ci isolent une échelle ou un mécanisme sans rendre suffisamment compte de ses relations avec d'autres organisations. La résistance rencontrée peut alors conduire à reprendre les catégories, les relations explicatives et les inférences mobilisées.
+
+Le multiscalaire biologique constitue ainsi un cas possible de butoir empirique : les phénomènes examinés contraignent les descriptions sans déterminer à eux seuls une interprétation unique. Leur examen demande de distinguer les mécanismes causaux, les capacités fonctionnelles des organisations biologiques et les conditions de recevabilité des affirmations formulées à leur sujet.
+
+Il importe notamment de ne pas déduire de l'organisation adaptative d'un système biologique une normativité discursive. Les capacités de régulation et de coordination ne se confondent pas avec les pratiques dans lesquelles des interlocuteurs peuvent justifier leurs affirmations et répondre de leurs engagements.
+
 #### 6.2.2. Mobilisation et réorganisation de l'enquête
 
 La mobilisation de l'enquête intervient lorsque les ressources disponibles ne permettent plus de traiter suffisamment la difficulté rencontrée.
