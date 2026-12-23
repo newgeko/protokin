@@ -359,6 +359,16 @@ Cette distinction ne suppose ni une séparation absolue entre matière et langag
 
 La genèse cognitive d'une inférence, sa correction inférentielle et sa justification discursive constituent ainsi trois niveaux d'examen distincts, mais susceptibles d'être mis en relation.
 
+La distinction entre ces niveaux ne doit pas conduire à les isoler. Les conditions matérielles affectent les possibilités d'activité ; les activités cognitives contribuent à la formation des jugements et des inférences ; les pratiques discursives permettent d'examiner les propositions produites, leurs conséquences et les raisons avancées pour les soutenir.
+
+Ces relations demandent cependant des médiations. Une contrainte matérielle ne devient pas directement une raison. Il faut établir comment elle est identifiée, décrite, reliée à des propositions et intégrée à un raisonnement dont les engagements peuvent être discutés.
+
+De même, expliquer la genèse cognitive d'une inférence ne suffit pas à établir sa correction. La reconstruction d'un passage inférentiel ne suffit pas non plus à justifier les prémisses qu'il mobilise. La justification discursive suppose que le locuteur puisse répondre des propositions avancées et des conséquences qui leur sont associées.
+
+Les relations entre conditions matérielles, activités cognitives et normativité discursive doivent donc être examinées à partir des médiations effectivement établies dans chaque enquête. Elles ne constituent ni une succession obligatoire ni une chaîne causale qui déterminerait automatiquement le statut des propositions.
+
+Ces rapports sont développés dans [Médiations entre matière, cognition et discours](mediations-materielle-cognitive-et-discursive.md).
+
 ### 6.2. Régimes descriptifs et conditions de recevabilité
 
 Les régimes descriptifs organisent les catégories, les critères, les règles et les engagements à partir desquels les pratiques produisent et examinent leurs descriptions. Ils déterminent également des conditions de recevabilité pour les inférences et les règles mobilisées.
