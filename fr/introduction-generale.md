@@ -293,6 +293,14 @@ Il ne conduit pas davantage à confondre les processus cognitifs qui produisent 
 
 **L'engagement réflexif** consiste à ne soustraire aucune des ressources de l'enquête à son propre examen. Les distinctions, les catégories, les critères, les règles et les instruments mobilisés peuvent se révéler insuffisants ou inadaptés. Leur pertinence doit pouvoir être réévaluée à partir des situations rencontrées, des objections et des résultats obtenus.
 
+Cet engagement ne signifie pas que toute difficulté entraîne nécessairement une révision. Il implique que les ressources puissent être maintenues, précisées, limitées ou abandonnées lorsque les raisons disponibles le justifient.
+
+Il faut distinguer trois exigences : la possibilité méthodologique de réviser une ressource, la transformation effectivement réalisée et la documentation des raisons qui ont conduit à cette transformation. La première constitue un engagement du projet ; les deux autres demandent des éléments qui permettent d'en examiner la réalisation.
+
+La réflexivité ne peut donc pas être établie par la seule affirmation que les ressources sont révisables. Elle suppose que les difficultés rencontrées, les transformations effectuées et leurs conséquences puissent, lorsque cela est pertinent, être rendues accessibles à l'examen.
+
+La page [Révision conceptuelle et traçabilité](revision-conceptuelle-et-tracabilite.md) précise les conditions de cette documentation.
+
 Ces engagements ne constituent ni des étapes successives ni des principes qui détermineraient à l'avance le déroulement de l'enquête. Ils caractérisent la manière dont Protokin aborde les difficultés descriptives et les difficultés de raisonnement.
 
 Ils s'appliquent également à la représentation analytique elle-même. Les catégories retenues dans les documents, les distinctions proposées et les relations établies entre les fichiers ne sont pas soustraites à l'examen. L'organisation documentaire doit pouvoir évoluer lorsque les ressources qu'elle rassemble ne permettent plus de rendre suffisamment compte des problèmes traités.
