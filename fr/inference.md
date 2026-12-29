@@ -131,6 +131,84 @@ Il faut ainsi distinguer :
 
 Pour Protokin, cette distinction permet de maintenir ensemble l'explicitation des règles, l'activité inférentielle et l'examen de leur correction.
 
+## 6. Déduction, induction et abduction
+
+La déduction, l'induction et l'abduction constituent trois grandes formes de raisonnement distinguées notamment dans les travaux de Charles Sanders Peirce. Elles permettent de caractériser différentes manières de mettre des propositions en relation et de produire ou d'examiner des conclusions.
+
+Ces formes ne constituent pas trois théories concurrentes de l'inférence. Elles remplissent des fonctions distinctes et peuvent intervenir conjointement dans une même enquête. Leur distinction ne doit toutefois pas être confondue avec celle entre inférence formelle et inférence matérielle, qui porte sur une autre dimension des relations entre propositions.
+
+### 6.1. Déduction : dériver des conséquences
+
+La déduction consiste à déterminer ce qui découle d'un ensemble de prémisses en vertu d'une relation logique.
+
+Dans un raisonnement déductivement valide, si les prémisses sont vraies, la conclusion ne peut pas être fausse.
+
+Exemple :
+
+- Tous les humains sont mortels.
+- Socrate est humain.
+- Donc Socrate est mortel.
+
+La déduction permet notamment d'expliciter les conséquences d'une hypothèse, de vérifier la validité d'un raisonnement et d'identifier les engagements associés à certaines propositions.
+
+Elle ne garantit cependant pas la vérité des prémisses. La validité du passage et la justification des propositions mobilisées doivent donc être examinées séparément.
+
+### 6.2. Induction : examiner des régularités
+
+L'induction consiste à tirer une généralisation ou une conclusion probable à partir d'observations particulières.
+
+Exemple :
+
+- Plusieurs cygnes observés sont blancs.
+- Les observations disponibles présentent une régularité.
+- On envisage que les cygnes soient généralement blancs.
+
+La conclusion inductive dépasse ce qui est directement établi par les observations. Elle présente donc un caractère ampliatif et faillible.
+
+Une observation contraire peut remettre en question une généralisation universelle. Elle ne suffit toutefois pas nécessairement à invalider une proposition statistique ou probabiliste : il faut examiner la portée de la généralisation, les conditions d'observation et la représentativité des données.
+
+L'induction permet ainsi d'examiner des régularités, de formuler des généralisations et d'évaluer leur maintien au regard de nouvelles observations.
+
+### 6.3. Abduction : proposer une hypothèse explicative
+
+L'abduction consiste à proposer une hypothèse susceptible de rendre compte d'un fait ou d'une situation qui appelle une explication.
+
+Exemple :
+
+- Le sol est mouillé.
+- S'il avait plu, le sol pourrait être mouillé.
+- On envisage donc l'hypothèse qu'il ait plu.
+
+Cette hypothèse n'est pas déduite des observations. D'autres explications restent possibles, comme un arrosage ou une fuite.
+
+L'abduction contribue à la production d'hypothèses susceptibles d'orienter l'examen. Elle ne constitue ni une démonstration ni une justification suffisante de l'hypothèse proposée.
+
+Il faut distinguer la production d'une explication possible, l'examen de ses conséquences et les raisons permettant éventuellement de la retenir.
+
+### 6.4. Articulation des trois formes
+
+Dans certaines démarches d'enquête, les trois formes peuvent être articulées :
+
+- **Abduction :** proposer une hypothèse susceptible d'expliquer une situation.
+- **Déduction :** déterminer les conséquences qui découleraient de cette hypothèse.
+- **Induction :** examiner les observations et les résultats disponibles afin d'évaluer la portée de l'hypothèse et de ses conséquences.
+
+Cette articulation constitue une reconstruction possible de certaines démarches scientifiques, notamment dans la tradition pragmatiste de Peirce. Elle ne définit pas une procédure universelle et ne suppose pas que toute enquête suive nécessairement cet ordre.
+
+Les trois formes peuvent être reprises, combinées ou mobilisées séparément selon les difficultés rencontrées et les ressources disponibles.
+
+### 6.5. Ne pas confondre les formes de raisonnement et les relations inférentielles
+
+La distinction entre déduction, induction et abduction ne recouvre pas celle entre inférence formelle et inférence matérielle.
+
+La première caractérise différentes formes de raisonnement et les fonctions qu'elles remplissent. La seconde distingue des relations inférentielles selon que leur recevabilité dépend de la structure logique ou du contenu conceptuel des propositions mobilisées.
+
+Une déduction peut ainsi être examinée formellement, tandis qu'une induction ou une abduction peut mobiliser des relations conceptuelles, des connaissances empiriques et des conditions particulières d'examen.
+
+De même, l'inférence bayésienne peut contribuer à formaliser certaines révisions probabilistes d'hypothèses sans se substituer à ces trois formes de raisonnement.
+
+Pour Protokin, cette distinction permet de ne pas réduire l'examen d'une inférence à l'identification de sa forme. Il reste nécessaire d'examiner les conditions de production du raisonnement, les relations entre les propositions, la correction du passage et les raisons qui autorisent à soutenir ses conclusions.
+
 6. Inférences implicites et explicitation
 
 Une inférence peut être mobilisée sans que toutes les propositions et toutes les relations qu'elle suppose soient formulées.
