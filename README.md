@@ -46,6 +46,8 @@ Ces engagements ne constituent pas un système doctrinal à appliquer. Ils défi
 
 Une distinction traverse l'ensemble du projet : les conditions qui expliquent la production d'une affirmation ne sont pas, à elles seules, les raisons qui permettent de la justifier.
 
+Protokin examine également les conditions matérielles, cognitives, normatives et discursives dans lesquelles les inférences sont produites, mobilisées, corrigées et justifiées. Il ne réduit donc pas l'inférence à une relation logique entre propositions : il s'intéresse aussi aux conditions de son émergence, aux engagements qu'elle implique et aux raisons qui permettent d'en examiner la recevabilité.
+
 Une cause peut expliquer pourquoi une personne affirme quelque chose sans établir que son affirmation est correcte. Une capacité perceptive ou cognitive ne suffit pas à déterminer la recevabilité discursive d'une conclusion.
 
 Protokin distingue donc trois dimensions liées, mais non substituables :
